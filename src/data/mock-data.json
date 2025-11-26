@@ -1,0 +1,8402 @@
+[
+  {
+    "ad_id": 1,
+    "campaign_id": 1,
+    "impressions": 740,
+    "clicks": 56,
+    "leads": 14,
+    "cost": 432.92,
+    "date": "2025-11-20",
+    "hour": 0
+  },
+  {
+    "ad_id": 2,
+    "campaign_id": 1,
+    "impressions": 2439,
+    "clicks": 105,
+    "leads": 27,
+    "cost": 166.85,
+    "date": "2025-11-20",
+    "hour": 1
+  },
+  {
+    "ad_id": 3,
+    "campaign_id": 1,
+    "impressions": 4982,
+    "clicks": 52,
+    "leads": 8,
+    "cost": 202.64,
+    "date": "2025-11-20",
+    "hour": 2
+  },
+  {
+    "ad_id": 4,
+    "campaign_id": 1,
+    "impressions": 6231,
+    "clicks": 136,
+    "leads": 6,
+    "cost": 18.75,
+    "date": "2025-11-20",
+    "hour": 3
+  },
+  {
+    "ad_id": 5,
+    "campaign_id": 1,
+    "impressions": 4715,
+    "clicks": 96,
+    "leads": 6,
+    "cost": 221.39,
+    "date": "2025-11-20",
+    "hour": 4
+  },
+  {
+    "ad_id": 6,
+    "campaign_id": 1,
+    "impressions": 2565,
+    "clicks": 17,
+    "leads": 0,
+    "cost": 10.51,
+    "date": "2025-11-20",
+    "hour": 5
+  },
+  {
+    "ad_id": 7,
+    "campaign_id": 1,
+    "impressions": 8508,
+    "clicks": 811,
+    "leads": 36,
+    "cost": 119.8,
+    "date": "2025-11-20",
+    "hour": 6
+  },
+  {
+    "ad_id": 8,
+    "campaign_id": 1,
+    "impressions": 6182,
+    "clicks": 370,
+    "leads": 5,
+    "cost": 57.88,
+    "date": "2025-11-20",
+    "hour": 7
+  },
+  {
+    "ad_id": 9,
+    "campaign_id": 1,
+    "impressions": 1421,
+    "clicks": 129,
+    "leads": 31,
+    "cost": 398.5,
+    "date": "2025-11-20",
+    "hour": 8
+  },
+  {
+    "ad_id": 10,
+    "campaign_id": 1,
+    "impressions": 5535,
+    "clicks": 299,
+    "leads": 49,
+    "cost": 263.6,
+    "date": "2025-11-20",
+    "hour": 9
+  },
+  {
+    "ad_id": 11,
+    "campaign_id": 1,
+    "impressions": 9788,
+    "clicks": 417,
+    "leads": 68,
+    "cost": 49.05,
+    "date": "2025-11-20",
+    "hour": 10
+  },
+  {
+    "ad_id": 12,
+    "campaign_id": 1,
+    "impressions": 2015,
+    "clicks": 101,
+    "leads": 15,
+    "cost": 424.63,
+    "date": "2025-11-20",
+    "hour": 11
+  },
+  {
+    "ad_id": 13,
+    "campaign_id": 1,
+    "impressions": 4074,
+    "clicks": 220,
+    "leads": 29,
+    "cost": 173.3,
+    "date": "2025-11-20",
+    "hour": 12
+  },
+  {
+    "ad_id": 14,
+    "campaign_id": 1,
+    "impressions": 9421,
+    "clicks": 808,
+    "leads": 141,
+    "cost": 42.01,
+    "date": "2025-11-20",
+    "hour": 13
+  },
+  {
+    "ad_id": 15,
+    "campaign_id": 1,
+    "impressions": 4841,
+    "clicks": 112,
+    "leads": 5,
+    "cost": 353.19,
+    "date": "2025-11-20",
+    "hour": 14
+  },
+  {
+    "ad_id": 16,
+    "campaign_id": 1,
+    "impressions": 3314,
+    "clicks": 21,
+    "leads": 6,
+    "cost": 161.39,
+    "date": "2025-11-20",
+    "hour": 15
+  },
+  {
+    "ad_id": 17,
+    "campaign_id": 1,
+    "impressions": 6569,
+    "clicks": 406,
+    "leads": 68,
+    "cost": 340.97,
+    "date": "2025-11-20",
+    "hour": 16
+  },
+  {
+    "ad_id": 18,
+    "campaign_id": 1,
+    "impressions": 5994,
+    "clicks": 380,
+    "leads": 55,
+    "cost": 98.65,
+    "date": "2025-11-20",
+    "hour": 17
+  },
+  {
+    "ad_id": 19,
+    "campaign_id": 1,
+    "impressions": 3814,
+    "clicks": 110,
+    "leads": 21,
+    "cost": 195.81,
+    "date": "2025-11-20",
+    "hour": 18
+  },
+  {
+    "ad_id": 20,
+    "campaign_id": 1,
+    "impressions": 7723,
+    "clicks": 597,
+    "leads": 79,
+    "cost": 217.73,
+    "date": "2025-11-20",
+    "hour": 19
+  },
+  {
+    "ad_id": 21,
+    "campaign_id": 1,
+    "impressions": 8430,
+    "clicks": 792,
+    "leads": 15,
+    "cost": 474.14,
+    "date": "2025-11-20",
+    "hour": 20
+  },
+  {
+    "ad_id": 22,
+    "campaign_id": 1,
+    "impressions": 7521,
+    "clicks": 439,
+    "leads": 68,
+    "cost": 487.76,
+    "date": "2025-11-20",
+    "hour": 21
+  },
+  {
+    "ad_id": 23,
+    "campaign_id": 1,
+    "impressions": 7333,
+    "clicks": 16,
+    "leads": 0,
+    "cost": 39.91,
+    "date": "2025-11-20",
+    "hour": 22
+  },
+  {
+    "ad_id": 24,
+    "campaign_id": 1,
+    "impressions": 8287,
+    "clicks": 591,
+    "leads": 113,
+    "cost": 333.23,
+    "date": "2025-11-20",
+    "hour": 23
+  },
+  {
+    "ad_id": 25,
+    "campaign_id": 1,
+    "impressions": 793,
+    "clicks": 18,
+    "leads": 3,
+    "cost": 201.07,
+    "date": "2025-11-21",
+    "hour": 0
+  },
+  {
+    "ad_id": 26,
+    "campaign_id": 1,
+    "impressions": 3415,
+    "clicks": 136,
+    "leads": 19,
+    "cost": 351.03,
+    "date": "2025-11-21",
+    "hour": 1
+  },
+  {
+    "ad_id": 27,
+    "campaign_id": 1,
+    "impressions": 707,
+    "clicks": 48,
+    "leads": 10,
+    "cost": 417.54,
+    "date": "2025-11-21",
+    "hour": 2
+  },
+  {
+    "ad_id": 28,
+    "campaign_id": 1,
+    "impressions": 3566,
+    "clicks": 225,
+    "leads": 24,
+    "cost": 171.58,
+    "date": "2025-11-21",
+    "hour": 3
+  },
+  {
+    "ad_id": 29,
+    "campaign_id": 1,
+    "impressions": 6318,
+    "clicks": 118,
+    "leads": 21,
+    "cost": 333.98,
+    "date": "2025-11-21",
+    "hour": 4
+  },
+  {
+    "ad_id": 30,
+    "campaign_id": 1,
+    "impressions": 2590,
+    "clicks": 65,
+    "leads": 14,
+    "cost": 373.45,
+    "date": "2025-11-21",
+    "hour": 5
+  },
+  {
+    "ad_id": 31,
+    "campaign_id": 1,
+    "impressions": 9664,
+    "clicks": 669,
+    "leads": 167,
+    "cost": 94.5,
+    "date": "2025-11-21",
+    "hour": 6
+  },
+  {
+    "ad_id": 32,
+    "campaign_id": 1,
+    "impressions": 7599,
+    "clicks": 253,
+    "leads": 27,
+    "cost": 378.08,
+    "date": "2025-11-21",
+    "hour": 7
+  },
+  {
+    "ad_id": 33,
+    "campaign_id": 1,
+    "impressions": 8994,
+    "clicks": 560,
+    "leads": 15,
+    "cost": 11.28,
+    "date": "2025-11-21",
+    "hour": 8
+  },
+  {
+    "ad_id": 34,
+    "campaign_id": 1,
+    "impressions": 6462,
+    "clicks": 139,
+    "leads": 40,
+    "cost": 330.61,
+    "date": "2025-11-21",
+    "hour": 9
+  },
+  {
+    "ad_id": 35,
+    "campaign_id": 1,
+    "impressions": 4721,
+    "clicks": 303,
+    "leads": 39,
+    "cost": 490.16,
+    "date": "2025-11-21",
+    "hour": 10
+  },
+  {
+    "ad_id": 36,
+    "campaign_id": 1,
+    "impressions": 8510,
+    "clicks": 838,
+    "leads": 229,
+    "cost": 19.84,
+    "date": "2025-11-21",
+    "hour": 11
+  },
+  {
+    "ad_id": 37,
+    "campaign_id": 1,
+    "impressions": 2339,
+    "clicks": 147,
+    "leads": 3,
+    "cost": 62.27,
+    "date": "2025-11-21",
+    "hour": 12
+  },
+  {
+    "ad_id": 38,
+    "campaign_id": 1,
+    "impressions": 2036,
+    "clicks": 129,
+    "leads": 7,
+    "cost": 261.62,
+    "date": "2025-11-21",
+    "hour": 13
+  },
+  {
+    "ad_id": 39,
+    "campaign_id": 1,
+    "impressions": 761,
+    "clicks": 64,
+    "leads": 15,
+    "cost": 343.96,
+    "date": "2025-11-21",
+    "hour": 14
+  },
+  {
+    "ad_id": 40,
+    "campaign_id": 1,
+    "impressions": 8384,
+    "clicks": 483,
+    "leads": 26,
+    "cost": 297.54,
+    "date": "2025-11-21",
+    "hour": 15
+  },
+  {
+    "ad_id": 41,
+    "campaign_id": 1,
+    "impressions": 9062,
+    "clicks": 291,
+    "leads": 11,
+    "cost": 246.63,
+    "date": "2025-11-21",
+    "hour": 16
+  },
+  {
+    "ad_id": 42,
+    "campaign_id": 1,
+    "impressions": 2722,
+    "clicks": 228,
+    "leads": 24,
+    "cost": 60.65,
+    "date": "2025-11-21",
+    "hour": 17
+  },
+  {
+    "ad_id": 43,
+    "campaign_id": 1,
+    "impressions": 5708,
+    "clicks": 382,
+    "leads": 52,
+    "cost": 176.37,
+    "date": "2025-11-21",
+    "hour": 18
+  },
+  {
+    "ad_id": 44,
+    "campaign_id": 1,
+    "impressions": 5414,
+    "clicks": 49,
+    "leads": 14,
+    "cost": 128.52,
+    "date": "2025-11-21",
+    "hour": 19
+  },
+  {
+    "ad_id": 45,
+    "campaign_id": 1,
+    "impressions": 2042,
+    "clicks": 31,
+    "leads": 4,
+    "cost": 223.8,
+    "date": "2025-11-21",
+    "hour": 20
+  },
+  {
+    "ad_id": 46,
+    "campaign_id": 1,
+    "impressions": 3991,
+    "clicks": 158,
+    "leads": 4,
+    "cost": 239.72,
+    "date": "2025-11-21",
+    "hour": 21
+  },
+  {
+    "ad_id": 47,
+    "campaign_id": 1,
+    "impressions": 6324,
+    "clicks": 140,
+    "leads": 4,
+    "cost": 114.06,
+    "date": "2025-11-21",
+    "hour": 22
+  },
+  {
+    "ad_id": 48,
+    "campaign_id": 1,
+    "impressions": 2008,
+    "clicks": 116,
+    "leads": 29,
+    "cost": 493.69,
+    "date": "2025-11-21",
+    "hour": 23
+  },
+  {
+    "ad_id": 49,
+    "campaign_id": 1,
+    "impressions": 9690,
+    "clicks": 63,
+    "leads": 2,
+    "cost": 264.08,
+    "date": "2025-11-22",
+    "hour": 0
+  },
+  {
+    "ad_id": 50,
+    "campaign_id": 1,
+    "impressions": 3787,
+    "clicks": 179,
+    "leads": 14,
+    "cost": 348.75,
+    "date": "2025-11-22",
+    "hour": 1
+  },
+  {
+    "ad_id": 51,
+    "campaign_id": 1,
+    "impressions": 398,
+    "clicks": 36,
+    "leads": 5,
+    "cost": 141.93,
+    "date": "2025-11-22",
+    "hour": 2
+  },
+  {
+    "ad_id": 52,
+    "campaign_id": 1,
+    "impressions": 2199,
+    "clicks": 187,
+    "leads": 29,
+    "cost": 208.6,
+    "date": "2025-11-22",
+    "hour": 3
+  },
+  {
+    "ad_id": 53,
+    "campaign_id": 1,
+    "impressions": 9512,
+    "clicks": 710,
+    "leads": 50,
+    "cost": 229.92,
+    "date": "2025-11-22",
+    "hour": 4
+  },
+  {
+    "ad_id": 54,
+    "campaign_id": 1,
+    "impressions": 2516,
+    "clicks": 84,
+    "leads": 12,
+    "cost": 324.32,
+    "date": "2025-11-22",
+    "hour": 5
+  },
+  {
+    "ad_id": 55,
+    "campaign_id": 1,
+    "impressions": 8788,
+    "clicks": 495,
+    "leads": 148,
+    "cost": 496.09,
+    "date": "2025-11-22",
+    "hour": 6
+  },
+  {
+    "ad_id": 56,
+    "campaign_id": 1,
+    "impressions": 4392,
+    "clicks": 337,
+    "leads": 62,
+    "cost": 212.57,
+    "date": "2025-11-22",
+    "hour": 7
+  },
+  {
+    "ad_id": 57,
+    "campaign_id": 1,
+    "impressions": 9866,
+    "clicks": 352,
+    "leads": 34,
+    "cost": 19.23,
+    "date": "2025-11-22",
+    "hour": 8
+  },
+  {
+    "ad_id": 58,
+    "campaign_id": 1,
+    "impressions": 5340,
+    "clicks": 83,
+    "leads": 6,
+    "cost": 151.06,
+    "date": "2025-11-22",
+    "hour": 9
+  },
+  {
+    "ad_id": 59,
+    "campaign_id": 1,
+    "impressions": 6746,
+    "clicks": 348,
+    "leads": 99,
+    "cost": 234.4,
+    "date": "2025-11-22",
+    "hour": 10
+  },
+  {
+    "ad_id": 60,
+    "campaign_id": 1,
+    "impressions": 8857,
+    "clicks": 616,
+    "leads": 3,
+    "cost": 145.62,
+    "date": "2025-11-22",
+    "hour": 11
+  },
+  {
+    "ad_id": 61,
+    "campaign_id": 1,
+    "impressions": 9583,
+    "clicks": 723,
+    "leads": 160,
+    "cost": 166.76,
+    "date": "2025-11-22",
+    "hour": 12
+  },
+  {
+    "ad_id": 62,
+    "campaign_id": 1,
+    "impressions": 9583,
+    "clicks": 15,
+    "leads": 2,
+    "cost": 165.27,
+    "date": "2025-11-22",
+    "hour": 13
+  },
+  {
+    "ad_id": 63,
+    "campaign_id": 1,
+    "impressions": 7906,
+    "clicks": 540,
+    "leads": 162,
+    "cost": 187.7,
+    "date": "2025-11-22",
+    "hour": 14
+  },
+  {
+    "ad_id": 64,
+    "campaign_id": 1,
+    "impressions": 1475,
+    "clicks": 78,
+    "leads": 6,
+    "cost": 252.3,
+    "date": "2025-11-22",
+    "hour": 15
+  },
+  {
+    "ad_id": 65,
+    "campaign_id": 1,
+    "impressions": 375,
+    "clicks": 7,
+    "leads": 0,
+    "cost": 196.28,
+    "date": "2025-11-22",
+    "hour": 16
+  },
+  {
+    "ad_id": 66,
+    "campaign_id": 1,
+    "impressions": 3708,
+    "clicks": 355,
+    "leads": 3,
+    "cost": 195.58,
+    "date": "2025-11-22",
+    "hour": 17
+  },
+  {
+    "ad_id": 67,
+    "campaign_id": 1,
+    "impressions": 6934,
+    "clicks": 431,
+    "leads": 68,
+    "cost": 33.01,
+    "date": "2025-11-22",
+    "hour": 18
+  },
+  {
+    "ad_id": 68,
+    "campaign_id": 1,
+    "impressions": 777,
+    "clicks": 71,
+    "leads": 12,
+    "cost": 90.86,
+    "date": "2025-11-22",
+    "hour": 19
+  },
+  {
+    "ad_id": 69,
+    "campaign_id": 1,
+    "impressions": 8948,
+    "clicks": 880,
+    "leads": 188,
+    "cost": 236.87,
+    "date": "2025-11-22",
+    "hour": 20
+  },
+  {
+    "ad_id": 70,
+    "campaign_id": 1,
+    "impressions": 6305,
+    "clicks": 343,
+    "leads": 100,
+    "cost": 417.31,
+    "date": "2025-11-22",
+    "hour": 21
+  },
+  {
+    "ad_id": 71,
+    "campaign_id": 1,
+    "impressions": 9926,
+    "clicks": 511,
+    "leads": 33,
+    "cost": 280.05,
+    "date": "2025-11-22",
+    "hour": 22
+  },
+  {
+    "ad_id": 72,
+    "campaign_id": 1,
+    "impressions": 2343,
+    "clicks": 214,
+    "leads": 59,
+    "cost": 262.87,
+    "date": "2025-11-22",
+    "hour": 23
+  },
+  {
+    "ad_id": 73,
+    "campaign_id": 1,
+    "impressions": 3260,
+    "clicks": 120,
+    "leads": 2,
+    "cost": 200.0,
+    "date": "2025-11-23",
+    "hour": 0
+  },
+  {
+    "ad_id": 74,
+    "campaign_id": 1,
+    "impressions": 4354,
+    "clicks": 195,
+    "leads": 26,
+    "cost": 446.35,
+    "date": "2025-11-23",
+    "hour": 1
+  },
+  {
+    "ad_id": 75,
+    "campaign_id": 1,
+    "impressions": 9773,
+    "clicks": 539,
+    "leads": 57,
+    "cost": 228.56,
+    "date": "2025-11-23",
+    "hour": 2
+  },
+  {
+    "ad_id": 76,
+    "campaign_id": 1,
+    "impressions": 2577,
+    "clicks": 255,
+    "leads": 5,
+    "cost": 31.35,
+    "date": "2025-11-23",
+    "hour": 3
+  },
+  {
+    "ad_id": 77,
+    "campaign_id": 1,
+    "impressions": 2762,
+    "clicks": 178,
+    "leads": 42,
+    "cost": 370.16,
+    "date": "2025-11-23",
+    "hour": 4
+  },
+  {
+    "ad_id": 78,
+    "campaign_id": 1,
+    "impressions": 9329,
+    "clicks": 3,
+    "leads": 0,
+    "cost": 346.68,
+    "date": "2025-11-23",
+    "hour": 5
+  },
+  {
+    "ad_id": 79,
+    "campaign_id": 1,
+    "impressions": 5195,
+    "clicks": 466,
+    "leads": 18,
+    "cost": 472.78,
+    "date": "2025-11-23",
+    "hour": 6
+  },
+  {
+    "ad_id": 80,
+    "campaign_id": 1,
+    "impressions": 8729,
+    "clicks": 837,
+    "leads": 234,
+    "cost": 26.67,
+    "date": "2025-11-23",
+    "hour": 7
+  },
+  {
+    "ad_id": 81,
+    "campaign_id": 1,
+    "impressions": 1366,
+    "clicks": 55,
+    "leads": 10,
+    "cost": 375.22,
+    "date": "2025-11-23",
+    "hour": 8
+  },
+  {
+    "ad_id": 82,
+    "campaign_id": 1,
+    "impressions": 609,
+    "clicks": 3,
+    "leads": 0,
+    "cost": 46.58,
+    "date": "2025-11-23",
+    "hour": 9
+  },
+  {
+    "ad_id": 83,
+    "campaign_id": 1,
+    "impressions": 116,
+    "clicks": 6,
+    "leads": 0,
+    "cost": 191.73,
+    "date": "2025-11-23",
+    "hour": 10
+  },
+  {
+    "ad_id": 84,
+    "campaign_id": 1,
+    "impressions": 507,
+    "clicks": 10,
+    "leads": 2,
+    "cost": 194.77,
+    "date": "2025-11-23",
+    "hour": 11
+  },
+  {
+    "ad_id": 85,
+    "campaign_id": 1,
+    "impressions": 4668,
+    "clicks": 289,
+    "leads": 51,
+    "cost": 137.67,
+    "date": "2025-11-23",
+    "hour": 12
+  },
+  {
+    "ad_id": 86,
+    "campaign_id": 1,
+    "impressions": 7187,
+    "clicks": 622,
+    "leads": 106,
+    "cost": 219.37,
+    "date": "2025-11-23",
+    "hour": 13
+  },
+  {
+    "ad_id": 87,
+    "campaign_id": 1,
+    "impressions": 5938,
+    "clicks": 558,
+    "leads": 138,
+    "cost": 267.52,
+    "date": "2025-11-23",
+    "hour": 14
+  },
+  {
+    "ad_id": 88,
+    "campaign_id": 1,
+    "impressions": 3127,
+    "clicks": 292,
+    "leads": 57,
+    "cost": 427.89,
+    "date": "2025-11-23",
+    "hour": 15
+  },
+  {
+    "ad_id": 89,
+    "campaign_id": 1,
+    "impressions": 4613,
+    "clicks": 171,
+    "leads": 34,
+    "cost": 24.89,
+    "date": "2025-11-23",
+    "hour": 16
+  },
+  {
+    "ad_id": 90,
+    "campaign_id": 1,
+    "impressions": 2379,
+    "clicks": 20,
+    "leads": 5,
+    "cost": 135.81,
+    "date": "2025-11-23",
+    "hour": 17
+  },
+  {
+    "ad_id": 91,
+    "campaign_id": 1,
+    "impressions": 4474,
+    "clicks": 280,
+    "leads": 21,
+    "cost": 371.66,
+    "date": "2025-11-23",
+    "hour": 18
+  },
+  {
+    "ad_id": 92,
+    "campaign_id": 1,
+    "impressions": 4937,
+    "clicks": 101,
+    "leads": 17,
+    "cost": 109.63,
+    "date": "2025-11-23",
+    "hour": 19
+  },
+  {
+    "ad_id": 93,
+    "campaign_id": 1,
+    "impressions": 2322,
+    "clicks": 133,
+    "leads": 13,
+    "cost": 441.79,
+    "date": "2025-11-23",
+    "hour": 20
+  },
+  {
+    "ad_id": 94,
+    "campaign_id": 1,
+    "impressions": 1315,
+    "clicks": 126,
+    "leads": 9,
+    "cost": 142.54,
+    "date": "2025-11-23",
+    "hour": 21
+  },
+  {
+    "ad_id": 95,
+    "campaign_id": 1,
+    "impressions": 1281,
+    "clicks": 128,
+    "leads": 15,
+    "cost": 246.6,
+    "date": "2025-11-23",
+    "hour": 22
+  },
+  {
+    "ad_id": 96,
+    "campaign_id": 1,
+    "impressions": 274,
+    "clicks": 23,
+    "leads": 4,
+    "cost": 257.69,
+    "date": "2025-11-23",
+    "hour": 23
+  },
+  {
+    "ad_id": 97,
+    "campaign_id": 1,
+    "impressions": 4451,
+    "clicks": 111,
+    "leads": 19,
+    "cost": 55.18,
+    "date": "2025-11-24",
+    "hour": 0
+  },
+  {
+    "ad_id": 98,
+    "campaign_id": 1,
+    "impressions": 6397,
+    "clicks": 620,
+    "leads": 144,
+    "cost": 397.19,
+    "date": "2025-11-24",
+    "hour": 1
+  },
+  {
+    "ad_id": 99,
+    "campaign_id": 1,
+    "impressions": 3239,
+    "clicks": 90,
+    "leads": 6,
+    "cost": 395.26,
+    "date": "2025-11-24",
+    "hour": 2
+  },
+  {
+    "ad_id": 100,
+    "campaign_id": 1,
+    "impressions": 7913,
+    "clicks": 509,
+    "leads": 43,
+    "cost": 331.64,
+    "date": "2025-11-24",
+    "hour": 3
+  },
+  {
+    "ad_id": 101,
+    "campaign_id": 1,
+    "impressions": 182,
+    "clicks": 18,
+    "leads": 4,
+    "cost": 268.81,
+    "date": "2025-11-24",
+    "hour": 4
+  },
+  {
+    "ad_id": 102,
+    "campaign_id": 1,
+    "impressions": 751,
+    "clicks": 52,
+    "leads": 1,
+    "cost": 450.45,
+    "date": "2025-11-24",
+    "hour": 5
+  },
+  {
+    "ad_id": 103,
+    "campaign_id": 1,
+    "impressions": 7106,
+    "clicks": 453,
+    "leads": 27,
+    "cost": 235.32,
+    "date": "2025-11-24",
+    "hour": 6
+  },
+  {
+    "ad_id": 104,
+    "campaign_id": 1,
+    "impressions": 4148,
+    "clicks": 245,
+    "leads": 21,
+    "cost": 20.19,
+    "date": "2025-11-24",
+    "hour": 7
+  },
+  {
+    "ad_id": 105,
+    "campaign_id": 1,
+    "impressions": 1009,
+    "clicks": 63,
+    "leads": 5,
+    "cost": 324.63,
+    "date": "2025-11-24",
+    "hour": 8
+  },
+  {
+    "ad_id": 106,
+    "campaign_id": 1,
+    "impressions": 3830,
+    "clicks": 1,
+    "leads": 0,
+    "cost": 125.19,
+    "date": "2025-11-24",
+    "hour": 9
+  },
+  {
+    "ad_id": 107,
+    "campaign_id": 1,
+    "impressions": 5522,
+    "clicks": 278,
+    "leads": 65,
+    "cost": 36.45,
+    "date": "2025-11-24",
+    "hour": 10
+  },
+  {
+    "ad_id": 108,
+    "campaign_id": 1,
+    "impressions": 2747,
+    "clicks": 189,
+    "leads": 10,
+    "cost": 398.3,
+    "date": "2025-11-24",
+    "hour": 11
+  },
+  {
+    "ad_id": 109,
+    "campaign_id": 1,
+    "impressions": 4805,
+    "clicks": 430,
+    "leads": 54,
+    "cost": 448.24,
+    "date": "2025-11-24",
+    "hour": 12
+  },
+  {
+    "ad_id": 110,
+    "campaign_id": 1,
+    "impressions": 6122,
+    "clicks": 387,
+    "leads": 81,
+    "cost": 155.22,
+    "date": "2025-11-24",
+    "hour": 13
+  },
+  {
+    "ad_id": 111,
+    "campaign_id": 1,
+    "impressions": 6934,
+    "clicks": 557,
+    "leads": 132,
+    "cost": 170.03,
+    "date": "2025-11-24",
+    "hour": 14
+  },
+  {
+    "ad_id": 112,
+    "campaign_id": 1,
+    "impressions": 6215,
+    "clicks": 510,
+    "leads": 120,
+    "cost": 458.56,
+    "date": "2025-11-24",
+    "hour": 15
+  },
+  {
+    "ad_id": 113,
+    "campaign_id": 1,
+    "impressions": 4465,
+    "clicks": 138,
+    "leads": 3,
+    "cost": 391.75,
+    "date": "2025-11-24",
+    "hour": 16
+  },
+  {
+    "ad_id": 114,
+    "campaign_id": 1,
+    "impressions": 6130,
+    "clicks": 151,
+    "leads": 41,
+    "cost": 129.54,
+    "date": "2025-11-24",
+    "hour": 17
+  },
+  {
+    "ad_id": 115,
+    "campaign_id": 1,
+    "impressions": 633,
+    "clicks": 24,
+    "leads": 2,
+    "cost": 361.2,
+    "date": "2025-11-24",
+    "hour": 18
+  },
+  {
+    "ad_id": 116,
+    "campaign_id": 1,
+    "impressions": 2685,
+    "clicks": 81,
+    "leads": 3,
+    "cost": 388.13,
+    "date": "2025-11-24",
+    "hour": 19
+  },
+  {
+    "ad_id": 117,
+    "campaign_id": 1,
+    "impressions": 3038,
+    "clicks": 277,
+    "leads": 63,
+    "cost": 109.09,
+    "date": "2025-11-24",
+    "hour": 20
+  },
+  {
+    "ad_id": 118,
+    "campaign_id": 1,
+    "impressions": 6107,
+    "clicks": 362,
+    "leads": 61,
+    "cost": 421.21,
+    "date": "2025-11-24",
+    "hour": 21
+  },
+  {
+    "ad_id": 119,
+    "campaign_id": 1,
+    "impressions": 2983,
+    "clicks": 290,
+    "leads": 38,
+    "cost": 239.24,
+    "date": "2025-11-24",
+    "hour": 22
+  },
+  {
+    "ad_id": 120,
+    "campaign_id": 1,
+    "impressions": 4265,
+    "clicks": 117,
+    "leads": 21,
+    "cost": 287.94,
+    "date": "2025-11-24",
+    "hour": 23
+  },
+  {
+    "ad_id": 121,
+    "campaign_id": 1,
+    "impressions": 1190,
+    "clicks": 112,
+    "leads": 19,
+    "cost": 48.72,
+    "date": "2025-11-25",
+    "hour": 0
+  },
+  {
+    "ad_id": 122,
+    "campaign_id": 1,
+    "impressions": 9022,
+    "clicks": 786,
+    "leads": 197,
+    "cost": 330.24,
+    "date": "2025-11-25",
+    "hour": 1
+  },
+  {
+    "ad_id": 123,
+    "campaign_id": 1,
+    "impressions": 7532,
+    "clicks": 604,
+    "leads": 171,
+    "cost": 155.86,
+    "date": "2025-11-25",
+    "hour": 2
+  },
+  {
+    "ad_id": 124,
+    "campaign_id": 1,
+    "impressions": 354,
+    "clicks": 26,
+    "leads": 4,
+    "cost": 96.16,
+    "date": "2025-11-25",
+    "hour": 3
+  },
+  {
+    "ad_id": 125,
+    "campaign_id": 1,
+    "impressions": 3948,
+    "clicks": 79,
+    "leads": 6,
+    "cost": 94.93,
+    "date": "2025-11-25",
+    "hour": 4
+  },
+  {
+    "ad_id": 126,
+    "campaign_id": 1,
+    "impressions": 6815,
+    "clicks": 126,
+    "leads": 15,
+    "cost": 105.24,
+    "date": "2025-11-25",
+    "hour": 5
+  },
+  {
+    "ad_id": 127,
+    "campaign_id": 1,
+    "impressions": 2709,
+    "clicks": 64,
+    "leads": 9,
+    "cost": 50.87,
+    "date": "2025-11-25",
+    "hour": 6
+  },
+  {
+    "ad_id": 128,
+    "campaign_id": 1,
+    "impressions": 517,
+    "clicks": 51,
+    "leads": 3,
+    "cost": 274.15,
+    "date": "2025-11-25",
+    "hour": 7
+  },
+  {
+    "ad_id": 129,
+    "campaign_id": 1,
+    "impressions": 923,
+    "clicks": 82,
+    "leads": 1,
+    "cost": 126.12,
+    "date": "2025-11-25",
+    "hour": 8
+  },
+  {
+    "ad_id": 130,
+    "campaign_id": 1,
+    "impressions": 8061,
+    "clicks": 73,
+    "leads": 19,
+    "cost": 101.77,
+    "date": "2025-11-25",
+    "hour": 9
+  },
+  {
+    "ad_id": 131,
+    "campaign_id": 1,
+    "impressions": 4601,
+    "clicks": 114,
+    "leads": 25,
+    "cost": 338.39,
+    "date": "2025-11-25",
+    "hour": 10
+  },
+  {
+    "ad_id": 132,
+    "campaign_id": 1,
+    "impressions": 5295,
+    "clicks": 178,
+    "leads": 13,
+    "cost": 395.36,
+    "date": "2025-11-25",
+    "hour": 11
+  },
+  {
+    "ad_id": 133,
+    "campaign_id": 1,
+    "impressions": 4435,
+    "clicks": 309,
+    "leads": 85,
+    "cost": 295.86,
+    "date": "2025-11-25",
+    "hour": 12
+  },
+  {
+    "ad_id": 134,
+    "campaign_id": 1,
+    "impressions": 1305,
+    "clicks": 79,
+    "leads": 12,
+    "cost": 309.05,
+    "date": "2025-11-25",
+    "hour": 13
+  },
+  {
+    "ad_id": 135,
+    "campaign_id": 1,
+    "impressions": 3561,
+    "clicks": 290,
+    "leads": 84,
+    "cost": 22.69,
+    "date": "2025-11-25",
+    "hour": 14
+  },
+  {
+    "ad_id": 136,
+    "campaign_id": 1,
+    "impressions": 1320,
+    "clicks": 43,
+    "leads": 8,
+    "cost": 396.52,
+    "date": "2025-11-25",
+    "hour": 15
+  },
+  {
+    "ad_id": 137,
+    "campaign_id": 1,
+    "impressions": 766,
+    "clicks": 29,
+    "leads": 1,
+    "cost": 356.05,
+    "date": "2025-11-25",
+    "hour": 16
+  },
+  {
+    "ad_id": 138,
+    "campaign_id": 1,
+    "impressions": 2132,
+    "clicks": 161,
+    "leads": 46,
+    "cost": 258.9,
+    "date": "2025-11-25",
+    "hour": 17
+  },
+  {
+    "ad_id": 139,
+    "campaign_id": 1,
+    "impressions": 5881,
+    "clicks": 557,
+    "leads": 97,
+    "cost": 223.14,
+    "date": "2025-11-25",
+    "hour": 18
+  },
+  {
+    "ad_id": 140,
+    "campaign_id": 1,
+    "impressions": 1429,
+    "clicks": 130,
+    "leads": 7,
+    "cost": 74.5,
+    "date": "2025-11-25",
+    "hour": 19
+  },
+  {
+    "ad_id": 141,
+    "campaign_id": 1,
+    "impressions": 8936,
+    "clicks": 716,
+    "leads": 174,
+    "cost": 146.58,
+    "date": "2025-11-25",
+    "hour": 20
+  },
+  {
+    "ad_id": 142,
+    "campaign_id": 1,
+    "impressions": 8350,
+    "clicks": 374,
+    "leads": 26,
+    "cost": 134.02,
+    "date": "2025-11-25",
+    "hour": 21
+  },
+  {
+    "ad_id": 143,
+    "campaign_id": 1,
+    "impressions": 779,
+    "clicks": 5,
+    "leads": 1,
+    "cost": 361.9,
+    "date": "2025-11-25",
+    "hour": 22
+  },
+  {
+    "ad_id": 144,
+    "campaign_id": 1,
+    "impressions": 5382,
+    "clicks": 16,
+    "leads": 4,
+    "cost": 421.26,
+    "date": "2025-11-25",
+    "hour": 23
+  },
+  {
+    "ad_id": 145,
+    "campaign_id": 1,
+    "impressions": 7976,
+    "clicks": 601,
+    "leads": 70,
+    "cost": 161.06,
+    "date": "2025-11-26",
+    "hour": 0
+  },
+  {
+    "ad_id": 146,
+    "campaign_id": 1,
+    "impressions": 7213,
+    "clicks": 596,
+    "leads": 136,
+    "cost": 189.79,
+    "date": "2025-11-26",
+    "hour": 1
+  },
+  {
+    "ad_id": 147,
+    "campaign_id": 1,
+    "impressions": 8529,
+    "clicks": 503,
+    "leads": 136,
+    "cost": 315.11,
+    "date": "2025-11-26",
+    "hour": 2
+  },
+  {
+    "ad_id": 148,
+    "campaign_id": 1,
+    "impressions": 7474,
+    "clicks": 143,
+    "leads": 13,
+    "cost": 455.11,
+    "date": "2025-11-26",
+    "hour": 3
+  },
+  {
+    "ad_id": 149,
+    "campaign_id": 1,
+    "impressions": 4397,
+    "clicks": 216,
+    "leads": 14,
+    "cost": 94.48,
+    "date": "2025-11-26",
+    "hour": 4
+  },
+  {
+    "ad_id": 150,
+    "campaign_id": 1,
+    "impressions": 3692,
+    "clicks": 362,
+    "leads": 40,
+    "cost": 424.96,
+    "date": "2025-11-26",
+    "hour": 5
+  },
+  {
+    "ad_id": 151,
+    "campaign_id": 1,
+    "impressions": 2639,
+    "clicks": 134,
+    "leads": 33,
+    "cost": 51.45,
+    "date": "2025-11-26",
+    "hour": 6
+  },
+  {
+    "ad_id": 152,
+    "campaign_id": 1,
+    "impressions": 3153,
+    "clicks": 223,
+    "leads": 47,
+    "cost": 57.79,
+    "date": "2025-11-26",
+    "hour": 7
+  },
+  {
+    "ad_id": 153,
+    "campaign_id": 1,
+    "impressions": 6646,
+    "clicks": 251,
+    "leads": 18,
+    "cost": 20.85,
+    "date": "2025-11-26",
+    "hour": 8
+  },
+  {
+    "ad_id": 154,
+    "campaign_id": 1,
+    "impressions": 2915,
+    "clicks": 141,
+    "leads": 23,
+    "cost": 345.28,
+    "date": "2025-11-26",
+    "hour": 9
+  },
+  {
+    "ad_id": 155,
+    "campaign_id": 1,
+    "impressions": 6228,
+    "clicks": 9,
+    "leads": 0,
+    "cost": 444.8,
+    "date": "2025-11-26",
+    "hour": 10
+  },
+  {
+    "ad_id": 156,
+    "campaign_id": 1,
+    "impressions": 6574,
+    "clicks": 345,
+    "leads": 102,
+    "cost": 186.13,
+    "date": "2025-11-26",
+    "hour": 11
+  },
+  {
+    "ad_id": 157,
+    "campaign_id": 1,
+    "impressions": 4829,
+    "clicks": 469,
+    "leads": 138,
+    "cost": 340.89,
+    "date": "2025-11-26",
+    "hour": 12
+  },
+  {
+    "ad_id": 158,
+    "campaign_id": 1,
+    "impressions": 203,
+    "clicks": 5,
+    "leads": 0,
+    "cost": 313.22,
+    "date": "2025-11-26",
+    "hour": 13
+  },
+  {
+    "ad_id": 159,
+    "campaign_id": 1,
+    "impressions": 765,
+    "clicks": 12,
+    "leads": 1,
+    "cost": 195.22,
+    "date": "2025-11-26",
+    "hour": 14
+  },
+  {
+    "ad_id": 160,
+    "campaign_id": 1,
+    "impressions": 2734,
+    "clicks": 255,
+    "leads": 75,
+    "cost": 290.45,
+    "date": "2025-11-26",
+    "hour": 15
+  },
+  {
+    "ad_id": 161,
+    "campaign_id": 1,
+    "impressions": 9128,
+    "clicks": 175,
+    "leads": 49,
+    "cost": 304.36,
+    "date": "2025-11-26",
+    "hour": 16
+  },
+  {
+    "ad_id": 162,
+    "campaign_id": 1,
+    "impressions": 9495,
+    "clicks": 133,
+    "leads": 39,
+    "cost": 189.16,
+    "date": "2025-11-26",
+    "hour": 17
+  },
+  {
+    "ad_id": 163,
+    "campaign_id": 1,
+    "impressions": 9337,
+    "clicks": 907,
+    "leads": 19,
+    "cost": 250.34,
+    "date": "2025-11-26",
+    "hour": 18
+  },
+  {
+    "ad_id": 164,
+    "campaign_id": 1,
+    "impressions": 9196,
+    "clicks": 775,
+    "leads": 85,
+    "cost": 372.88,
+    "date": "2025-11-26",
+    "hour": 19
+  },
+  {
+    "ad_id": 165,
+    "campaign_id": 1,
+    "impressions": 3407,
+    "clicks": 232,
+    "leads": 23,
+    "cost": 232.1,
+    "date": "2025-11-26",
+    "hour": 20
+  },
+  {
+    "ad_id": 166,
+    "campaign_id": 1,
+    "impressions": 8283,
+    "clicks": 593,
+    "leads": 30,
+    "cost": 224.61,
+    "date": "2025-11-26",
+    "hour": 21
+  },
+  {
+    "ad_id": 167,
+    "campaign_id": 1,
+    "impressions": 7499,
+    "clicks": 381,
+    "leads": 28,
+    "cost": 29.41,
+    "date": "2025-11-26",
+    "hour": 22
+  },
+  {
+    "ad_id": 168,
+    "campaign_id": 1,
+    "impressions": 4669,
+    "clicks": 102,
+    "leads": 19,
+    "cost": 428.19,
+    "date": "2025-11-26",
+    "hour": 23
+  },
+  {
+    "ad_id": 169,
+    "campaign_id": 2,
+    "impressions": 4948,
+    "clicks": 206,
+    "leads": 44,
+    "cost": 376.9,
+    "date": "2025-11-20",
+    "hour": 0
+  },
+  {
+    "ad_id": 170,
+    "campaign_id": 2,
+    "impressions": 9697,
+    "clicks": 575,
+    "leads": 74,
+    "cost": 163.13,
+    "date": "2025-11-20",
+    "hour": 1
+  },
+  {
+    "ad_id": 171,
+    "campaign_id": 2,
+    "impressions": 8225,
+    "clicks": 50,
+    "leads": 9,
+    "cost": 235.87,
+    "date": "2025-11-20",
+    "hour": 2
+  },
+  {
+    "ad_id": 172,
+    "campaign_id": 2,
+    "impressions": 9594,
+    "clicks": 590,
+    "leads": 116,
+    "cost": 10.21,
+    "date": "2025-11-20",
+    "hour": 3
+  },
+  {
+    "ad_id": 173,
+    "campaign_id": 2,
+    "impressions": 6914,
+    "clicks": 143,
+    "leads": 0,
+    "cost": 82.28,
+    "date": "2025-11-20",
+    "hour": 4
+  },
+  {
+    "ad_id": 174,
+    "campaign_id": 2,
+    "impressions": 5642,
+    "clicks": 502,
+    "leads": 114,
+    "cost": 153.8,
+    "date": "2025-11-20",
+    "hour": 5
+  },
+  {
+    "ad_id": 175,
+    "campaign_id": 2,
+    "impressions": 8378,
+    "clicks": 730,
+    "leads": 20,
+    "cost": 255.43,
+    "date": "2025-11-20",
+    "hour": 6
+  },
+  {
+    "ad_id": 176,
+    "campaign_id": 2,
+    "impressions": 8970,
+    "clicks": 15,
+    "leads": 2,
+    "cost": 226.09,
+    "date": "2025-11-20",
+    "hour": 7
+  },
+  {
+    "ad_id": 177,
+    "campaign_id": 2,
+    "impressions": 8155,
+    "clicks": 378,
+    "leads": 75,
+    "cost": 490.84,
+    "date": "2025-11-20",
+    "hour": 8
+  },
+  {
+    "ad_id": 178,
+    "campaign_id": 2,
+    "impressions": 9818,
+    "clicks": 312,
+    "leads": 85,
+    "cost": 322.36,
+    "date": "2025-11-20",
+    "hour": 9
+  },
+  {
+    "ad_id": 179,
+    "campaign_id": 2,
+    "impressions": 4636,
+    "clicks": 259,
+    "leads": 48,
+    "cost": 379.53,
+    "date": "2025-11-20",
+    "hour": 10
+  },
+  {
+    "ad_id": 180,
+    "campaign_id": 2,
+    "impressions": 3420,
+    "clicks": 259,
+    "leads": 19,
+    "cost": 30.26,
+    "date": "2025-11-20",
+    "hour": 11
+  },
+  {
+    "ad_id": 181,
+    "campaign_id": 2,
+    "impressions": 1685,
+    "clicks": 75,
+    "leads": 10,
+    "cost": 132.68,
+    "date": "2025-11-20",
+    "hour": 12
+  },
+  {
+    "ad_id": 182,
+    "campaign_id": 2,
+    "impressions": 8874,
+    "clicks": 536,
+    "leads": 117,
+    "cost": 392.53,
+    "date": "2025-11-20",
+    "hour": 13
+  },
+  {
+    "ad_id": 183,
+    "campaign_id": 2,
+    "impressions": 9674,
+    "clicks": 623,
+    "leads": 164,
+    "cost": 120.37,
+    "date": "2025-11-20",
+    "hour": 14
+  },
+  {
+    "ad_id": 184,
+    "campaign_id": 2,
+    "impressions": 7613,
+    "clicks": 623,
+    "leads": 2,
+    "cost": 415.34,
+    "date": "2025-11-20",
+    "hour": 15
+  },
+  {
+    "ad_id": 185,
+    "campaign_id": 2,
+    "impressions": 7651,
+    "clicks": 568,
+    "leads": 96,
+    "cost": 273.93,
+    "date": "2025-11-20",
+    "hour": 16
+  },
+  {
+    "ad_id": 186,
+    "campaign_id": 2,
+    "impressions": 9679,
+    "clicks": 252,
+    "leads": 43,
+    "cost": 177.33,
+    "date": "2025-11-20",
+    "hour": 17
+  },
+  {
+    "ad_id": 187,
+    "campaign_id": 2,
+    "impressions": 5692,
+    "clicks": 510,
+    "leads": 136,
+    "cost": 91.46,
+    "date": "2025-11-20",
+    "hour": 18
+  },
+  {
+    "ad_id": 188,
+    "campaign_id": 2,
+    "impressions": 931,
+    "clicks": 22,
+    "leads": 3,
+    "cost": 63.2,
+    "date": "2025-11-20",
+    "hour": 19
+  },
+  {
+    "ad_id": 189,
+    "campaign_id": 2,
+    "impressions": 9273,
+    "clicks": 470,
+    "leads": 110,
+    "cost": 352.08,
+    "date": "2025-11-20",
+    "hour": 20
+  },
+  {
+    "ad_id": 190,
+    "campaign_id": 2,
+    "impressions": 8248,
+    "clicks": 727,
+    "leads": 34,
+    "cost": 321.22,
+    "date": "2025-11-20",
+    "hour": 21
+  },
+  {
+    "ad_id": 191,
+    "campaign_id": 2,
+    "impressions": 350,
+    "clicks": 9,
+    "leads": 0,
+    "cost": 380.26,
+    "date": "2025-11-20",
+    "hour": 22
+  },
+  {
+    "ad_id": 192,
+    "campaign_id": 2,
+    "impressions": 9383,
+    "clicks": 288,
+    "leads": 36,
+    "cost": 382.08,
+    "date": "2025-11-20",
+    "hour": 23
+  },
+  {
+    "ad_id": 193,
+    "campaign_id": 2,
+    "impressions": 9220,
+    "clicks": 153,
+    "leads": 26,
+    "cost": 170.7,
+    "date": "2025-11-21",
+    "hour": 0
+  },
+  {
+    "ad_id": 194,
+    "campaign_id": 2,
+    "impressions": 2828,
+    "clicks": 179,
+    "leads": 25,
+    "cost": 158.96,
+    "date": "2025-11-21",
+    "hour": 1
+  },
+  {
+    "ad_id": 195,
+    "campaign_id": 2,
+    "impressions": 9775,
+    "clicks": 464,
+    "leads": 116,
+    "cost": 189.22,
+    "date": "2025-11-21",
+    "hour": 2
+  },
+  {
+    "ad_id": 196,
+    "campaign_id": 2,
+    "impressions": 9518,
+    "clicks": 148,
+    "leads": 27,
+    "cost": 169.34,
+    "date": "2025-11-21",
+    "hour": 3
+  },
+  {
+    "ad_id": 197,
+    "campaign_id": 2,
+    "impressions": 1492,
+    "clicks": 77,
+    "leads": 18,
+    "cost": 165.7,
+    "date": "2025-11-21",
+    "hour": 4
+  },
+  {
+    "ad_id": 198,
+    "campaign_id": 2,
+    "impressions": 9354,
+    "clicks": 87,
+    "leads": 11,
+    "cost": 324.2,
+    "date": "2025-11-21",
+    "hour": 5
+  },
+  {
+    "ad_id": 199,
+    "campaign_id": 2,
+    "impressions": 4894,
+    "clicks": 156,
+    "leads": 36,
+    "cost": 339.62,
+    "date": "2025-11-21",
+    "hour": 6
+  },
+  {
+    "ad_id": 200,
+    "campaign_id": 2,
+    "impressions": 6946,
+    "clicks": 13,
+    "leads": 2,
+    "cost": 432.22,
+    "date": "2025-11-21",
+    "hour": 7
+  },
+  {
+    "ad_id": 201,
+    "campaign_id": 2,
+    "impressions": 6937,
+    "clicks": 377,
+    "leads": 32,
+    "cost": 470.79,
+    "date": "2025-11-21",
+    "hour": 8
+  },
+  {
+    "ad_id": 202,
+    "campaign_id": 2,
+    "impressions": 6742,
+    "clicks": 544,
+    "leads": 58,
+    "cost": 272.19,
+    "date": "2025-11-21",
+    "hour": 9
+  },
+  {
+    "ad_id": 203,
+    "campaign_id": 2,
+    "impressions": 6538,
+    "clicks": 91,
+    "leads": 13,
+    "cost": 421.85,
+    "date": "2025-11-21",
+    "hour": 10
+  },
+  {
+    "ad_id": 204,
+    "campaign_id": 2,
+    "impressions": 8339,
+    "clicks": 44,
+    "leads": 7,
+    "cost": 219.83,
+    "date": "2025-11-21",
+    "hour": 11
+  },
+  {
+    "ad_id": 205,
+    "campaign_id": 2,
+    "impressions": 9269,
+    "clicks": 124,
+    "leads": 27,
+    "cost": 248.58,
+    "date": "2025-11-21",
+    "hour": 12
+  },
+  {
+    "ad_id": 206,
+    "campaign_id": 2,
+    "impressions": 5448,
+    "clicks": 190,
+    "leads": 28,
+    "cost": 208.73,
+    "date": "2025-11-21",
+    "hour": 13
+  },
+  {
+    "ad_id": 207,
+    "campaign_id": 2,
+    "impressions": 7785,
+    "clicks": 64,
+    "leads": 16,
+    "cost": 491.95,
+    "date": "2025-11-21",
+    "hour": 14
+  },
+  {
+    "ad_id": 208,
+    "campaign_id": 2,
+    "impressions": 2888,
+    "clicks": 10,
+    "leads": 1,
+    "cost": 167.54,
+    "date": "2025-11-21",
+    "hour": 15
+  },
+  {
+    "ad_id": 209,
+    "campaign_id": 2,
+    "impressions": 1339,
+    "clicks": 132,
+    "leads": 20,
+    "cost": 386.83,
+    "date": "2025-11-21",
+    "hour": 16
+  },
+  {
+    "ad_id": 210,
+    "campaign_id": 2,
+    "impressions": 9638,
+    "clicks": 774,
+    "leads": 193,
+    "cost": 359.61,
+    "date": "2025-11-21",
+    "hour": 17
+  },
+  {
+    "ad_id": 211,
+    "campaign_id": 2,
+    "impressions": 2724,
+    "clicks": 183,
+    "leads": 23,
+    "cost": 25.36,
+    "date": "2025-11-21",
+    "hour": 18
+  },
+  {
+    "ad_id": 212,
+    "campaign_id": 2,
+    "impressions": 8460,
+    "clicks": 238,
+    "leads": 64,
+    "cost": 480.91,
+    "date": "2025-11-21",
+    "hour": 19
+  },
+  {
+    "ad_id": 213,
+    "campaign_id": 2,
+    "impressions": 9787,
+    "clicks": 609,
+    "leads": 105,
+    "cost": 97.32,
+    "date": "2025-11-21",
+    "hour": 20
+  },
+  {
+    "ad_id": 214,
+    "campaign_id": 2,
+    "impressions": 7296,
+    "clicks": 72,
+    "leads": 14,
+    "cost": 46.72,
+    "date": "2025-11-21",
+    "hour": 21
+  },
+  {
+    "ad_id": 215,
+    "campaign_id": 2,
+    "impressions": 7741,
+    "clicks": 322,
+    "leads": 81,
+    "cost": 366.19,
+    "date": "2025-11-21",
+    "hour": 22
+  },
+  {
+    "ad_id": 216,
+    "campaign_id": 2,
+    "impressions": 8376,
+    "clicks": 837,
+    "leads": 141,
+    "cost": 221.85,
+    "date": "2025-11-21",
+    "hour": 23
+  },
+  {
+    "ad_id": 217,
+    "campaign_id": 2,
+    "impressions": 2280,
+    "clicks": 34,
+    "leads": 3,
+    "cost": 177.96,
+    "date": "2025-11-22",
+    "hour": 0
+  },
+  {
+    "ad_id": 218,
+    "campaign_id": 2,
+    "impressions": 2670,
+    "clicks": 223,
+    "leads": 49,
+    "cost": 345.52,
+    "date": "2025-11-22",
+    "hour": 1
+  },
+  {
+    "ad_id": 219,
+    "campaign_id": 2,
+    "impressions": 3108,
+    "clicks": 292,
+    "leads": 28,
+    "cost": 81.21,
+    "date": "2025-11-22",
+    "hour": 2
+  },
+  {
+    "ad_id": 220,
+    "campaign_id": 2,
+    "impressions": 6878,
+    "clicks": 38,
+    "leads": 1,
+    "cost": 222.98,
+    "date": "2025-11-22",
+    "hour": 3
+  },
+  {
+    "ad_id": 221,
+    "campaign_id": 2,
+    "impressions": 5816,
+    "clicks": 532,
+    "leads": 37,
+    "cost": 177.34,
+    "date": "2025-11-22",
+    "hour": 4
+  },
+  {
+    "ad_id": 222,
+    "campaign_id": 2,
+    "impressions": 9838,
+    "clicks": 319,
+    "leads": 89,
+    "cost": 333.57,
+    "date": "2025-11-22",
+    "hour": 5
+  },
+  {
+    "ad_id": 223,
+    "campaign_id": 2,
+    "impressions": 1593,
+    "clicks": 43,
+    "leads": 6,
+    "cost": 402.87,
+    "date": "2025-11-22",
+    "hour": 6
+  },
+  {
+    "ad_id": 224,
+    "campaign_id": 2,
+    "impressions": 2433,
+    "clicks": 91,
+    "leads": 8,
+    "cost": 41.49,
+    "date": "2025-11-22",
+    "hour": 7
+  },
+  {
+    "ad_id": 225,
+    "campaign_id": 2,
+    "impressions": 6254,
+    "clicks": 530,
+    "leads": 73,
+    "cost": 51.88,
+    "date": "2025-11-22",
+    "hour": 8
+  },
+  {
+    "ad_id": 226,
+    "campaign_id": 2,
+    "impressions": 5979,
+    "clicks": 344,
+    "leads": 20,
+    "cost": 162.8,
+    "date": "2025-11-22",
+    "hour": 9
+  },
+  {
+    "ad_id": 227,
+    "campaign_id": 2,
+    "impressions": 749,
+    "clicks": 52,
+    "leads": 10,
+    "cost": 270.68,
+    "date": "2025-11-22",
+    "hour": 10
+  },
+  {
+    "ad_id": 228,
+    "campaign_id": 2,
+    "impressions": 2071,
+    "clicks": 14,
+    "leads": 0,
+    "cost": 337.23,
+    "date": "2025-11-22",
+    "hour": 11
+  },
+  {
+    "ad_id": 229,
+    "campaign_id": 2,
+    "impressions": 4177,
+    "clicks": 151,
+    "leads": 26,
+    "cost": 325.72,
+    "date": "2025-11-22",
+    "hour": 12
+  },
+  {
+    "ad_id": 230,
+    "campaign_id": 2,
+    "impressions": 9440,
+    "clicks": 525,
+    "leads": 116,
+    "cost": 184.42,
+    "date": "2025-11-22",
+    "hour": 13
+  },
+  {
+    "ad_id": 231,
+    "campaign_id": 2,
+    "impressions": 5708,
+    "clicks": 503,
+    "leads": 16,
+    "cost": 404.64,
+    "date": "2025-11-22",
+    "hour": 14
+  },
+  {
+    "ad_id": 232,
+    "campaign_id": 2,
+    "impressions": 5148,
+    "clicks": 241,
+    "leads": 13,
+    "cost": 265.74,
+    "date": "2025-11-22",
+    "hour": 15
+  },
+  {
+    "ad_id": 233,
+    "campaign_id": 2,
+    "impressions": 4356,
+    "clicks": 317,
+    "leads": 6,
+    "cost": 147.73,
+    "date": "2025-11-22",
+    "hour": 16
+  },
+  {
+    "ad_id": 234,
+    "campaign_id": 2,
+    "impressions": 6355,
+    "clicks": 318,
+    "leads": 26,
+    "cost": 304.03,
+    "date": "2025-11-22",
+    "hour": 17
+  },
+  {
+    "ad_id": 235,
+    "campaign_id": 2,
+    "impressions": 4289,
+    "clicks": 392,
+    "leads": 59,
+    "cost": 475.76,
+    "date": "2025-11-22",
+    "hour": 18
+  },
+  {
+    "ad_id": 236,
+    "campaign_id": 2,
+    "impressions": 5553,
+    "clicks": 544,
+    "leads": 124,
+    "cost": 327.61,
+    "date": "2025-11-22",
+    "hour": 19
+  },
+  {
+    "ad_id": 237,
+    "campaign_id": 2,
+    "impressions": 2618,
+    "clicks": 62,
+    "leads": 12,
+    "cost": 261.56,
+    "date": "2025-11-22",
+    "hour": 20
+  },
+  {
+    "ad_id": 238,
+    "campaign_id": 2,
+    "impressions": 7666,
+    "clicks": 600,
+    "leads": 45,
+    "cost": 358.96,
+    "date": "2025-11-22",
+    "hour": 21
+  },
+  {
+    "ad_id": 239,
+    "campaign_id": 2,
+    "impressions": 5346,
+    "clicks": 466,
+    "leads": 27,
+    "cost": 421.28,
+    "date": "2025-11-22",
+    "hour": 22
+  },
+  {
+    "ad_id": 240,
+    "campaign_id": 2,
+    "impressions": 8932,
+    "clicks": 712,
+    "leads": 130,
+    "cost": 467.37,
+    "date": "2025-11-22",
+    "hour": 23
+  },
+  {
+    "ad_id": 241,
+    "campaign_id": 2,
+    "impressions": 8068,
+    "clicks": 387,
+    "leads": 79,
+    "cost": 203.7,
+    "date": "2025-11-23",
+    "hour": 0
+  },
+  {
+    "ad_id": 242,
+    "campaign_id": 2,
+    "impressions": 9191,
+    "clicks": 799,
+    "leads": 235,
+    "cost": 162.06,
+    "date": "2025-11-23",
+    "hour": 1
+  },
+  {
+    "ad_id": 243,
+    "campaign_id": 2,
+    "impressions": 6520,
+    "clicks": 229,
+    "leads": 16,
+    "cost": 351.0,
+    "date": "2025-11-23",
+    "hour": 2
+  },
+  {
+    "ad_id": 244,
+    "campaign_id": 2,
+    "impressions": 5751,
+    "clicks": 96,
+    "leads": 27,
+    "cost": 121.96,
+    "date": "2025-11-23",
+    "hour": 3
+  },
+  {
+    "ad_id": 245,
+    "campaign_id": 2,
+    "impressions": 1910,
+    "clicks": 126,
+    "leads": 4,
+    "cost": 490.7,
+    "date": "2025-11-23",
+    "hour": 4
+  },
+  {
+    "ad_id": 246,
+    "campaign_id": 2,
+    "impressions": 2319,
+    "clicks": 3,
+    "leads": 0,
+    "cost": 75.94,
+    "date": "2025-11-23",
+    "hour": 5
+  },
+  {
+    "ad_id": 247,
+    "campaign_id": 2,
+    "impressions": 5503,
+    "clicks": 520,
+    "leads": 118,
+    "cost": 400.01,
+    "date": "2025-11-23",
+    "hour": 6
+  },
+  {
+    "ad_id": 248,
+    "campaign_id": 2,
+    "impressions": 3267,
+    "clicks": 211,
+    "leads": 8,
+    "cost": 270.77,
+    "date": "2025-11-23",
+    "hour": 7
+  },
+  {
+    "ad_id": 249,
+    "campaign_id": 2,
+    "impressions": 9348,
+    "clicks": 749,
+    "leads": 27,
+    "cost": 326.16,
+    "date": "2025-11-23",
+    "hour": 8
+  },
+  {
+    "ad_id": 250,
+    "campaign_id": 2,
+    "impressions": 6651,
+    "clicks": 643,
+    "leads": 3,
+    "cost": 244.19,
+    "date": "2025-11-23",
+    "hour": 9
+  },
+  {
+    "ad_id": 251,
+    "campaign_id": 2,
+    "impressions": 2780,
+    "clicks": 204,
+    "leads": 17,
+    "cost": 165.55,
+    "date": "2025-11-23",
+    "hour": 10
+  },
+  {
+    "ad_id": 252,
+    "campaign_id": 2,
+    "impressions": 9508,
+    "clicks": 518,
+    "leads": 84,
+    "cost": 10.96,
+    "date": "2025-11-23",
+    "hour": 11
+  },
+  {
+    "ad_id": 253,
+    "campaign_id": 2,
+    "impressions": 8013,
+    "clicks": 552,
+    "leads": 132,
+    "cost": 392.4,
+    "date": "2025-11-23",
+    "hour": 12
+  },
+  {
+    "ad_id": 254,
+    "campaign_id": 2,
+    "impressions": 4729,
+    "clicks": 129,
+    "leads": 18,
+    "cost": 118.98,
+    "date": "2025-11-23",
+    "hour": 13
+  },
+  {
+    "ad_id": 255,
+    "campaign_id": 2,
+    "impressions": 1837,
+    "clicks": 123,
+    "leads": 0,
+    "cost": 408.21,
+    "date": "2025-11-23",
+    "hour": 14
+  },
+  {
+    "ad_id": 256,
+    "campaign_id": 2,
+    "impressions": 2491,
+    "clicks": 187,
+    "leads": 36,
+    "cost": 423.96,
+    "date": "2025-11-23",
+    "hour": 15
+  },
+  {
+    "ad_id": 257,
+    "campaign_id": 2,
+    "impressions": 5830,
+    "clicks": 147,
+    "leads": 31,
+    "cost": 169.25,
+    "date": "2025-11-23",
+    "hour": 16
+  },
+  {
+    "ad_id": 258,
+    "campaign_id": 2,
+    "impressions": 4572,
+    "clicks": 400,
+    "leads": 105,
+    "cost": 126.62,
+    "date": "2025-11-23",
+    "hour": 17
+  },
+  {
+    "ad_id": 259,
+    "campaign_id": 2,
+    "impressions": 1248,
+    "clicks": 39,
+    "leads": 11,
+    "cost": 98.07,
+    "date": "2025-11-23",
+    "hour": 18
+  },
+  {
+    "ad_id": 260,
+    "campaign_id": 2,
+    "impressions": 6156,
+    "clicks": 212,
+    "leads": 22,
+    "cost": 171.88,
+    "date": "2025-11-23",
+    "hour": 19
+  },
+  {
+    "ad_id": 261,
+    "campaign_id": 2,
+    "impressions": 3531,
+    "clicks": 64,
+    "leads": 19,
+    "cost": 344.79,
+    "date": "2025-11-23",
+    "hour": 20
+  },
+  {
+    "ad_id": 262,
+    "campaign_id": 2,
+    "impressions": 3702,
+    "clicks": 43,
+    "leads": 9,
+    "cost": 203.09,
+    "date": "2025-11-23",
+    "hour": 21
+  },
+  {
+    "ad_id": 263,
+    "campaign_id": 2,
+    "impressions": 3867,
+    "clicks": 220,
+    "leads": 34,
+    "cost": 25.11,
+    "date": "2025-11-23",
+    "hour": 22
+  },
+  {
+    "ad_id": 264,
+    "campaign_id": 2,
+    "impressions": 6910,
+    "clicks": 37,
+    "leads": 6,
+    "cost": 290.86,
+    "date": "2025-11-23",
+    "hour": 23
+  },
+  {
+    "ad_id": 265,
+    "campaign_id": 2,
+    "impressions": 9290,
+    "clicks": 63,
+    "leads": 14,
+    "cost": 371.39,
+    "date": "2025-11-24",
+    "hour": 0
+  },
+  {
+    "ad_id": 266,
+    "campaign_id": 2,
+    "impressions": 8134,
+    "clicks": 61,
+    "leads": 12,
+    "cost": 155.12,
+    "date": "2025-11-24",
+    "hour": 1
+  },
+  {
+    "ad_id": 267,
+    "campaign_id": 2,
+    "impressions": 1486,
+    "clicks": 55,
+    "leads": 4,
+    "cost": 358.27,
+    "date": "2025-11-24",
+    "hour": 2
+  },
+  {
+    "ad_id": 268,
+    "campaign_id": 2,
+    "impressions": 1561,
+    "clicks": 43,
+    "leads": 11,
+    "cost": 473.43,
+    "date": "2025-11-24",
+    "hour": 3
+  },
+  {
+    "ad_id": 269,
+    "campaign_id": 2,
+    "impressions": 411,
+    "clicks": 29,
+    "leads": 7,
+    "cost": 171.07,
+    "date": "2025-11-24",
+    "hour": 4
+  },
+  {
+    "ad_id": 270,
+    "campaign_id": 2,
+    "impressions": 9506,
+    "clicks": 493,
+    "leads": 69,
+    "cost": 234.93,
+    "date": "2025-11-24",
+    "hour": 5
+  },
+  {
+    "ad_id": 271,
+    "campaign_id": 2,
+    "impressions": 3015,
+    "clicks": 214,
+    "leads": 49,
+    "cost": 330.02,
+    "date": "2025-11-24",
+    "hour": 6
+  },
+  {
+    "ad_id": 272,
+    "campaign_id": 2,
+    "impressions": 5143,
+    "clicks": 322,
+    "leads": 14,
+    "cost": 306.99,
+    "date": "2025-11-24",
+    "hour": 7
+  },
+  {
+    "ad_id": 273,
+    "campaign_id": 2,
+    "impressions": 5875,
+    "clicks": 138,
+    "leads": 38,
+    "cost": 27.71,
+    "date": "2025-11-24",
+    "hour": 8
+  },
+  {
+    "ad_id": 274,
+    "campaign_id": 2,
+    "impressions": 7806,
+    "clicks": 728,
+    "leads": 142,
+    "cost": 315.11,
+    "date": "2025-11-24",
+    "hour": 9
+  },
+  {
+    "ad_id": 275,
+    "campaign_id": 2,
+    "impressions": 8069,
+    "clicks": 727,
+    "leads": 92,
+    "cost": 161.3,
+    "date": "2025-11-24",
+    "hour": 10
+  },
+  {
+    "ad_id": 276,
+    "campaign_id": 2,
+    "impressions": 9625,
+    "clicks": 637,
+    "leads": 52,
+    "cost": 17.87,
+    "date": "2025-11-24",
+    "hour": 11
+  },
+  {
+    "ad_id": 277,
+    "campaign_id": 2,
+    "impressions": 6000,
+    "clicks": 470,
+    "leads": 60,
+    "cost": 222.33,
+    "date": "2025-11-24",
+    "hour": 12
+  },
+  {
+    "ad_id": 278,
+    "campaign_id": 2,
+    "impressions": 7027,
+    "clicks": 454,
+    "leads": 135,
+    "cost": 328.72,
+    "date": "2025-11-24",
+    "hour": 13
+  },
+  {
+    "ad_id": 279,
+    "campaign_id": 2,
+    "impressions": 6445,
+    "clicks": 297,
+    "leads": 61,
+    "cost": 218.83,
+    "date": "2025-11-24",
+    "hour": 14
+  },
+  {
+    "ad_id": 280,
+    "campaign_id": 2,
+    "impressions": 4171,
+    "clicks": 68,
+    "leads": 1,
+    "cost": 243.19,
+    "date": "2025-11-24",
+    "hour": 15
+  },
+  {
+    "ad_id": 281,
+    "campaign_id": 2,
+    "impressions": 5461,
+    "clicks": 6,
+    "leads": 1,
+    "cost": 58.59,
+    "date": "2025-11-24",
+    "hour": 16
+  },
+  {
+    "ad_id": 282,
+    "campaign_id": 2,
+    "impressions": 161,
+    "clicks": 1,
+    "leads": 0,
+    "cost": 114.63,
+    "date": "2025-11-24",
+    "hour": 17
+  },
+  {
+    "ad_id": 283,
+    "campaign_id": 2,
+    "impressions": 8278,
+    "clicks": 707,
+    "leads": 170,
+    "cost": 324.79,
+    "date": "2025-11-24",
+    "hour": 18
+  },
+  {
+    "ad_id": 284,
+    "campaign_id": 2,
+    "impressions": 9350,
+    "clicks": 475,
+    "leads": 93,
+    "cost": 164.44,
+    "date": "2025-11-24",
+    "hour": 19
+  },
+  {
+    "ad_id": 285,
+    "campaign_id": 2,
+    "impressions": 6386,
+    "clicks": 99,
+    "leads": 29,
+    "cost": 365.54,
+    "date": "2025-11-24",
+    "hour": 20
+  },
+  {
+    "ad_id": 286,
+    "campaign_id": 2,
+    "impressions": 4941,
+    "clicks": 188,
+    "leads": 34,
+    "cost": 194.15,
+    "date": "2025-11-24",
+    "hour": 21
+  },
+  {
+    "ad_id": 287,
+    "campaign_id": 2,
+    "impressions": 7986,
+    "clicks": 295,
+    "leads": 33,
+    "cost": 55.66,
+    "date": "2025-11-24",
+    "hour": 22
+  },
+  {
+    "ad_id": 288,
+    "campaign_id": 2,
+    "impressions": 2298,
+    "clicks": 29,
+    "leads": 3,
+    "cost": 138.63,
+    "date": "2025-11-24",
+    "hour": 23
+  },
+  {
+    "ad_id": 289,
+    "campaign_id": 2,
+    "impressions": 1295,
+    "clicks": 69,
+    "leads": 14,
+    "cost": 92.91,
+    "date": "2025-11-25",
+    "hour": 0
+  },
+  {
+    "ad_id": 290,
+    "campaign_id": 2,
+    "impressions": 8164,
+    "clicks": 663,
+    "leads": 15,
+    "cost": 56.86,
+    "date": "2025-11-25",
+    "hour": 1
+  },
+  {
+    "ad_id": 291,
+    "campaign_id": 2,
+    "impressions": 5994,
+    "clicks": 308,
+    "leads": 51,
+    "cost": 484.17,
+    "date": "2025-11-25",
+    "hour": 2
+  },
+  {
+    "ad_id": 292,
+    "campaign_id": 2,
+    "impressions": 6075,
+    "clicks": 186,
+    "leads": 8,
+    "cost": 148.68,
+    "date": "2025-11-25",
+    "hour": 3
+  },
+  {
+    "ad_id": 293,
+    "campaign_id": 2,
+    "impressions": 350,
+    "clicks": 17,
+    "leads": 4,
+    "cost": 174.18,
+    "date": "2025-11-25",
+    "hour": 4
+  },
+  {
+    "ad_id": 294,
+    "campaign_id": 2,
+    "impressions": 4261,
+    "clicks": 382,
+    "leads": 98,
+    "cost": 457.8,
+    "date": "2025-11-25",
+    "hour": 5
+  },
+  {
+    "ad_id": 295,
+    "campaign_id": 2,
+    "impressions": 5569,
+    "clicks": 100,
+    "leads": 18,
+    "cost": 497.83,
+    "date": "2025-11-25",
+    "hour": 6
+  },
+  {
+    "ad_id": 296,
+    "campaign_id": 2,
+    "impressions": 8979,
+    "clicks": 792,
+    "leads": 158,
+    "cost": 349.58,
+    "date": "2025-11-25",
+    "hour": 7
+  },
+  {
+    "ad_id": 297,
+    "campaign_id": 2,
+    "impressions": 1474,
+    "clicks": 6,
+    "leads": 1,
+    "cost": 494.99,
+    "date": "2025-11-25",
+    "hour": 8
+  },
+  {
+    "ad_id": 298,
+    "campaign_id": 2,
+    "impressions": 5272,
+    "clicks": 178,
+    "leads": 38,
+    "cost": 232.27,
+    "date": "2025-11-25",
+    "hour": 9
+  },
+  {
+    "ad_id": 299,
+    "campaign_id": 2,
+    "impressions": 2976,
+    "clicks": 291,
+    "leads": 26,
+    "cost": 455.25,
+    "date": "2025-11-25",
+    "hour": 10
+  },
+  {
+    "ad_id": 300,
+    "campaign_id": 2,
+    "impressions": 4124,
+    "clicks": 289,
+    "leads": 8,
+    "cost": 233.01,
+    "date": "2025-11-25",
+    "hour": 11
+  },
+  {
+    "ad_id": 301,
+    "campaign_id": 2,
+    "impressions": 5403,
+    "clicks": 212,
+    "leads": 7,
+    "cost": 152.22,
+    "date": "2025-11-25",
+    "hour": 12
+  },
+  {
+    "ad_id": 302,
+    "campaign_id": 2,
+    "impressions": 6698,
+    "clicks": 118,
+    "leads": 22,
+    "cost": 413.66,
+    "date": "2025-11-25",
+    "hour": 13
+  },
+  {
+    "ad_id": 303,
+    "campaign_id": 2,
+    "impressions": 6134,
+    "clicks": 374,
+    "leads": 38,
+    "cost": 345.35,
+    "date": "2025-11-25",
+    "hour": 14
+  },
+  {
+    "ad_id": 304,
+    "campaign_id": 2,
+    "impressions": 2093,
+    "clicks": 151,
+    "leads": 2,
+    "cost": 128.91,
+    "date": "2025-11-25",
+    "hour": 15
+  },
+  {
+    "ad_id": 305,
+    "campaign_id": 2,
+    "impressions": 3858,
+    "clicks": 94,
+    "leads": 28,
+    "cost": 325.78,
+    "date": "2025-11-25",
+    "hour": 16
+  },
+  {
+    "ad_id": 306,
+    "campaign_id": 2,
+    "impressions": 6297,
+    "clicks": 336,
+    "leads": 66,
+    "cost": 16.89,
+    "date": "2025-11-25",
+    "hour": 17
+  },
+  {
+    "ad_id": 307,
+    "campaign_id": 2,
+    "impressions": 7476,
+    "clicks": 495,
+    "leads": 129,
+    "cost": 492.12,
+    "date": "2025-11-25",
+    "hour": 18
+  },
+  {
+    "ad_id": 308,
+    "campaign_id": 2,
+    "impressions": 9545,
+    "clicks": 602,
+    "leads": 132,
+    "cost": 232.22,
+    "date": "2025-11-25",
+    "hour": 19
+  },
+  {
+    "ad_id": 309,
+    "campaign_id": 2,
+    "impressions": 2692,
+    "clicks": 233,
+    "leads": 10,
+    "cost": 248.65,
+    "date": "2025-11-25",
+    "hour": 20
+  },
+  {
+    "ad_id": 310,
+    "campaign_id": 2,
+    "impressions": 280,
+    "clicks": 5,
+    "leads": 0,
+    "cost": 496.61,
+    "date": "2025-11-25",
+    "hour": 21
+  },
+  {
+    "ad_id": 311,
+    "campaign_id": 2,
+    "impressions": 9908,
+    "clicks": 372,
+    "leads": 95,
+    "cost": 308.22,
+    "date": "2025-11-25",
+    "hour": 22
+  },
+  {
+    "ad_id": 312,
+    "campaign_id": 2,
+    "impressions": 6957,
+    "clicks": 388,
+    "leads": 61,
+    "cost": 197.98,
+    "date": "2025-11-25",
+    "hour": 23
+  },
+  {
+    "ad_id": 313,
+    "campaign_id": 2,
+    "impressions": 8800,
+    "clicks": 42,
+    "leads": 8,
+    "cost": 116.21,
+    "date": "2025-11-26",
+    "hour": 0
+  },
+  {
+    "ad_id": 314,
+    "campaign_id": 2,
+    "impressions": 3953,
+    "clicks": 226,
+    "leads": 31,
+    "cost": 213.76,
+    "date": "2025-11-26",
+    "hour": 1
+  },
+  {
+    "ad_id": 315,
+    "campaign_id": 2,
+    "impressions": 1542,
+    "clicks": 151,
+    "leads": 11,
+    "cost": 129.72,
+    "date": "2025-11-26",
+    "hour": 2
+  },
+  {
+    "ad_id": 316,
+    "campaign_id": 2,
+    "impressions": 5773,
+    "clicks": 321,
+    "leads": 10,
+    "cost": 187.15,
+    "date": "2025-11-26",
+    "hour": 3
+  },
+  {
+    "ad_id": 317,
+    "campaign_id": 2,
+    "impressions": 5421,
+    "clicks": 163,
+    "leads": 17,
+    "cost": 95.72,
+    "date": "2025-11-26",
+    "hour": 4
+  },
+  {
+    "ad_id": 318,
+    "campaign_id": 2,
+    "impressions": 9253,
+    "clicks": 773,
+    "leads": 8,
+    "cost": 332.36,
+    "date": "2025-11-26",
+    "hour": 5
+  },
+  {
+    "ad_id": 319,
+    "campaign_id": 2,
+    "impressions": 9617,
+    "clicks": 101,
+    "leads": 15,
+    "cost": 103.95,
+    "date": "2025-11-26",
+    "hour": 6
+  },
+  {
+    "ad_id": 320,
+    "campaign_id": 2,
+    "impressions": 6344,
+    "clicks": 85,
+    "leads": 7,
+    "cost": 422.73,
+    "date": "2025-11-26",
+    "hour": 7
+  },
+  {
+    "ad_id": 321,
+    "campaign_id": 2,
+    "impressions": 5133,
+    "clicks": 71,
+    "leads": 17,
+    "cost": 140.04,
+    "date": "2025-11-26",
+    "hour": 8
+  },
+  {
+    "ad_id": 322,
+    "campaign_id": 2,
+    "impressions": 589,
+    "clicks": 46,
+    "leads": 5,
+    "cost": 196.25,
+    "date": "2025-11-26",
+    "hour": 9
+  },
+  {
+    "ad_id": 323,
+    "campaign_id": 2,
+    "impressions": 4392,
+    "clicks": 39,
+    "leads": 2,
+    "cost": 415.97,
+    "date": "2025-11-26",
+    "hour": 10
+  },
+  {
+    "ad_id": 324,
+    "campaign_id": 2,
+    "impressions": 3819,
+    "clicks": 88,
+    "leads": 17,
+    "cost": 251.72,
+    "date": "2025-11-26",
+    "hour": 11
+  },
+  {
+    "ad_id": 325,
+    "campaign_id": 2,
+    "impressions": 7212,
+    "clicks": 431,
+    "leads": 123,
+    "cost": 92.21,
+    "date": "2025-11-26",
+    "hour": 12
+  },
+  {
+    "ad_id": 326,
+    "campaign_id": 2,
+    "impressions": 2034,
+    "clicks": 64,
+    "leads": 0,
+    "cost": 117.79,
+    "date": "2025-11-26",
+    "hour": 13
+  },
+  {
+    "ad_id": 327,
+    "campaign_id": 2,
+    "impressions": 6695,
+    "clicks": 289,
+    "leads": 59,
+    "cost": 107.06,
+    "date": "2025-11-26",
+    "hour": 14
+  },
+  {
+    "ad_id": 328,
+    "campaign_id": 2,
+    "impressions": 1090,
+    "clicks": 52,
+    "leads": 5,
+    "cost": 27.17,
+    "date": "2025-11-26",
+    "hour": 15
+  },
+  {
+    "ad_id": 329,
+    "campaign_id": 2,
+    "impressions": 8648,
+    "clicks": 501,
+    "leads": 143,
+    "cost": 93.61,
+    "date": "2025-11-26",
+    "hour": 16
+  },
+  {
+    "ad_id": 330,
+    "campaign_id": 2,
+    "impressions": 7156,
+    "clicks": 585,
+    "leads": 140,
+    "cost": 316.13,
+    "date": "2025-11-26",
+    "hour": 17
+  },
+  {
+    "ad_id": 331,
+    "campaign_id": 2,
+    "impressions": 9094,
+    "clicks": 338,
+    "leads": 16,
+    "cost": 133.52,
+    "date": "2025-11-26",
+    "hour": 18
+  },
+  {
+    "ad_id": 332,
+    "campaign_id": 2,
+    "impressions": 8511,
+    "clicks": 147,
+    "leads": 15,
+    "cost": 335.55,
+    "date": "2025-11-26",
+    "hour": 19
+  },
+  {
+    "ad_id": 333,
+    "campaign_id": 2,
+    "impressions": 7052,
+    "clicks": 418,
+    "leads": 38,
+    "cost": 448.78,
+    "date": "2025-11-26",
+    "hour": 20
+  },
+  {
+    "ad_id": 334,
+    "campaign_id": 2,
+    "impressions": 8966,
+    "clicks": 664,
+    "leads": 190,
+    "cost": 193.48,
+    "date": "2025-11-26",
+    "hour": 21
+  },
+  {
+    "ad_id": 335,
+    "campaign_id": 2,
+    "impressions": 1494,
+    "clicks": 93,
+    "leads": 24,
+    "cost": 314.5,
+    "date": "2025-11-26",
+    "hour": 22
+  },
+  {
+    "ad_id": 336,
+    "campaign_id": 2,
+    "impressions": 2536,
+    "clicks": 44,
+    "leads": 9,
+    "cost": 60.22,
+    "date": "2025-11-26",
+    "hour": 23
+  },
+  {
+    "ad_id": 337,
+    "campaign_id": 3,
+    "impressions": 6213,
+    "clicks": 539,
+    "leads": 131,
+    "cost": 478.81,
+    "date": "2025-11-20",
+    "hour": 0
+  },
+  {
+    "ad_id": 338,
+    "campaign_id": 3,
+    "impressions": 5974,
+    "clicks": 547,
+    "leads": 121,
+    "cost": 450.62,
+    "date": "2025-11-20",
+    "hour": 1
+  },
+  {
+    "ad_id": 339,
+    "campaign_id": 3,
+    "impressions": 1340,
+    "clicks": 86,
+    "leads": 0,
+    "cost": 249.5,
+    "date": "2025-11-20",
+    "hour": 2
+  },
+  {
+    "ad_id": 340,
+    "campaign_id": 3,
+    "impressions": 914,
+    "clicks": 77,
+    "leads": 8,
+    "cost": 13.91,
+    "date": "2025-11-20",
+    "hour": 3
+  },
+  {
+    "ad_id": 341,
+    "campaign_id": 3,
+    "impressions": 1473,
+    "clicks": 98,
+    "leads": 12,
+    "cost": 21.34,
+    "date": "2025-11-20",
+    "hour": 4
+  },
+  {
+    "ad_id": 342,
+    "campaign_id": 3,
+    "impressions": 4539,
+    "clicks": 43,
+    "leads": 11,
+    "cost": 496.5,
+    "date": "2025-11-20",
+    "hour": 5
+  },
+  {
+    "ad_id": 343,
+    "campaign_id": 3,
+    "impressions": 2634,
+    "clicks": 147,
+    "leads": 6,
+    "cost": 77.92,
+    "date": "2025-11-20",
+    "hour": 6
+  },
+  {
+    "ad_id": 344,
+    "campaign_id": 3,
+    "impressions": 1158,
+    "clicks": 58,
+    "leads": 8,
+    "cost": 230.36,
+    "date": "2025-11-20",
+    "hour": 7
+  },
+  {
+    "ad_id": 345,
+    "campaign_id": 3,
+    "impressions": 9716,
+    "clicks": 543,
+    "leads": 101,
+    "cost": 122.26,
+    "date": "2025-11-20",
+    "hour": 8
+  },
+  {
+    "ad_id": 346,
+    "campaign_id": 3,
+    "impressions": 5806,
+    "clicks": 45,
+    "leads": 13,
+    "cost": 312.39,
+    "date": "2025-11-20",
+    "hour": 9
+  },
+  {
+    "ad_id": 347,
+    "campaign_id": 3,
+    "impressions": 9439,
+    "clicks": 847,
+    "leads": 198,
+    "cost": 43.85,
+    "date": "2025-11-20",
+    "hour": 10
+  },
+  {
+    "ad_id": 348,
+    "campaign_id": 3,
+    "impressions": 289,
+    "clicks": 12,
+    "leads": 3,
+    "cost": 327.24,
+    "date": "2025-11-20",
+    "hour": 11
+  },
+  {
+    "ad_id": 349,
+    "campaign_id": 3,
+    "impressions": 5619,
+    "clicks": 351,
+    "leads": 76,
+    "cost": 322.47,
+    "date": "2025-11-20",
+    "hour": 12
+  },
+  {
+    "ad_id": 350,
+    "campaign_id": 3,
+    "impressions": 5864,
+    "clicks": 42,
+    "leads": 4,
+    "cost": 351.32,
+    "date": "2025-11-20",
+    "hour": 13
+  },
+  {
+    "ad_id": 351,
+    "campaign_id": 3,
+    "impressions": 6230,
+    "clicks": 18,
+    "leads": 3,
+    "cost": 473.89,
+    "date": "2025-11-20",
+    "hour": 14
+  },
+  {
+    "ad_id": 352,
+    "campaign_id": 3,
+    "impressions": 9667,
+    "clicks": 219,
+    "leads": 45,
+    "cost": 308.29,
+    "date": "2025-11-20",
+    "hour": 15
+  },
+  {
+    "ad_id": 353,
+    "campaign_id": 3,
+    "impressions": 4878,
+    "clicks": 92,
+    "leads": 14,
+    "cost": 436.05,
+    "date": "2025-11-20",
+    "hour": 16
+  },
+  {
+    "ad_id": 354,
+    "campaign_id": 3,
+    "impressions": 5646,
+    "clicks": 260,
+    "leads": 78,
+    "cost": 150.4,
+    "date": "2025-11-20",
+    "hour": 17
+  },
+  {
+    "ad_id": 355,
+    "campaign_id": 3,
+    "impressions": 2870,
+    "clicks": 72,
+    "leads": 7,
+    "cost": 311.7,
+    "date": "2025-11-20",
+    "hour": 18
+  },
+  {
+    "ad_id": 356,
+    "campaign_id": 3,
+    "impressions": 4550,
+    "clicks": 206,
+    "leads": 26,
+    "cost": 240.37,
+    "date": "2025-11-20",
+    "hour": 19
+  },
+  {
+    "ad_id": 357,
+    "campaign_id": 3,
+    "impressions": 6440,
+    "clicks": 237,
+    "leads": 9,
+    "cost": 383.71,
+    "date": "2025-11-20",
+    "hour": 20
+  },
+  {
+    "ad_id": 358,
+    "campaign_id": 3,
+    "impressions": 6922,
+    "clicks": 401,
+    "leads": 64,
+    "cost": 167.21,
+    "date": "2025-11-20",
+    "hour": 21
+  },
+  {
+    "ad_id": 359,
+    "campaign_id": 3,
+    "impressions": 1502,
+    "clicks": 97,
+    "leads": 4,
+    "cost": 331.61,
+    "date": "2025-11-20",
+    "hour": 22
+  },
+  {
+    "ad_id": 360,
+    "campaign_id": 3,
+    "impressions": 6721,
+    "clicks": 537,
+    "leads": 137,
+    "cost": 262.43,
+    "date": "2025-11-20",
+    "hour": 23
+  },
+  {
+    "ad_id": 361,
+    "campaign_id": 3,
+    "impressions": 6146,
+    "clicks": 14,
+    "leads": 2,
+    "cost": 475.79,
+    "date": "2025-11-21",
+    "hour": 0
+  },
+  {
+    "ad_id": 362,
+    "campaign_id": 3,
+    "impressions": 5307,
+    "clicks": 421,
+    "leads": 123,
+    "cost": 343.2,
+    "date": "2025-11-21",
+    "hour": 1
+  },
+  {
+    "ad_id": 363,
+    "campaign_id": 3,
+    "impressions": 5049,
+    "clicks": 199,
+    "leads": 35,
+    "cost": 398.66,
+    "date": "2025-11-21",
+    "hour": 2
+  },
+  {
+    "ad_id": 364,
+    "campaign_id": 3,
+    "impressions": 8158,
+    "clicks": 433,
+    "leads": 44,
+    "cost": 303.57,
+    "date": "2025-11-21",
+    "hour": 3
+  },
+  {
+    "ad_id": 365,
+    "campaign_id": 3,
+    "impressions": 2228,
+    "clicks": 150,
+    "leads": 43,
+    "cost": 65.61,
+    "date": "2025-11-21",
+    "hour": 4
+  },
+  {
+    "ad_id": 366,
+    "campaign_id": 3,
+    "impressions": 165,
+    "clicks": 12,
+    "leads": 2,
+    "cost": 66.71,
+    "date": "2025-11-21",
+    "hour": 5
+  },
+  {
+    "ad_id": 367,
+    "campaign_id": 3,
+    "impressions": 653,
+    "clicks": 23,
+    "leads": 1,
+    "cost": 91.71,
+    "date": "2025-11-21",
+    "hour": 6
+  },
+  {
+    "ad_id": 368,
+    "campaign_id": 3,
+    "impressions": 6919,
+    "clicks": 642,
+    "leads": 78,
+    "cost": 298.85,
+    "date": "2025-11-21",
+    "hour": 7
+  },
+  {
+    "ad_id": 369,
+    "campaign_id": 3,
+    "impressions": 6635,
+    "clicks": 88,
+    "leads": 17,
+    "cost": 476.65,
+    "date": "2025-11-21",
+    "hour": 8
+  },
+  {
+    "ad_id": 370,
+    "campaign_id": 3,
+    "impressions": 2893,
+    "clicks": 188,
+    "leads": 29,
+    "cost": 311.82,
+    "date": "2025-11-21",
+    "hour": 9
+  },
+  {
+    "ad_id": 371,
+    "campaign_id": 3,
+    "impressions": 6058,
+    "clicks": 574,
+    "leads": 40,
+    "cost": 462.36,
+    "date": "2025-11-21",
+    "hour": 10
+  },
+  {
+    "ad_id": 372,
+    "campaign_id": 3,
+    "impressions": 9068,
+    "clicks": 714,
+    "leads": 90,
+    "cost": 217.92,
+    "date": "2025-11-21",
+    "hour": 11
+  },
+  {
+    "ad_id": 373,
+    "campaign_id": 3,
+    "impressions": 3821,
+    "clicks": 72,
+    "leads": 10,
+    "cost": 205.28,
+    "date": "2025-11-21",
+    "hour": 12
+  },
+  {
+    "ad_id": 374,
+    "campaign_id": 3,
+    "impressions": 8435,
+    "clicks": 361,
+    "leads": 25,
+    "cost": 410.68,
+    "date": "2025-11-21",
+    "hour": 13
+  },
+  {
+    "ad_id": 375,
+    "campaign_id": 3,
+    "impressions": 8364,
+    "clicks": 689,
+    "leads": 28,
+    "cost": 27.04,
+    "date": "2025-11-21",
+    "hour": 14
+  },
+  {
+    "ad_id": 376,
+    "campaign_id": 3,
+    "impressions": 2498,
+    "clicks": 140,
+    "leads": 32,
+    "cost": 26.69,
+    "date": "2025-11-21",
+    "hour": 15
+  },
+  {
+    "ad_id": 377,
+    "campaign_id": 3,
+    "impressions": 949,
+    "clicks": 82,
+    "leads": 2,
+    "cost": 58.9,
+    "date": "2025-11-21",
+    "hour": 16
+  },
+  {
+    "ad_id": 378,
+    "campaign_id": 3,
+    "impressions": 201,
+    "clicks": 19,
+    "leads": 4,
+    "cost": 210.47,
+    "date": "2025-11-21",
+    "hour": 17
+  },
+  {
+    "ad_id": 379,
+    "campaign_id": 3,
+    "impressions": 6925,
+    "clicks": 35,
+    "leads": 4,
+    "cost": 204.95,
+    "date": "2025-11-21",
+    "hour": 18
+  },
+  {
+    "ad_id": 380,
+    "campaign_id": 3,
+    "impressions": 8002,
+    "clicks": 305,
+    "leads": 59,
+    "cost": 276.03,
+    "date": "2025-11-21",
+    "hour": 19
+  },
+  {
+    "ad_id": 381,
+    "campaign_id": 3,
+    "impressions": 8712,
+    "clicks": 205,
+    "leads": 59,
+    "cost": 399.52,
+    "date": "2025-11-21",
+    "hour": 20
+  },
+  {
+    "ad_id": 382,
+    "campaign_id": 3,
+    "impressions": 5872,
+    "clicks": 569,
+    "leads": 157,
+    "cost": 119.46,
+    "date": "2025-11-21",
+    "hour": 21
+  },
+  {
+    "ad_id": 383,
+    "campaign_id": 3,
+    "impressions": 4596,
+    "clicks": 282,
+    "leads": 19,
+    "cost": 113.29,
+    "date": "2025-11-21",
+    "hour": 22
+  },
+  {
+    "ad_id": 384,
+    "campaign_id": 3,
+    "impressions": 9081,
+    "clicks": 107,
+    "leads": 6,
+    "cost": 44.85,
+    "date": "2025-11-21",
+    "hour": 23
+  },
+  {
+    "ad_id": 385,
+    "campaign_id": 3,
+    "impressions": 8846,
+    "clicks": 82,
+    "leads": 23,
+    "cost": 414.85,
+    "date": "2025-11-22",
+    "hour": 0
+  },
+  {
+    "ad_id": 386,
+    "campaign_id": 3,
+    "impressions": 7174,
+    "clicks": 515,
+    "leads": 91,
+    "cost": 82.0,
+    "date": "2025-11-22",
+    "hour": 1
+  },
+  {
+    "ad_id": 387,
+    "campaign_id": 3,
+    "impressions": 9181,
+    "clicks": 783,
+    "leads": 218,
+    "cost": 73.01,
+    "date": "2025-11-22",
+    "hour": 2
+  },
+  {
+    "ad_id": 388,
+    "campaign_id": 3,
+    "impressions": 6626,
+    "clicks": 387,
+    "leads": 114,
+    "cost": 138.18,
+    "date": "2025-11-22",
+    "hour": 3
+  },
+  {
+    "ad_id": 389,
+    "campaign_id": 3,
+    "impressions": 5833,
+    "clicks": 341,
+    "leads": 36,
+    "cost": 377.12,
+    "date": "2025-11-22",
+    "hour": 4
+  },
+  {
+    "ad_id": 390,
+    "campaign_id": 3,
+    "impressions": 6821,
+    "clicks": 128,
+    "leads": 35,
+    "cost": 452.18,
+    "date": "2025-11-22",
+    "hour": 5
+  },
+  {
+    "ad_id": 391,
+    "campaign_id": 3,
+    "impressions": 1210,
+    "clicks": 35,
+    "leads": 1,
+    "cost": 272.8,
+    "date": "2025-11-22",
+    "hour": 6
+  },
+  {
+    "ad_id": 392,
+    "campaign_id": 3,
+    "impressions": 8410,
+    "clicks": 815,
+    "leads": 229,
+    "cost": 347.92,
+    "date": "2025-11-22",
+    "hour": 7
+  },
+  {
+    "ad_id": 393,
+    "campaign_id": 3,
+    "impressions": 2218,
+    "clicks": 123,
+    "leads": 11,
+    "cost": 399.31,
+    "date": "2025-11-22",
+    "hour": 8
+  },
+  {
+    "ad_id": 394,
+    "campaign_id": 3,
+    "impressions": 6819,
+    "clicks": 574,
+    "leads": 24,
+    "cost": 416.74,
+    "date": "2025-11-22",
+    "hour": 9
+  },
+  {
+    "ad_id": 395,
+    "campaign_id": 3,
+    "impressions": 7333,
+    "clicks": 355,
+    "leads": 83,
+    "cost": 25.3,
+    "date": "2025-11-22",
+    "hour": 10
+  },
+  {
+    "ad_id": 396,
+    "campaign_id": 3,
+    "impressions": 7338,
+    "clicks": 77,
+    "leads": 23,
+    "cost": 352.14,
+    "date": "2025-11-22",
+    "hour": 11
+  },
+  {
+    "ad_id": 397,
+    "campaign_id": 3,
+    "impressions": 1223,
+    "clicks": 2,
+    "leads": 0,
+    "cost": 198.16,
+    "date": "2025-11-22",
+    "hour": 12
+  },
+  {
+    "ad_id": 398,
+    "campaign_id": 3,
+    "impressions": 8735,
+    "clicks": 235,
+    "leads": 22,
+    "cost": 51.76,
+    "date": "2025-11-22",
+    "hour": 13
+  },
+  {
+    "ad_id": 399,
+    "campaign_id": 3,
+    "impressions": 4340,
+    "clicks": 400,
+    "leads": 120,
+    "cost": 459.66,
+    "date": "2025-11-22",
+    "hour": 14
+  },
+  {
+    "ad_id": 400,
+    "campaign_id": 3,
+    "impressions": 6549,
+    "clicks": 499,
+    "leads": 5,
+    "cost": 263.2,
+    "date": "2025-11-22",
+    "hour": 15
+  },
+  {
+    "ad_id": 401,
+    "campaign_id": 3,
+    "impressions": 8572,
+    "clicks": 406,
+    "leads": 69,
+    "cost": 300.42,
+    "date": "2025-11-22",
+    "hour": 16
+  },
+  {
+    "ad_id": 402,
+    "campaign_id": 3,
+    "impressions": 1615,
+    "clicks": 89,
+    "leads": 25,
+    "cost": 274.74,
+    "date": "2025-11-22",
+    "hour": 17
+  },
+  {
+    "ad_id": 403,
+    "campaign_id": 3,
+    "impressions": 3190,
+    "clicks": 65,
+    "leads": 1,
+    "cost": 45.96,
+    "date": "2025-11-22",
+    "hour": 18
+  },
+  {
+    "ad_id": 404,
+    "campaign_id": 3,
+    "impressions": 5277,
+    "clicks": 491,
+    "leads": 12,
+    "cost": 275.62,
+    "date": "2025-11-22",
+    "hour": 19
+  },
+  {
+    "ad_id": 405,
+    "campaign_id": 3,
+    "impressions": 122,
+    "clicks": 11,
+    "leads": 2,
+    "cost": 232.3,
+    "date": "2025-11-22",
+    "hour": 20
+  },
+  {
+    "ad_id": 406,
+    "campaign_id": 3,
+    "impressions": 7299,
+    "clicks": 657,
+    "leads": 89,
+    "cost": 321.89,
+    "date": "2025-11-22",
+    "hour": 21
+  },
+  {
+    "ad_id": 407,
+    "campaign_id": 3,
+    "impressions": 7661,
+    "clicks": 188,
+    "leads": 8,
+    "cost": 144.64,
+    "date": "2025-11-22",
+    "hour": 22
+  },
+  {
+    "ad_id": 408,
+    "campaign_id": 3,
+    "impressions": 5045,
+    "clicks": 292,
+    "leads": 43,
+    "cost": 232.81,
+    "date": "2025-11-22",
+    "hour": 23
+  },
+  {
+    "ad_id": 409,
+    "campaign_id": 3,
+    "impressions": 2977,
+    "clicks": 95,
+    "leads": 28,
+    "cost": 310.8,
+    "date": "2025-11-23",
+    "hour": 0
+  },
+  {
+    "ad_id": 410,
+    "campaign_id": 3,
+    "impressions": 7891,
+    "clicks": 575,
+    "leads": 1,
+    "cost": 278.83,
+    "date": "2025-11-23",
+    "hour": 1
+  },
+  {
+    "ad_id": 411,
+    "campaign_id": 3,
+    "impressions": 645,
+    "clicks": 10,
+    "leads": 2,
+    "cost": 370.55,
+    "date": "2025-11-23",
+    "hour": 2
+  },
+  {
+    "ad_id": 412,
+    "campaign_id": 3,
+    "impressions": 6559,
+    "clicks": 69,
+    "leads": 14,
+    "cost": 398.37,
+    "date": "2025-11-23",
+    "hour": 3
+  },
+  {
+    "ad_id": 413,
+    "campaign_id": 3,
+    "impressions": 9555,
+    "clicks": 45,
+    "leads": 2,
+    "cost": 84.3,
+    "date": "2025-11-23",
+    "hour": 4
+  },
+  {
+    "ad_id": 414,
+    "campaign_id": 3,
+    "impressions": 165,
+    "clicks": 4,
+    "leads": 1,
+    "cost": 193.39,
+    "date": "2025-11-23",
+    "hour": 5
+  },
+  {
+    "ad_id": 415,
+    "campaign_id": 3,
+    "impressions": 3100,
+    "clicks": 101,
+    "leads": 18,
+    "cost": 202.87,
+    "date": "2025-11-23",
+    "hour": 6
+  },
+  {
+    "ad_id": 416,
+    "campaign_id": 3,
+    "impressions": 3670,
+    "clicks": 208,
+    "leads": 44,
+    "cost": 74.33,
+    "date": "2025-11-23",
+    "hour": 7
+  },
+  {
+    "ad_id": 417,
+    "campaign_id": 3,
+    "impressions": 1107,
+    "clicks": 97,
+    "leads": 0,
+    "cost": 332.44,
+    "date": "2025-11-23",
+    "hour": 8
+  },
+  {
+    "ad_id": 418,
+    "campaign_id": 3,
+    "impressions": 5367,
+    "clicks": 389,
+    "leads": 103,
+    "cost": 209.15,
+    "date": "2025-11-23",
+    "hour": 9
+  },
+  {
+    "ad_id": 419,
+    "campaign_id": 3,
+    "impressions": 4764,
+    "clicks": 160,
+    "leads": 38,
+    "cost": 159.06,
+    "date": "2025-11-23",
+    "hour": 10
+  },
+  {
+    "ad_id": 420,
+    "campaign_id": 3,
+    "impressions": 2099,
+    "clicks": 85,
+    "leads": 6,
+    "cost": 439.15,
+    "date": "2025-11-23",
+    "hour": 11
+  },
+  {
+    "ad_id": 421,
+    "campaign_id": 3,
+    "impressions": 4555,
+    "clicks": 280,
+    "leads": 10,
+    "cost": 67.17,
+    "date": "2025-11-23",
+    "hour": 12
+  },
+  {
+    "ad_id": 422,
+    "campaign_id": 3,
+    "impressions": 8996,
+    "clicks": 808,
+    "leads": 106,
+    "cost": 447.96,
+    "date": "2025-11-23",
+    "hour": 13
+  },
+  {
+    "ad_id": 423,
+    "campaign_id": 3,
+    "impressions": 1917,
+    "clicks": 99,
+    "leads": 23,
+    "cost": 15.91,
+    "date": "2025-11-23",
+    "hour": 14
+  },
+  {
+    "ad_id": 424,
+    "campaign_id": 3,
+    "impressions": 2173,
+    "clicks": 123,
+    "leads": 12,
+    "cost": 286.82,
+    "date": "2025-11-23",
+    "hour": 15
+  },
+  {
+    "ad_id": 425,
+    "campaign_id": 3,
+    "impressions": 9991,
+    "clicks": 650,
+    "leads": 29,
+    "cost": 135.55,
+    "date": "2025-11-23",
+    "hour": 16
+  },
+  {
+    "ad_id": 426,
+    "campaign_id": 3,
+    "impressions": 7502,
+    "clicks": 482,
+    "leads": 13,
+    "cost": 210.13,
+    "date": "2025-11-23",
+    "hour": 17
+  },
+  {
+    "ad_id": 427,
+    "campaign_id": 3,
+    "impressions": 9169,
+    "clicks": 361,
+    "leads": 71,
+    "cost": 342.66,
+    "date": "2025-11-23",
+    "hour": 18
+  },
+  {
+    "ad_id": 428,
+    "campaign_id": 3,
+    "impressions": 6000,
+    "clicks": 101,
+    "leads": 15,
+    "cost": 189.96,
+    "date": "2025-11-23",
+    "hour": 19
+  },
+  {
+    "ad_id": 429,
+    "campaign_id": 3,
+    "impressions": 2729,
+    "clicks": 228,
+    "leads": 3,
+    "cost": 118.09,
+    "date": "2025-11-23",
+    "hour": 20
+  },
+  {
+    "ad_id": 430,
+    "campaign_id": 3,
+    "impressions": 8386,
+    "clicks": 167,
+    "leads": 4,
+    "cost": 327.74,
+    "date": "2025-11-23",
+    "hour": 21
+  },
+  {
+    "ad_id": 431,
+    "campaign_id": 3,
+    "impressions": 7273,
+    "clicks": 698,
+    "leads": 201,
+    "cost": 482.34,
+    "date": "2025-11-23",
+    "hour": 22
+  },
+  {
+    "ad_id": 432,
+    "campaign_id": 3,
+    "impressions": 6407,
+    "clicks": 453,
+    "leads": 91,
+    "cost": 81.95,
+    "date": "2025-11-23",
+    "hour": 23
+  },
+  {
+    "ad_id": 433,
+    "campaign_id": 3,
+    "impressions": 8500,
+    "clicks": 809,
+    "leads": 22,
+    "cost": 171.86,
+    "date": "2025-11-24",
+    "hour": 0
+  },
+  {
+    "ad_id": 434,
+    "campaign_id": 3,
+    "impressions": 8859,
+    "clicks": 118,
+    "leads": 28,
+    "cost": 313.12,
+    "date": "2025-11-24",
+    "hour": 1
+  },
+  {
+    "ad_id": 435,
+    "campaign_id": 3,
+    "impressions": 7646,
+    "clicks": 284,
+    "leads": 9,
+    "cost": 226.22,
+    "date": "2025-11-24",
+    "hour": 2
+  },
+  {
+    "ad_id": 436,
+    "campaign_id": 3,
+    "impressions": 957,
+    "clicks": 23,
+    "leads": 5,
+    "cost": 315.67,
+    "date": "2025-11-24",
+    "hour": 3
+  },
+  {
+    "ad_id": 437,
+    "campaign_id": 3,
+    "impressions": 4823,
+    "clicks": 0,
+    "leads": 0,
+    "cost": 71.41,
+    "date": "2025-11-24",
+    "hour": 4
+  },
+  {
+    "ad_id": 438,
+    "campaign_id": 3,
+    "impressions": 719,
+    "clicks": 32,
+    "leads": 1,
+    "cost": 375.07,
+    "date": "2025-11-24",
+    "hour": 5
+  },
+  {
+    "ad_id": 439,
+    "campaign_id": 3,
+    "impressions": 7839,
+    "clicks": 699,
+    "leads": 12,
+    "cost": 451.46,
+    "date": "2025-11-24",
+    "hour": 6
+  },
+  {
+    "ad_id": 440,
+    "campaign_id": 3,
+    "impressions": 6659,
+    "clicks": 85,
+    "leads": 1,
+    "cost": 451.48,
+    "date": "2025-11-24",
+    "hour": 7
+  },
+  {
+    "ad_id": 441,
+    "campaign_id": 3,
+    "impressions": 5442,
+    "clicks": 77,
+    "leads": 18,
+    "cost": 363.5,
+    "date": "2025-11-24",
+    "hour": 8
+  },
+  {
+    "ad_id": 442,
+    "campaign_id": 3,
+    "impressions": 6052,
+    "clicks": 476,
+    "leads": 59,
+    "cost": 394.24,
+    "date": "2025-11-24",
+    "hour": 9
+  },
+  {
+    "ad_id": 443,
+    "campaign_id": 3,
+    "impressions": 5658,
+    "clicks": 555,
+    "leads": 156,
+    "cost": 355.02,
+    "date": "2025-11-24",
+    "hour": 10
+  },
+  {
+    "ad_id": 444,
+    "campaign_id": 3,
+    "impressions": 4716,
+    "clicks": 115,
+    "leads": 25,
+    "cost": 282.33,
+    "date": "2025-11-24",
+    "hour": 11
+  },
+  {
+    "ad_id": 445,
+    "campaign_id": 3,
+    "impressions": 5753,
+    "clicks": 269,
+    "leads": 10,
+    "cost": 339.16,
+    "date": "2025-11-24",
+    "hour": 12
+  },
+  {
+    "ad_id": 446,
+    "campaign_id": 3,
+    "impressions": 6533,
+    "clicks": 377,
+    "leads": 100,
+    "cost": 171.57,
+    "date": "2025-11-24",
+    "hour": 13
+  },
+  {
+    "ad_id": 447,
+    "campaign_id": 3,
+    "impressions": 1063,
+    "clicks": 43,
+    "leads": 4,
+    "cost": 470.63,
+    "date": "2025-11-24",
+    "hour": 14
+  },
+  {
+    "ad_id": 448,
+    "campaign_id": 3,
+    "impressions": 4021,
+    "clicks": 136,
+    "leads": 4,
+    "cost": 495.7,
+    "date": "2025-11-24",
+    "hour": 15
+  },
+  {
+    "ad_id": 449,
+    "campaign_id": 3,
+    "impressions": 4094,
+    "clicks": 105,
+    "leads": 0,
+    "cost": 243.87,
+    "date": "2025-11-24",
+    "hour": 16
+  },
+  {
+    "ad_id": 450,
+    "campaign_id": 3,
+    "impressions": 5882,
+    "clicks": 99,
+    "leads": 27,
+    "cost": 331.4,
+    "date": "2025-11-24",
+    "hour": 17
+  },
+  {
+    "ad_id": 451,
+    "campaign_id": 3,
+    "impressions": 2312,
+    "clicks": 38,
+    "leads": 9,
+    "cost": 18.69,
+    "date": "2025-11-24",
+    "hour": 18
+  },
+  {
+    "ad_id": 452,
+    "campaign_id": 3,
+    "impressions": 945,
+    "clicks": 62,
+    "leads": 10,
+    "cost": 160.22,
+    "date": "2025-11-24",
+    "hour": 19
+  },
+  {
+    "ad_id": 453,
+    "campaign_id": 3,
+    "impressions": 4575,
+    "clicks": 375,
+    "leads": 32,
+    "cost": 388.18,
+    "date": "2025-11-24",
+    "hour": 20
+  },
+  {
+    "ad_id": 454,
+    "campaign_id": 3,
+    "impressions": 1307,
+    "clicks": 89,
+    "leads": 20,
+    "cost": 370.0,
+    "date": "2025-11-24",
+    "hour": 21
+  },
+  {
+    "ad_id": 455,
+    "campaign_id": 3,
+    "impressions": 2839,
+    "clicks": 231,
+    "leads": 2,
+    "cost": 409.55,
+    "date": "2025-11-24",
+    "hour": 22
+  },
+  {
+    "ad_id": 456,
+    "campaign_id": 3,
+    "impressions": 288,
+    "clicks": 25,
+    "leads": 6,
+    "cost": 496.77,
+    "date": "2025-11-24",
+    "hour": 23
+  },
+  {
+    "ad_id": 457,
+    "campaign_id": 3,
+    "impressions": 9932,
+    "clicks": 266,
+    "leads": 13,
+    "cost": 91.93,
+    "date": "2025-11-25",
+    "hour": 0
+  },
+  {
+    "ad_id": 458,
+    "campaign_id": 3,
+    "impressions": 3964,
+    "clicks": 194,
+    "leads": 3,
+    "cost": 10.78,
+    "date": "2025-11-25",
+    "hour": 1
+  },
+  {
+    "ad_id": 459,
+    "campaign_id": 3,
+    "impressions": 4192,
+    "clicks": 215,
+    "leads": 18,
+    "cost": 100.31,
+    "date": "2025-11-25",
+    "hour": 2
+  },
+  {
+    "ad_id": 460,
+    "campaign_id": 3,
+    "impressions": 8729,
+    "clicks": 129,
+    "leads": 22,
+    "cost": 60.72,
+    "date": "2025-11-25",
+    "hour": 3
+  },
+  {
+    "ad_id": 461,
+    "campaign_id": 3,
+    "impressions": 6055,
+    "clicks": 592,
+    "leads": 76,
+    "cost": 313.68,
+    "date": "2025-11-25",
+    "hour": 4
+  },
+  {
+    "ad_id": 462,
+    "campaign_id": 3,
+    "impressions": 5130,
+    "clicks": 348,
+    "leads": 89,
+    "cost": 64.9,
+    "date": "2025-11-25",
+    "hour": 5
+  },
+  {
+    "ad_id": 463,
+    "campaign_id": 3,
+    "impressions": 7156,
+    "clicks": 171,
+    "leads": 25,
+    "cost": 422.78,
+    "date": "2025-11-25",
+    "hour": 6
+  },
+  {
+    "ad_id": 464,
+    "campaign_id": 3,
+    "impressions": 6610,
+    "clicks": 262,
+    "leads": 2,
+    "cost": 331.38,
+    "date": "2025-11-25",
+    "hour": 7
+  },
+  {
+    "ad_id": 465,
+    "campaign_id": 3,
+    "impressions": 5982,
+    "clicks": 117,
+    "leads": 25,
+    "cost": 235.95,
+    "date": "2025-11-25",
+    "hour": 8
+  },
+  {
+    "ad_id": 466,
+    "campaign_id": 3,
+    "impressions": 6128,
+    "clicks": 518,
+    "leads": 146,
+    "cost": 245.57,
+    "date": "2025-11-25",
+    "hour": 9
+  },
+  {
+    "ad_id": 467,
+    "campaign_id": 3,
+    "impressions": 5995,
+    "clicks": 206,
+    "leads": 17,
+    "cost": 103.17,
+    "date": "2025-11-25",
+    "hour": 10
+  },
+  {
+    "ad_id": 468,
+    "campaign_id": 3,
+    "impressions": 8155,
+    "clicks": 107,
+    "leads": 3,
+    "cost": 238.88,
+    "date": "2025-11-25",
+    "hour": 11
+  },
+  {
+    "ad_id": 469,
+    "campaign_id": 3,
+    "impressions": 1341,
+    "clicks": 87,
+    "leads": 7,
+    "cost": 496.19,
+    "date": "2025-11-25",
+    "hour": 12
+  },
+  {
+    "ad_id": 470,
+    "campaign_id": 3,
+    "impressions": 8882,
+    "clicks": 168,
+    "leads": 7,
+    "cost": 478.18,
+    "date": "2025-11-25",
+    "hour": 13
+  },
+  {
+    "ad_id": 471,
+    "campaign_id": 3,
+    "impressions": 4377,
+    "clicks": 429,
+    "leads": 100,
+    "cost": 138.42,
+    "date": "2025-11-25",
+    "hour": 14
+  },
+  {
+    "ad_id": 472,
+    "campaign_id": 3,
+    "impressions": 1221,
+    "clicks": 32,
+    "leads": 0,
+    "cost": 452.36,
+    "date": "2025-11-25",
+    "hour": 15
+  },
+  {
+    "ad_id": 473,
+    "campaign_id": 3,
+    "impressions": 9198,
+    "clicks": 116,
+    "leads": 4,
+    "cost": 71.49,
+    "date": "2025-11-25",
+    "hour": 16
+  },
+  {
+    "ad_id": 474,
+    "campaign_id": 3,
+    "impressions": 8930,
+    "clicks": 510,
+    "leads": 9,
+    "cost": 183.96,
+    "date": "2025-11-25",
+    "hour": 17
+  },
+  {
+    "ad_id": 475,
+    "campaign_id": 3,
+    "impressions": 1914,
+    "clicks": 170,
+    "leads": 7,
+    "cost": 253.22,
+    "date": "2025-11-25",
+    "hour": 18
+  },
+  {
+    "ad_id": 476,
+    "campaign_id": 3,
+    "impressions": 8385,
+    "clicks": 825,
+    "leads": 109,
+    "cost": 145.08,
+    "date": "2025-11-25",
+    "hour": 19
+  },
+  {
+    "ad_id": 477,
+    "campaign_id": 3,
+    "impressions": 4979,
+    "clicks": 334,
+    "leads": 98,
+    "cost": 480.62,
+    "date": "2025-11-25",
+    "hour": 20
+  },
+  {
+    "ad_id": 478,
+    "campaign_id": 3,
+    "impressions": 2495,
+    "clicks": 225,
+    "leads": 60,
+    "cost": 45.52,
+    "date": "2025-11-25",
+    "hour": 21
+  },
+  {
+    "ad_id": 479,
+    "campaign_id": 3,
+    "impressions": 7784,
+    "clicks": 77,
+    "leads": 5,
+    "cost": 205.12,
+    "date": "2025-11-25",
+    "hour": 22
+  },
+  {
+    "ad_id": 480,
+    "campaign_id": 3,
+    "impressions": 2979,
+    "clicks": 189,
+    "leads": 14,
+    "cost": 168.82,
+    "date": "2025-11-25",
+    "hour": 23
+  },
+  {
+    "ad_id": 481,
+    "campaign_id": 3,
+    "impressions": 4428,
+    "clicks": 155,
+    "leads": 20,
+    "cost": 417.53,
+    "date": "2025-11-26",
+    "hour": 0
+  },
+  {
+    "ad_id": 482,
+    "campaign_id": 3,
+    "impressions": 6910,
+    "clicks": 254,
+    "leads": 50,
+    "cost": 129.87,
+    "date": "2025-11-26",
+    "hour": 1
+  },
+  {
+    "ad_id": 483,
+    "campaign_id": 3,
+    "impressions": 640,
+    "clicks": 19,
+    "leads": 5,
+    "cost": 87.87,
+    "date": "2025-11-26",
+    "hour": 2
+  },
+  {
+    "ad_id": 484,
+    "campaign_id": 3,
+    "impressions": 7625,
+    "clicks": 595,
+    "leads": 51,
+    "cost": 266.82,
+    "date": "2025-11-26",
+    "hour": 3
+  },
+  {
+    "ad_id": 485,
+    "campaign_id": 3,
+    "impressions": 2303,
+    "clicks": 112,
+    "leads": 12,
+    "cost": 58.99,
+    "date": "2025-11-26",
+    "hour": 4
+  },
+  {
+    "ad_id": 486,
+    "campaign_id": 3,
+    "impressions": 209,
+    "clicks": 5,
+    "leads": 1,
+    "cost": 291.61,
+    "date": "2025-11-26",
+    "hour": 5
+  },
+  {
+    "ad_id": 487,
+    "campaign_id": 3,
+    "impressions": 7353,
+    "clicks": 455,
+    "leads": 135,
+    "cost": 485.2,
+    "date": "2025-11-26",
+    "hour": 6
+  },
+  {
+    "ad_id": 488,
+    "campaign_id": 3,
+    "impressions": 7971,
+    "clicks": 734,
+    "leads": 220,
+    "cost": 178.4,
+    "date": "2025-11-26",
+    "hour": 7
+  },
+  {
+    "ad_id": 489,
+    "campaign_id": 3,
+    "impressions": 1888,
+    "clicks": 8,
+    "leads": 0,
+    "cost": 29.29,
+    "date": "2025-11-26",
+    "hour": 8
+  },
+  {
+    "ad_id": 490,
+    "campaign_id": 3,
+    "impressions": 4347,
+    "clicks": 393,
+    "leads": 73,
+    "cost": 481.53,
+    "date": "2025-11-26",
+    "hour": 9
+  },
+  {
+    "ad_id": 491,
+    "campaign_id": 3,
+    "impressions": 2341,
+    "clicks": 127,
+    "leads": 16,
+    "cost": 342.04,
+    "date": "2025-11-26",
+    "hour": 10
+  },
+  {
+    "ad_id": 492,
+    "campaign_id": 3,
+    "impressions": 4092,
+    "clicks": 202,
+    "leads": 22,
+    "cost": 400.79,
+    "date": "2025-11-26",
+    "hour": 11
+  },
+  {
+    "ad_id": 493,
+    "campaign_id": 3,
+    "impressions": 2739,
+    "clicks": 46,
+    "leads": 3,
+    "cost": 378.61,
+    "date": "2025-11-26",
+    "hour": 12
+  },
+  {
+    "ad_id": 494,
+    "campaign_id": 3,
+    "impressions": 7413,
+    "clicks": 80,
+    "leads": 20,
+    "cost": 455.34,
+    "date": "2025-11-26",
+    "hour": 13
+  },
+  {
+    "ad_id": 495,
+    "campaign_id": 3,
+    "impressions": 7523,
+    "clicks": 316,
+    "leads": 33,
+    "cost": 385.77,
+    "date": "2025-11-26",
+    "hour": 14
+  },
+  {
+    "ad_id": 496,
+    "campaign_id": 3,
+    "impressions": 6071,
+    "clicks": 430,
+    "leads": 7,
+    "cost": 43.55,
+    "date": "2025-11-26",
+    "hour": 15
+  },
+  {
+    "ad_id": 497,
+    "campaign_id": 3,
+    "impressions": 9355,
+    "clicks": 863,
+    "leads": 221,
+    "cost": 35.11,
+    "date": "2025-11-26",
+    "hour": 16
+  },
+  {
+    "ad_id": 498,
+    "campaign_id": 3,
+    "impressions": 1069,
+    "clicks": 20,
+    "leads": 5,
+    "cost": 143.86,
+    "date": "2025-11-26",
+    "hour": 17
+  },
+  {
+    "ad_id": 499,
+    "campaign_id": 3,
+    "impressions": 1079,
+    "clicks": 9,
+    "leads": 0,
+    "cost": 382.44,
+    "date": "2025-11-26",
+    "hour": 18
+  },
+  {
+    "ad_id": 500,
+    "campaign_id": 3,
+    "impressions": 985,
+    "clicks": 17,
+    "leads": 2,
+    "cost": 69.83,
+    "date": "2025-11-26",
+    "hour": 19
+  },
+  {
+    "ad_id": 501,
+    "campaign_id": 3,
+    "impressions": 5458,
+    "clicks": 110,
+    "leads": 33,
+    "cost": 267.91,
+    "date": "2025-11-26",
+    "hour": 20
+  },
+  {
+    "ad_id": 502,
+    "campaign_id": 3,
+    "impressions": 9575,
+    "clicks": 826,
+    "leads": 103,
+    "cost": 147.62,
+    "date": "2025-11-26",
+    "hour": 21
+  },
+  {
+    "ad_id": 503,
+    "campaign_id": 3,
+    "impressions": 5601,
+    "clicks": 417,
+    "leads": 111,
+    "cost": 257.77,
+    "date": "2025-11-26",
+    "hour": 22
+  },
+  {
+    "ad_id": 504,
+    "campaign_id": 3,
+    "impressions": 2871,
+    "clicks": 128,
+    "leads": 11,
+    "cost": 82.36,
+    "date": "2025-11-26",
+    "hour": 23
+  },
+  {
+    "ad_id": 505,
+    "campaign_id": 4,
+    "impressions": 3813,
+    "clicks": 344,
+    "leads": 54,
+    "cost": 273.6,
+    "date": "2025-11-20",
+    "hour": 0
+  },
+  {
+    "ad_id": 506,
+    "campaign_id": 4,
+    "impressions": 1578,
+    "clicks": 144,
+    "leads": 33,
+    "cost": 200.33,
+    "date": "2025-11-20",
+    "hour": 1
+  },
+  {
+    "ad_id": 507,
+    "campaign_id": 4,
+    "impressions": 3901,
+    "clicks": 145,
+    "leads": 16,
+    "cost": 266.37,
+    "date": "2025-11-20",
+    "hour": 2
+  },
+  {
+    "ad_id": 508,
+    "campaign_id": 4,
+    "impressions": 3800,
+    "clicks": 248,
+    "leads": 63,
+    "cost": 167.74,
+    "date": "2025-11-20",
+    "hour": 3
+  },
+  {
+    "ad_id": 509,
+    "campaign_id": 4,
+    "impressions": 1404,
+    "clicks": 65,
+    "leads": 3,
+    "cost": 277.71,
+    "date": "2025-11-20",
+    "hour": 4
+  },
+  {
+    "ad_id": 510,
+    "campaign_id": 4,
+    "impressions": 5174,
+    "clicks": 433,
+    "leads": 43,
+    "cost": 364.12,
+    "date": "2025-11-20",
+    "hour": 5
+  },
+  {
+    "ad_id": 511,
+    "campaign_id": 4,
+    "impressions": 200,
+    "clicks": 0,
+    "leads": 0,
+    "cost": 330.1,
+    "date": "2025-11-20",
+    "hour": 6
+  },
+  {
+    "ad_id": 512,
+    "campaign_id": 4,
+    "impressions": 6551,
+    "clicks": 541,
+    "leads": 123,
+    "cost": 326.18,
+    "date": "2025-11-20",
+    "hour": 7
+  },
+  {
+    "ad_id": 513,
+    "campaign_id": 4,
+    "impressions": 6960,
+    "clicks": 342,
+    "leads": 84,
+    "cost": 156.1,
+    "date": "2025-11-20",
+    "hour": 8
+  },
+  {
+    "ad_id": 514,
+    "campaign_id": 4,
+    "impressions": 9847,
+    "clicks": 609,
+    "leads": 26,
+    "cost": 350.28,
+    "date": "2025-11-20",
+    "hour": 9
+  },
+  {
+    "ad_id": 515,
+    "campaign_id": 4,
+    "impressions": 1914,
+    "clicks": 6,
+    "leads": 0,
+    "cost": 468.16,
+    "date": "2025-11-20",
+    "hour": 10
+  },
+  {
+    "ad_id": 516,
+    "campaign_id": 4,
+    "impressions": 1756,
+    "clicks": 118,
+    "leads": 19,
+    "cost": 273.57,
+    "date": "2025-11-20",
+    "hour": 11
+  },
+  {
+    "ad_id": 517,
+    "campaign_id": 4,
+    "impressions": 5222,
+    "clicks": 39,
+    "leads": 11,
+    "cost": 327.08,
+    "date": "2025-11-20",
+    "hour": 12
+  },
+  {
+    "ad_id": 518,
+    "campaign_id": 4,
+    "impressions": 9614,
+    "clicks": 528,
+    "leads": 1,
+    "cost": 402.95,
+    "date": "2025-11-20",
+    "hour": 13
+  },
+  {
+    "ad_id": 519,
+    "campaign_id": 4,
+    "impressions": 7973,
+    "clicks": 590,
+    "leads": 72,
+    "cost": 365.74,
+    "date": "2025-11-20",
+    "hour": 14
+  },
+  {
+    "ad_id": 520,
+    "campaign_id": 4,
+    "impressions": 5695,
+    "clicks": 42,
+    "leads": 6,
+    "cost": 27.06,
+    "date": "2025-11-20",
+    "hour": 15
+  },
+  {
+    "ad_id": 521,
+    "campaign_id": 4,
+    "impressions": 3109,
+    "clicks": 7,
+    "leads": 0,
+    "cost": 195.24,
+    "date": "2025-11-20",
+    "hour": 16
+  },
+  {
+    "ad_id": 522,
+    "campaign_id": 4,
+    "impressions": 317,
+    "clicks": 3,
+    "leads": 0,
+    "cost": 262.14,
+    "date": "2025-11-20",
+    "hour": 17
+  },
+  {
+    "ad_id": 523,
+    "campaign_id": 4,
+    "impressions": 8474,
+    "clicks": 405,
+    "leads": 94,
+    "cost": 133.35,
+    "date": "2025-11-20",
+    "hour": 18
+  },
+  {
+    "ad_id": 524,
+    "campaign_id": 4,
+    "impressions": 8399,
+    "clicks": 39,
+    "leads": 0,
+    "cost": 428.52,
+    "date": "2025-11-20",
+    "hour": 19
+  },
+  {
+    "ad_id": 525,
+    "campaign_id": 4,
+    "impressions": 2940,
+    "clicks": 135,
+    "leads": 39,
+    "cost": 277.62,
+    "date": "2025-11-20",
+    "hour": 20
+  },
+  {
+    "ad_id": 526,
+    "campaign_id": 4,
+    "impressions": 7644,
+    "clicks": 654,
+    "leads": 7,
+    "cost": 198.57,
+    "date": "2025-11-20",
+    "hour": 21
+  },
+  {
+    "ad_id": 527,
+    "campaign_id": 4,
+    "impressions": 7249,
+    "clicks": 408,
+    "leads": 3,
+    "cost": 158.31,
+    "date": "2025-11-20",
+    "hour": 22
+  },
+  {
+    "ad_id": 528,
+    "campaign_id": 4,
+    "impressions": 657,
+    "clicks": 33,
+    "leads": 1,
+    "cost": 268.03,
+    "date": "2025-11-20",
+    "hour": 23
+  },
+  {
+    "ad_id": 529,
+    "campaign_id": 4,
+    "impressions": 2617,
+    "clicks": 233,
+    "leads": 61,
+    "cost": 244.16,
+    "date": "2025-11-21",
+    "hour": 0
+  },
+  {
+    "ad_id": 530,
+    "campaign_id": 4,
+    "impressions": 5268,
+    "clicks": 102,
+    "leads": 6,
+    "cost": 440.35,
+    "date": "2025-11-21",
+    "hour": 1
+  },
+  {
+    "ad_id": 531,
+    "campaign_id": 4,
+    "impressions": 1290,
+    "clicks": 56,
+    "leads": 8,
+    "cost": 481.9,
+    "date": "2025-11-21",
+    "hour": 2
+  },
+  {
+    "ad_id": 532,
+    "campaign_id": 4,
+    "impressions": 3220,
+    "clicks": 93,
+    "leads": 21,
+    "cost": 102.02,
+    "date": "2025-11-21",
+    "hour": 3
+  },
+  {
+    "ad_id": 533,
+    "campaign_id": 4,
+    "impressions": 926,
+    "clicks": 92,
+    "leads": 4,
+    "cost": 39.74,
+    "date": "2025-11-21",
+    "hour": 4
+  },
+  {
+    "ad_id": 534,
+    "campaign_id": 4,
+    "impressions": 2662,
+    "clicks": 202,
+    "leads": 4,
+    "cost": 44.69,
+    "date": "2025-11-21",
+    "hour": 5
+  },
+  {
+    "ad_id": 535,
+    "campaign_id": 4,
+    "impressions": 8110,
+    "clicks": 602,
+    "leads": 136,
+    "cost": 151.28,
+    "date": "2025-11-21",
+    "hour": 6
+  },
+  {
+    "ad_id": 536,
+    "campaign_id": 4,
+    "impressions": 4972,
+    "clicks": 393,
+    "leads": 73,
+    "cost": 498.26,
+    "date": "2025-11-21",
+    "hour": 7
+  },
+  {
+    "ad_id": 537,
+    "campaign_id": 4,
+    "impressions": 3434,
+    "clicks": 306,
+    "leads": 40,
+    "cost": 41.3,
+    "date": "2025-11-21",
+    "hour": 8
+  },
+  {
+    "ad_id": 538,
+    "campaign_id": 4,
+    "impressions": 6887,
+    "clicks": 259,
+    "leads": 62,
+    "cost": 184.7,
+    "date": "2025-11-21",
+    "hour": 9
+  },
+  {
+    "ad_id": 539,
+    "campaign_id": 4,
+    "impressions": 4439,
+    "clicks": 23,
+    "leads": 0,
+    "cost": 124.03,
+    "date": "2025-11-21",
+    "hour": 10
+  },
+  {
+    "ad_id": 540,
+    "campaign_id": 4,
+    "impressions": 8779,
+    "clicks": 120,
+    "leads": 5,
+    "cost": 455.69,
+    "date": "2025-11-21",
+    "hour": 11
+  },
+  {
+    "ad_id": 541,
+    "campaign_id": 4,
+    "impressions": 6093,
+    "clicks": 47,
+    "leads": 9,
+    "cost": 325.61,
+    "date": "2025-11-21",
+    "hour": 12
+  },
+  {
+    "ad_id": 542,
+    "campaign_id": 4,
+    "impressions": 5478,
+    "clicks": 288,
+    "leads": 64,
+    "cost": 24.95,
+    "date": "2025-11-21",
+    "hour": 13
+  },
+  {
+    "ad_id": 543,
+    "campaign_id": 4,
+    "impressions": 790,
+    "clicks": 63,
+    "leads": 14,
+    "cost": 165.01,
+    "date": "2025-11-21",
+    "hour": 14
+  },
+  {
+    "ad_id": 544,
+    "campaign_id": 4,
+    "impressions": 9989,
+    "clicks": 734,
+    "leads": 57,
+    "cost": 150.0,
+    "date": "2025-11-21",
+    "hour": 15
+  },
+  {
+    "ad_id": 545,
+    "campaign_id": 4,
+    "impressions": 7772,
+    "clicks": 443,
+    "leads": 67,
+    "cost": 47.8,
+    "date": "2025-11-21",
+    "hour": 16
+  },
+  {
+    "ad_id": 546,
+    "campaign_id": 4,
+    "impressions": 1863,
+    "clicks": 58,
+    "leads": 11,
+    "cost": 117.49,
+    "date": "2025-11-21",
+    "hour": 17
+  },
+  {
+    "ad_id": 547,
+    "campaign_id": 4,
+    "impressions": 6778,
+    "clicks": 411,
+    "leads": 22,
+    "cost": 75.66,
+    "date": "2025-11-21",
+    "hour": 18
+  },
+  {
+    "ad_id": 548,
+    "campaign_id": 4,
+    "impressions": 4667,
+    "clicks": 25,
+    "leads": 2,
+    "cost": 120.69,
+    "date": "2025-11-21",
+    "hour": 19
+  },
+  {
+    "ad_id": 549,
+    "campaign_id": 4,
+    "impressions": 1574,
+    "clicks": 29,
+    "leads": 2,
+    "cost": 316.17,
+    "date": "2025-11-21",
+    "hour": 20
+  },
+  {
+    "ad_id": 550,
+    "campaign_id": 4,
+    "impressions": 7226,
+    "clicks": 287,
+    "leads": 71,
+    "cost": 341.43,
+    "date": "2025-11-21",
+    "hour": 21
+  },
+  {
+    "ad_id": 551,
+    "campaign_id": 4,
+    "impressions": 352,
+    "clicks": 10,
+    "leads": 3,
+    "cost": 415.61,
+    "date": "2025-11-21",
+    "hour": 22
+  },
+  {
+    "ad_id": 552,
+    "campaign_id": 4,
+    "impressions": 7403,
+    "clicks": 487,
+    "leads": 75,
+    "cost": 445.46,
+    "date": "2025-11-21",
+    "hour": 23
+  },
+  {
+    "ad_id": 553,
+    "campaign_id": 4,
+    "impressions": 8661,
+    "clicks": 697,
+    "leads": 182,
+    "cost": 250.73,
+    "date": "2025-11-22",
+    "hour": 0
+  },
+  {
+    "ad_id": 554,
+    "campaign_id": 4,
+    "impressions": 9684,
+    "clicks": 841,
+    "leads": 162,
+    "cost": 385.2,
+    "date": "2025-11-22",
+    "hour": 1
+  },
+  {
+    "ad_id": 555,
+    "campaign_id": 4,
+    "impressions": 3359,
+    "clicks": 94,
+    "leads": 23,
+    "cost": 46.94,
+    "date": "2025-11-22",
+    "hour": 2
+  },
+  {
+    "ad_id": 556,
+    "campaign_id": 4,
+    "impressions": 5353,
+    "clicks": 108,
+    "leads": 24,
+    "cost": 22.05,
+    "date": "2025-11-22",
+    "hour": 3
+  },
+  {
+    "ad_id": 557,
+    "campaign_id": 4,
+    "impressions": 2639,
+    "clicks": 120,
+    "leads": 12,
+    "cost": 301.69,
+    "date": "2025-11-22",
+    "hour": 4
+  },
+  {
+    "ad_id": 558,
+    "campaign_id": 4,
+    "impressions": 3997,
+    "clicks": 21,
+    "leads": 1,
+    "cost": 221.64,
+    "date": "2025-11-22",
+    "hour": 5
+  },
+  {
+    "ad_id": 559,
+    "campaign_id": 4,
+    "impressions": 1354,
+    "clicks": 113,
+    "leads": 21,
+    "cost": 136.1,
+    "date": "2025-11-22",
+    "hour": 6
+  },
+  {
+    "ad_id": 560,
+    "campaign_id": 4,
+    "impressions": 5896,
+    "clicks": 398,
+    "leads": 1,
+    "cost": 42.39,
+    "date": "2025-11-22",
+    "hour": 7
+  },
+  {
+    "ad_id": 561,
+    "campaign_id": 4,
+    "impressions": 1809,
+    "clicks": 168,
+    "leads": 19,
+    "cost": 358.21,
+    "date": "2025-11-22",
+    "hour": 8
+  },
+  {
+    "ad_id": 562,
+    "campaign_id": 4,
+    "impressions": 4291,
+    "clicks": 174,
+    "leads": 1,
+    "cost": 167.19,
+    "date": "2025-11-22",
+    "hour": 9
+  },
+  {
+    "ad_id": 563,
+    "campaign_id": 4,
+    "impressions": 9508,
+    "clicks": 764,
+    "leads": 187,
+    "cost": 192.68,
+    "date": "2025-11-22",
+    "hour": 10
+  },
+  {
+    "ad_id": 564,
+    "campaign_id": 4,
+    "impressions": 9575,
+    "clicks": 347,
+    "leads": 9,
+    "cost": 55.0,
+    "date": "2025-11-22",
+    "hour": 11
+  },
+  {
+    "ad_id": 565,
+    "campaign_id": 4,
+    "impressions": 2164,
+    "clicks": 127,
+    "leads": 24,
+    "cost": 389.69,
+    "date": "2025-11-22",
+    "hour": 12
+  },
+  {
+    "ad_id": 566,
+    "campaign_id": 4,
+    "impressions": 2872,
+    "clicks": 268,
+    "leads": 28,
+    "cost": 194.92,
+    "date": "2025-11-22",
+    "hour": 13
+  },
+  {
+    "ad_id": 567,
+    "campaign_id": 4,
+    "impressions": 7527,
+    "clicks": 478,
+    "leads": 143,
+    "cost": 12.72,
+    "date": "2025-11-22",
+    "hour": 14
+  },
+  {
+    "ad_id": 568,
+    "campaign_id": 4,
+    "impressions": 6532,
+    "clicks": 72,
+    "leads": 1,
+    "cost": 265.57,
+    "date": "2025-11-22",
+    "hour": 15
+  },
+  {
+    "ad_id": 569,
+    "campaign_id": 4,
+    "impressions": 3713,
+    "clicks": 45,
+    "leads": 1,
+    "cost": 74.94,
+    "date": "2025-11-22",
+    "hour": 16
+  },
+  {
+    "ad_id": 570,
+    "campaign_id": 4,
+    "impressions": 7034,
+    "clicks": 27,
+    "leads": 7,
+    "cost": 380.65,
+    "date": "2025-11-22",
+    "hour": 17
+  },
+  {
+    "ad_id": 571,
+    "campaign_id": 4,
+    "impressions": 1980,
+    "clicks": 132,
+    "leads": 6,
+    "cost": 230.45,
+    "date": "2025-11-22",
+    "hour": 18
+  },
+  {
+    "ad_id": 572,
+    "campaign_id": 4,
+    "impressions": 2235,
+    "clicks": 154,
+    "leads": 22,
+    "cost": 216.52,
+    "date": "2025-11-22",
+    "hour": 19
+  },
+  {
+    "ad_id": 573,
+    "campaign_id": 4,
+    "impressions": 296,
+    "clicks": 1,
+    "leads": 0,
+    "cost": 254.37,
+    "date": "2025-11-22",
+    "hour": 20
+  },
+  {
+    "ad_id": 574,
+    "campaign_id": 4,
+    "impressions": 9982,
+    "clicks": 944,
+    "leads": 23,
+    "cost": 176.19,
+    "date": "2025-11-22",
+    "hour": 21
+  },
+  {
+    "ad_id": 575,
+    "campaign_id": 4,
+    "impressions": 7063,
+    "clicks": 47,
+    "leads": 1,
+    "cost": 444.11,
+    "date": "2025-11-22",
+    "hour": 22
+  },
+  {
+    "ad_id": 576,
+    "campaign_id": 4,
+    "impressions": 112,
+    "clicks": 5,
+    "leads": 1,
+    "cost": 311.24,
+    "date": "2025-11-22",
+    "hour": 23
+  },
+  {
+    "ad_id": 577,
+    "campaign_id": 4,
+    "impressions": 1331,
+    "clicks": 44,
+    "leads": 12,
+    "cost": 146.41,
+    "date": "2025-11-23",
+    "hour": 0
+  },
+  {
+    "ad_id": 578,
+    "campaign_id": 4,
+    "impressions": 7279,
+    "clicks": 540,
+    "leads": 126,
+    "cost": 249.04,
+    "date": "2025-11-23",
+    "hour": 1
+  },
+  {
+    "ad_id": 579,
+    "campaign_id": 4,
+    "impressions": 4721,
+    "clicks": 354,
+    "leads": 106,
+    "cost": 283.08,
+    "date": "2025-11-23",
+    "hour": 2
+  },
+  {
+    "ad_id": 580,
+    "campaign_id": 4,
+    "impressions": 2816,
+    "clicks": 23,
+    "leads": 3,
+    "cost": 90.1,
+    "date": "2025-11-23",
+    "hour": 3
+  },
+  {
+    "ad_id": 581,
+    "campaign_id": 4,
+    "impressions": 2362,
+    "clicks": 159,
+    "leads": 35,
+    "cost": 24.37,
+    "date": "2025-11-23",
+    "hour": 4
+  },
+  {
+    "ad_id": 582,
+    "campaign_id": 4,
+    "impressions": 1833,
+    "clicks": 69,
+    "leads": 3,
+    "cost": 411.75,
+    "date": "2025-11-23",
+    "hour": 5
+  },
+  {
+    "ad_id": 583,
+    "campaign_id": 4,
+    "impressions": 5936,
+    "clicks": 295,
+    "leads": 21,
+    "cost": 429.1,
+    "date": "2025-11-23",
+    "hour": 6
+  },
+  {
+    "ad_id": 584,
+    "campaign_id": 4,
+    "impressions": 9376,
+    "clicks": 608,
+    "leads": 25,
+    "cost": 80.09,
+    "date": "2025-11-23",
+    "hour": 7
+  },
+  {
+    "ad_id": 585,
+    "campaign_id": 4,
+    "impressions": 6007,
+    "clicks": 177,
+    "leads": 41,
+    "cost": 269.82,
+    "date": "2025-11-23",
+    "hour": 8
+  },
+  {
+    "ad_id": 586,
+    "campaign_id": 4,
+    "impressions": 9886,
+    "clicks": 370,
+    "leads": 8,
+    "cost": 352.93,
+    "date": "2025-11-23",
+    "hour": 9
+  },
+  {
+    "ad_id": 587,
+    "campaign_id": 4,
+    "impressions": 397,
+    "clicks": 19,
+    "leads": 2,
+    "cost": 426.43,
+    "date": "2025-11-23",
+    "hour": 10
+  },
+  {
+    "ad_id": 588,
+    "campaign_id": 4,
+    "impressions": 1491,
+    "clicks": 126,
+    "leads": 31,
+    "cost": 426.65,
+    "date": "2025-11-23",
+    "hour": 11
+  },
+  {
+    "ad_id": 589,
+    "campaign_id": 4,
+    "impressions": 6330,
+    "clicks": 432,
+    "leads": 115,
+    "cost": 49.2,
+    "date": "2025-11-23",
+    "hour": 12
+  },
+  {
+    "ad_id": 590,
+    "campaign_id": 4,
+    "impressions": 7477,
+    "clicks": 724,
+    "leads": 51,
+    "cost": 149.16,
+    "date": "2025-11-23",
+    "hour": 13
+  },
+  {
+    "ad_id": 591,
+    "campaign_id": 4,
+    "impressions": 3096,
+    "clicks": 88,
+    "leads": 12,
+    "cost": 455.07,
+    "date": "2025-11-23",
+    "hour": 14
+  },
+  {
+    "ad_id": 592,
+    "campaign_id": 4,
+    "impressions": 2818,
+    "clicks": 54,
+    "leads": 8,
+    "cost": 220.82,
+    "date": "2025-11-23",
+    "hour": 15
+  },
+  {
+    "ad_id": 593,
+    "campaign_id": 4,
+    "impressions": 4621,
+    "clicks": 17,
+    "leads": 0,
+    "cost": 203.51,
+    "date": "2025-11-23",
+    "hour": 16
+  },
+  {
+    "ad_id": 594,
+    "campaign_id": 4,
+    "impressions": 6029,
+    "clicks": 229,
+    "leads": 13,
+    "cost": 134.03,
+    "date": "2025-11-23",
+    "hour": 17
+  },
+  {
+    "ad_id": 595,
+    "campaign_id": 4,
+    "impressions": 4667,
+    "clicks": 126,
+    "leads": 26,
+    "cost": 436.76,
+    "date": "2025-11-23",
+    "hour": 18
+  },
+  {
+    "ad_id": 596,
+    "campaign_id": 4,
+    "impressions": 6330,
+    "clicks": 258,
+    "leads": 65,
+    "cost": 217.97,
+    "date": "2025-11-23",
+    "hour": 19
+  },
+  {
+    "ad_id": 597,
+    "campaign_id": 4,
+    "impressions": 8069,
+    "clicks": 127,
+    "leads": 4,
+    "cost": 63.91,
+    "date": "2025-11-23",
+    "hour": 20
+  },
+  {
+    "ad_id": 598,
+    "campaign_id": 4,
+    "impressions": 7227,
+    "clicks": 130,
+    "leads": 22,
+    "cost": 88.45,
+    "date": "2025-11-23",
+    "hour": 21
+  },
+  {
+    "ad_id": 599,
+    "campaign_id": 4,
+    "impressions": 2539,
+    "clicks": 156,
+    "leads": 9,
+    "cost": 190.62,
+    "date": "2025-11-23",
+    "hour": 22
+  },
+  {
+    "ad_id": 600,
+    "campaign_id": 4,
+    "impressions": 4328,
+    "clicks": 225,
+    "leads": 67,
+    "cost": 148.99,
+    "date": "2025-11-23",
+    "hour": 23
+  },
+  {
+    "ad_id": 601,
+    "campaign_id": 4,
+    "impressions": 5006,
+    "clicks": 441,
+    "leads": 39,
+    "cost": 240.25,
+    "date": "2025-11-24",
+    "hour": 0
+  },
+  {
+    "ad_id": 602,
+    "campaign_id": 4,
+    "impressions": 9689,
+    "clicks": 871,
+    "leads": 169,
+    "cost": 357.2,
+    "date": "2025-11-24",
+    "hour": 1
+  },
+  {
+    "ad_id": 603,
+    "campaign_id": 4,
+    "impressions": 8308,
+    "clicks": 333,
+    "leads": 77,
+    "cost": 405.62,
+    "date": "2025-11-24",
+    "hour": 2
+  },
+  {
+    "ad_id": 604,
+    "campaign_id": 4,
+    "impressions": 959,
+    "clicks": 77,
+    "leads": 1,
+    "cost": 429.4,
+    "date": "2025-11-24",
+    "hour": 3
+  },
+  {
+    "ad_id": 605,
+    "campaign_id": 4,
+    "impressions": 1247,
+    "clicks": 122,
+    "leads": 2,
+    "cost": 152.53,
+    "date": "2025-11-24",
+    "hour": 4
+  },
+  {
+    "ad_id": 606,
+    "campaign_id": 4,
+    "impressions": 8569,
+    "clicks": 775,
+    "leads": 107,
+    "cost": 156.95,
+    "date": "2025-11-24",
+    "hour": 5
+  },
+  {
+    "ad_id": 607,
+    "campaign_id": 4,
+    "impressions": 8628,
+    "clicks": 732,
+    "leads": 29,
+    "cost": 213.44,
+    "date": "2025-11-24",
+    "hour": 6
+  },
+  {
+    "ad_id": 608,
+    "campaign_id": 4,
+    "impressions": 1130,
+    "clicks": 81,
+    "leads": 11,
+    "cost": 115.34,
+    "date": "2025-11-24",
+    "hour": 7
+  },
+  {
+    "ad_id": 609,
+    "campaign_id": 4,
+    "impressions": 6617,
+    "clicks": 600,
+    "leads": 75,
+    "cost": 122.13,
+    "date": "2025-11-24",
+    "hour": 8
+  },
+  {
+    "ad_id": 610,
+    "campaign_id": 4,
+    "impressions": 1988,
+    "clicks": 8,
+    "leads": 0,
+    "cost": 285.86,
+    "date": "2025-11-24",
+    "hour": 9
+  },
+  {
+    "ad_id": 611,
+    "campaign_id": 4,
+    "impressions": 5944,
+    "clicks": 413,
+    "leads": 42,
+    "cost": 465.19,
+    "date": "2025-11-24",
+    "hour": 10
+  },
+  {
+    "ad_id": 612,
+    "campaign_id": 4,
+    "impressions": 9759,
+    "clicks": 776,
+    "leads": 217,
+    "cost": 407.62,
+    "date": "2025-11-24",
+    "hour": 11
+  },
+  {
+    "ad_id": 613,
+    "campaign_id": 4,
+    "impressions": 8039,
+    "clicks": 1,
+    "leads": 0,
+    "cost": 421.15,
+    "date": "2025-11-24",
+    "hour": 12
+  },
+  {
+    "ad_id": 614,
+    "campaign_id": 4,
+    "impressions": 6449,
+    "clicks": 314,
+    "leads": 53,
+    "cost": 19.14,
+    "date": "2025-11-24",
+    "hour": 13
+  },
+  {
+    "ad_id": 615,
+    "campaign_id": 4,
+    "impressions": 4706,
+    "clicks": 1,
+    "leads": 0,
+    "cost": 44.82,
+    "date": "2025-11-24",
+    "hour": 14
+  },
+  {
+    "ad_id": 616,
+    "campaign_id": 4,
+    "impressions": 2769,
+    "clicks": 1,
+    "leads": 0,
+    "cost": 50.52,
+    "date": "2025-11-24",
+    "hour": 15
+  },
+  {
+    "ad_id": 617,
+    "campaign_id": 4,
+    "impressions": 9080,
+    "clicks": 731,
+    "leads": 75,
+    "cost": 88.0,
+    "date": "2025-11-24",
+    "hour": 16
+  },
+  {
+    "ad_id": 618,
+    "campaign_id": 4,
+    "impressions": 4176,
+    "clicks": 140,
+    "leads": 40,
+    "cost": 275.96,
+    "date": "2025-11-24",
+    "hour": 17
+  },
+  {
+    "ad_id": 619,
+    "campaign_id": 4,
+    "impressions": 7643,
+    "clicks": 576,
+    "leads": 36,
+    "cost": 395.19,
+    "date": "2025-11-24",
+    "hour": 18
+  },
+  {
+    "ad_id": 620,
+    "campaign_id": 4,
+    "impressions": 766,
+    "clicks": 7,
+    "leads": 0,
+    "cost": 114.49,
+    "date": "2025-11-24",
+    "hour": 19
+  },
+  {
+    "ad_id": 621,
+    "campaign_id": 4,
+    "impressions": 8276,
+    "clicks": 247,
+    "leads": 48,
+    "cost": 407.09,
+    "date": "2025-11-24",
+    "hour": 20
+  },
+  {
+    "ad_id": 622,
+    "campaign_id": 4,
+    "impressions": 5808,
+    "clicks": 279,
+    "leads": 60,
+    "cost": 94.67,
+    "date": "2025-11-24",
+    "hour": 21
+  },
+  {
+    "ad_id": 623,
+    "campaign_id": 4,
+    "impressions": 3308,
+    "clicks": 259,
+    "leads": 20,
+    "cost": 371.03,
+    "date": "2025-11-24",
+    "hour": 22
+  },
+  {
+    "ad_id": 624,
+    "campaign_id": 4,
+    "impressions": 8909,
+    "clicks": 206,
+    "leads": 25,
+    "cost": 46.64,
+    "date": "2025-11-24",
+    "hour": 23
+  },
+  {
+    "ad_id": 625,
+    "campaign_id": 4,
+    "impressions": 6427,
+    "clicks": 194,
+    "leads": 15,
+    "cost": 120.44,
+    "date": "2025-11-25",
+    "hour": 0
+  },
+  {
+    "ad_id": 626,
+    "campaign_id": 4,
+    "impressions": 7159,
+    "clicks": 609,
+    "leads": 66,
+    "cost": 482.48,
+    "date": "2025-11-25",
+    "hour": 1
+  },
+  {
+    "ad_id": 627,
+    "campaign_id": 4,
+    "impressions": 4453,
+    "clicks": 278,
+    "leads": 20,
+    "cost": 172.77,
+    "date": "2025-11-25",
+    "hour": 2
+  },
+  {
+    "ad_id": 628,
+    "campaign_id": 4,
+    "impressions": 3292,
+    "clicks": 317,
+    "leads": 55,
+    "cost": 446.04,
+    "date": "2025-11-25",
+    "hour": 3
+  },
+  {
+    "ad_id": 629,
+    "campaign_id": 4,
+    "impressions": 6184,
+    "clicks": 494,
+    "leads": 33,
+    "cost": 127.84,
+    "date": "2025-11-25",
+    "hour": 4
+  },
+  {
+    "ad_id": 630,
+    "campaign_id": 4,
+    "impressions": 2133,
+    "clicks": 203,
+    "leads": 4,
+    "cost": 481.72,
+    "date": "2025-11-25",
+    "hour": 5
+  },
+  {
+    "ad_id": 631,
+    "campaign_id": 4,
+    "impressions": 522,
+    "clicks": 52,
+    "leads": 6,
+    "cost": 158.21,
+    "date": "2025-11-25",
+    "hour": 6
+  },
+  {
+    "ad_id": 632,
+    "campaign_id": 4,
+    "impressions": 1775,
+    "clicks": 126,
+    "leads": 5,
+    "cost": 204.25,
+    "date": "2025-11-25",
+    "hour": 7
+  },
+  {
+    "ad_id": 633,
+    "campaign_id": 4,
+    "impressions": 1257,
+    "clicks": 100,
+    "leads": 27,
+    "cost": 125.34,
+    "date": "2025-11-25",
+    "hour": 8
+  },
+  {
+    "ad_id": 634,
+    "campaign_id": 4,
+    "impressions": 6946,
+    "clicks": 475,
+    "leads": 99,
+    "cost": 281.58,
+    "date": "2025-11-25",
+    "hour": 9
+  },
+  {
+    "ad_id": 635,
+    "campaign_id": 4,
+    "impressions": 1300,
+    "clicks": 4,
+    "leads": 1,
+    "cost": 406.32,
+    "date": "2025-11-25",
+    "hour": 10
+  },
+  {
+    "ad_id": 636,
+    "campaign_id": 4,
+    "impressions": 7702,
+    "clicks": 238,
+    "leads": 37,
+    "cost": 176.87,
+    "date": "2025-11-25",
+    "hour": 11
+  },
+  {
+    "ad_id": 637,
+    "campaign_id": 4,
+    "impressions": 7323,
+    "clicks": 120,
+    "leads": 35,
+    "cost": 17.18,
+    "date": "2025-11-25",
+    "hour": 12
+  },
+  {
+    "ad_id": 638,
+    "campaign_id": 4,
+    "impressions": 2886,
+    "clicks": 176,
+    "leads": 41,
+    "cost": 93.16,
+    "date": "2025-11-25",
+    "hour": 13
+  },
+  {
+    "ad_id": 639,
+    "campaign_id": 4,
+    "impressions": 5439,
+    "clicks": 390,
+    "leads": 91,
+    "cost": 164.14,
+    "date": "2025-11-25",
+    "hour": 14
+  },
+  {
+    "ad_id": 640,
+    "campaign_id": 4,
+    "impressions": 7651,
+    "clicks": 526,
+    "leads": 24,
+    "cost": 58.63,
+    "date": "2025-11-25",
+    "hour": 15
+  },
+  {
+    "ad_id": 641,
+    "campaign_id": 4,
+    "impressions": 1660,
+    "clicks": 70,
+    "leads": 5,
+    "cost": 92.02,
+    "date": "2025-11-25",
+    "hour": 16
+  },
+  {
+    "ad_id": 642,
+    "campaign_id": 4,
+    "impressions": 4160,
+    "clicks": 257,
+    "leads": 41,
+    "cost": 55.73,
+    "date": "2025-11-25",
+    "hour": 17
+  },
+  {
+    "ad_id": 643,
+    "campaign_id": 4,
+    "impressions": 6308,
+    "clicks": 563,
+    "leads": 71,
+    "cost": 492.23,
+    "date": "2025-11-25",
+    "hour": 18
+  },
+  {
+    "ad_id": 644,
+    "campaign_id": 4,
+    "impressions": 6880,
+    "clicks": 143,
+    "leads": 21,
+    "cost": 157.84,
+    "date": "2025-11-25",
+    "hour": 19
+  },
+  {
+    "ad_id": 645,
+    "campaign_id": 4,
+    "impressions": 391,
+    "clicks": 11,
+    "leads": 0,
+    "cost": 111.4,
+    "date": "2025-11-25",
+    "hour": 20
+  },
+  {
+    "ad_id": 646,
+    "campaign_id": 4,
+    "impressions": 6398,
+    "clicks": 317,
+    "leads": 66,
+    "cost": 228.66,
+    "date": "2025-11-25",
+    "hour": 21
+  },
+  {
+    "ad_id": 647,
+    "campaign_id": 4,
+    "impressions": 9309,
+    "clicks": 812,
+    "leads": 45,
+    "cost": 244.81,
+    "date": "2025-11-25",
+    "hour": 22
+  },
+  {
+    "ad_id": 648,
+    "campaign_id": 4,
+    "impressions": 3159,
+    "clicks": 295,
+    "leads": 76,
+    "cost": 15.24,
+    "date": "2025-11-25",
+    "hour": 23
+  },
+  {
+    "ad_id": 649,
+    "campaign_id": 4,
+    "impressions": 5146,
+    "clicks": 124,
+    "leads": 17,
+    "cost": 187.97,
+    "date": "2025-11-26",
+    "hour": 0
+  },
+  {
+    "ad_id": 650,
+    "campaign_id": 4,
+    "impressions": 1486,
+    "clicks": 142,
+    "leads": 27,
+    "cost": 286.24,
+    "date": "2025-11-26",
+    "hour": 1
+  },
+  {
+    "ad_id": 651,
+    "campaign_id": 4,
+    "impressions": 9593,
+    "clicks": 895,
+    "leads": 5,
+    "cost": 403.15,
+    "date": "2025-11-26",
+    "hour": 2
+  },
+  {
+    "ad_id": 652,
+    "campaign_id": 4,
+    "impressions": 5412,
+    "clicks": 191,
+    "leads": 48,
+    "cost": 427.4,
+    "date": "2025-11-26",
+    "hour": 3
+  },
+  {
+    "ad_id": 653,
+    "campaign_id": 4,
+    "impressions": 728,
+    "clicks": 14,
+    "leads": 3,
+    "cost": 86.42,
+    "date": "2025-11-26",
+    "hour": 4
+  },
+  {
+    "ad_id": 654,
+    "campaign_id": 4,
+    "impressions": 4678,
+    "clicks": 49,
+    "leads": 2,
+    "cost": 65.14,
+    "date": "2025-11-26",
+    "hour": 5
+  },
+  {
+    "ad_id": 655,
+    "campaign_id": 4,
+    "impressions": 560,
+    "clicks": 14,
+    "leads": 2,
+    "cost": 283.47,
+    "date": "2025-11-26",
+    "hour": 6
+  },
+  {
+    "ad_id": 656,
+    "campaign_id": 4,
+    "impressions": 4465,
+    "clicks": 191,
+    "leads": 46,
+    "cost": 215.5,
+    "date": "2025-11-26",
+    "hour": 7
+  },
+  {
+    "ad_id": 657,
+    "campaign_id": 4,
+    "impressions": 1993,
+    "clicks": 153,
+    "leads": 0,
+    "cost": 497.74,
+    "date": "2025-11-26",
+    "hour": 8
+  },
+  {
+    "ad_id": 658,
+    "campaign_id": 4,
+    "impressions": 2783,
+    "clicks": 119,
+    "leads": 10,
+    "cost": 123.51,
+    "date": "2025-11-26",
+    "hour": 9
+  },
+  {
+    "ad_id": 659,
+    "campaign_id": 4,
+    "impressions": 8605,
+    "clicks": 366,
+    "leads": 31,
+    "cost": 361.77,
+    "date": "2025-11-26",
+    "hour": 10
+  },
+  {
+    "ad_id": 660,
+    "campaign_id": 4,
+    "impressions": 5809,
+    "clicks": 337,
+    "leads": 75,
+    "cost": 172.48,
+    "date": "2025-11-26",
+    "hour": 11
+  },
+  {
+    "ad_id": 661,
+    "campaign_id": 4,
+    "impressions": 4244,
+    "clicks": 19,
+    "leads": 2,
+    "cost": 314.65,
+    "date": "2025-11-26",
+    "hour": 12
+  },
+  {
+    "ad_id": 662,
+    "campaign_id": 4,
+    "impressions": 1944,
+    "clicks": 93,
+    "leads": 21,
+    "cost": 374.25,
+    "date": "2025-11-26",
+    "hour": 13
+  },
+  {
+    "ad_id": 663,
+    "campaign_id": 4,
+    "impressions": 9015,
+    "clicks": 379,
+    "leads": 102,
+    "cost": 411.16,
+    "date": "2025-11-26",
+    "hour": 14
+  },
+  {
+    "ad_id": 664,
+    "campaign_id": 4,
+    "impressions": 2056,
+    "clicks": 101,
+    "leads": 24,
+    "cost": 108.15,
+    "date": "2025-11-26",
+    "hour": 15
+  },
+  {
+    "ad_id": 665,
+    "campaign_id": 4,
+    "impressions": 5245,
+    "clicks": 239,
+    "leads": 70,
+    "cost": 17.04,
+    "date": "2025-11-26",
+    "hour": 16
+  },
+  {
+    "ad_id": 666,
+    "campaign_id": 4,
+    "impressions": 3983,
+    "clicks": 93,
+    "leads": 6,
+    "cost": 313.17,
+    "date": "2025-11-26",
+    "hour": 17
+  },
+  {
+    "ad_id": 667,
+    "campaign_id": 4,
+    "impressions": 8681,
+    "clicks": 215,
+    "leads": 58,
+    "cost": 29.7,
+    "date": "2025-11-26",
+    "hour": 18
+  },
+  {
+    "ad_id": 668,
+    "campaign_id": 4,
+    "impressions": 3905,
+    "clicks": 181,
+    "leads": 2,
+    "cost": 112.81,
+    "date": "2025-11-26",
+    "hour": 19
+  },
+  {
+    "ad_id": 669,
+    "campaign_id": 4,
+    "impressions": 1181,
+    "clicks": 99,
+    "leads": 23,
+    "cost": 465.86,
+    "date": "2025-11-26",
+    "hour": 20
+  },
+  {
+    "ad_id": 670,
+    "campaign_id": 4,
+    "impressions": 3536,
+    "clicks": 333,
+    "leads": 69,
+    "cost": 52.56,
+    "date": "2025-11-26",
+    "hour": 21
+  },
+  {
+    "ad_id": 671,
+    "campaign_id": 4,
+    "impressions": 8202,
+    "clicks": 13,
+    "leads": 2,
+    "cost": 414.63,
+    "date": "2025-11-26",
+    "hour": 22
+  },
+  {
+    "ad_id": 672,
+    "campaign_id": 4,
+    "impressions": 2464,
+    "clicks": 91,
+    "leads": 5,
+    "cost": 71.52,
+    "date": "2025-11-26",
+    "hour": 23
+  },
+  {
+    "ad_id": 673,
+    "campaign_id": 5,
+    "impressions": 8591,
+    "clicks": 202,
+    "leads": 40,
+    "cost": 496.32,
+    "date": "2025-11-20",
+    "hour": 0
+  },
+  {
+    "ad_id": 674,
+    "campaign_id": 5,
+    "impressions": 7833,
+    "clicks": 516,
+    "leads": 42,
+    "cost": 239.8,
+    "date": "2025-11-20",
+    "hour": 1
+  },
+  {
+    "ad_id": 675,
+    "campaign_id": 5,
+    "impressions": 7521,
+    "clicks": 621,
+    "leads": 64,
+    "cost": 25.81,
+    "date": "2025-11-20",
+    "hour": 2
+  },
+  {
+    "ad_id": 676,
+    "campaign_id": 5,
+    "impressions": 3837,
+    "clicks": 244,
+    "leads": 11,
+    "cost": 433.48,
+    "date": "2025-11-20",
+    "hour": 3
+  },
+  {
+    "ad_id": 677,
+    "campaign_id": 5,
+    "impressions": 7076,
+    "clicks": 262,
+    "leads": 32,
+    "cost": 471.87,
+    "date": "2025-11-20",
+    "hour": 4
+  },
+  {
+    "ad_id": 678,
+    "campaign_id": 5,
+    "impressions": 9375,
+    "clicks": 19,
+    "leads": 3,
+    "cost": 62.59,
+    "date": "2025-11-20",
+    "hour": 5
+  },
+  {
+    "ad_id": 679,
+    "campaign_id": 5,
+    "impressions": 7585,
+    "clicks": 597,
+    "leads": 118,
+    "cost": 215.6,
+    "date": "2025-11-20",
+    "hour": 6
+  },
+  {
+    "ad_id": 680,
+    "campaign_id": 5,
+    "impressions": 508,
+    "clicks": 49,
+    "leads": 10,
+    "cost": 74.25,
+    "date": "2025-11-20",
+    "hour": 7
+  },
+  {
+    "ad_id": 681,
+    "campaign_id": 5,
+    "impressions": 1025,
+    "clicks": 98,
+    "leads": 8,
+    "cost": 316.49,
+    "date": "2025-11-20",
+    "hour": 8
+  },
+  {
+    "ad_id": 682,
+    "campaign_id": 5,
+    "impressions": 6346,
+    "clicks": 104,
+    "leads": 21,
+    "cost": 138.35,
+    "date": "2025-11-20",
+    "hour": 9
+  },
+  {
+    "ad_id": 683,
+    "campaign_id": 5,
+    "impressions": 8416,
+    "clicks": 519,
+    "leads": 11,
+    "cost": 88.31,
+    "date": "2025-11-20",
+    "hour": 10
+  },
+  {
+    "ad_id": 684,
+    "campaign_id": 5,
+    "impressions": 7510,
+    "clicks": 744,
+    "leads": 44,
+    "cost": 212.98,
+    "date": "2025-11-20",
+    "hour": 11
+  },
+  {
+    "ad_id": 685,
+    "campaign_id": 5,
+    "impressions": 8493,
+    "clicks": 409,
+    "leads": 45,
+    "cost": 187.18,
+    "date": "2025-11-20",
+    "hour": 12
+  },
+  {
+    "ad_id": 686,
+    "campaign_id": 5,
+    "impressions": 6897,
+    "clicks": 77,
+    "leads": 18,
+    "cost": 175.22,
+    "date": "2025-11-20",
+    "hour": 13
+  },
+  {
+    "ad_id": 687,
+    "campaign_id": 5,
+    "impressions": 6726,
+    "clicks": 424,
+    "leads": 117,
+    "cost": 205.15,
+    "date": "2025-11-20",
+    "hour": 14
+  },
+  {
+    "ad_id": 688,
+    "campaign_id": 5,
+    "impressions": 1369,
+    "clicks": 128,
+    "leads": 3,
+    "cost": 312.13,
+    "date": "2025-11-20",
+    "hour": 15
+  },
+  {
+    "ad_id": 689,
+    "campaign_id": 5,
+    "impressions": 5191,
+    "clicks": 160,
+    "leads": 11,
+    "cost": 63.02,
+    "date": "2025-11-20",
+    "hour": 16
+  },
+  {
+    "ad_id": 690,
+    "campaign_id": 5,
+    "impressions": 1876,
+    "clicks": 20,
+    "leads": 6,
+    "cost": 22.88,
+    "date": "2025-11-20",
+    "hour": 17
+  },
+  {
+    "ad_id": 691,
+    "campaign_id": 5,
+    "impressions": 7028,
+    "clicks": 589,
+    "leads": 86,
+    "cost": 277.23,
+    "date": "2025-11-20",
+    "hour": 18
+  },
+  {
+    "ad_id": 692,
+    "campaign_id": 5,
+    "impressions": 5068,
+    "clicks": 330,
+    "leads": 33,
+    "cost": 312.14,
+    "date": "2025-11-20",
+    "hour": 19
+  },
+  {
+    "ad_id": 693,
+    "campaign_id": 5,
+    "impressions": 8766,
+    "clicks": 105,
+    "leads": 27,
+    "cost": 497.59,
+    "date": "2025-11-20",
+    "hour": 20
+  },
+  {
+    "ad_id": 694,
+    "campaign_id": 5,
+    "impressions": 7525,
+    "clicks": 25,
+    "leads": 2,
+    "cost": 397.21,
+    "date": "2025-11-20",
+    "hour": 21
+  },
+  {
+    "ad_id": 695,
+    "campaign_id": 5,
+    "impressions": 8890,
+    "clicks": 100,
+    "leads": 5,
+    "cost": 159.33,
+    "date": "2025-11-20",
+    "hour": 22
+  },
+  {
+    "ad_id": 696,
+    "campaign_id": 5,
+    "impressions": 6963,
+    "clicks": 274,
+    "leads": 64,
+    "cost": 139.01,
+    "date": "2025-11-20",
+    "hour": 23
+  },
+  {
+    "ad_id": 697,
+    "campaign_id": 5,
+    "impressions": 7919,
+    "clicks": 282,
+    "leads": 26,
+    "cost": 103.62,
+    "date": "2025-11-21",
+    "hour": 0
+  },
+  {
+    "ad_id": 698,
+    "campaign_id": 5,
+    "impressions": 5915,
+    "clicks": 451,
+    "leads": 65,
+    "cost": 159.86,
+    "date": "2025-11-21",
+    "hour": 1
+  },
+  {
+    "ad_id": 699,
+    "campaign_id": 5,
+    "impressions": 3220,
+    "clicks": 202,
+    "leads": 41,
+    "cost": 16.23,
+    "date": "2025-11-21",
+    "hour": 2
+  },
+  {
+    "ad_id": 700,
+    "campaign_id": 5,
+    "impressions": 7363,
+    "clicks": 421,
+    "leads": 33,
+    "cost": 181.63,
+    "date": "2025-11-21",
+    "hour": 3
+  },
+  {
+    "ad_id": 701,
+    "campaign_id": 5,
+    "impressions": 9703,
+    "clicks": 822,
+    "leads": 144,
+    "cost": 30.43,
+    "date": "2025-11-21",
+    "hour": 4
+  },
+  {
+    "ad_id": 702,
+    "campaign_id": 5,
+    "impressions": 5204,
+    "clicks": 115,
+    "leads": 8,
+    "cost": 395.9,
+    "date": "2025-11-21",
+    "hour": 5
+  },
+  {
+    "ad_id": 703,
+    "campaign_id": 5,
+    "impressions": 2278,
+    "clicks": 4,
+    "leads": 0,
+    "cost": 455.98,
+    "date": "2025-11-21",
+    "hour": 6
+  },
+  {
+    "ad_id": 704,
+    "campaign_id": 5,
+    "impressions": 4060,
+    "clicks": 381,
+    "leads": 106,
+    "cost": 317.81,
+    "date": "2025-11-21",
+    "hour": 7
+  },
+  {
+    "ad_id": 705,
+    "campaign_id": 5,
+    "impressions": 3590,
+    "clicks": 237,
+    "leads": 41,
+    "cost": 479.86,
+    "date": "2025-11-21",
+    "hour": 8
+  },
+  {
+    "ad_id": 706,
+    "campaign_id": 5,
+    "impressions": 4129,
+    "clicks": 240,
+    "leads": 71,
+    "cost": 308.31,
+    "date": "2025-11-21",
+    "hour": 9
+  },
+  {
+    "ad_id": 707,
+    "campaign_id": 5,
+    "impressions": 7704,
+    "clicks": 59,
+    "leads": 7,
+    "cost": 237.57,
+    "date": "2025-11-21",
+    "hour": 10
+  },
+  {
+    "ad_id": 708,
+    "campaign_id": 5,
+    "impressions": 6611,
+    "clicks": 366,
+    "leads": 86,
+    "cost": 124.6,
+    "date": "2025-11-21",
+    "hour": 11
+  },
+  {
+    "ad_id": 709,
+    "campaign_id": 5,
+    "impressions": 7498,
+    "clicks": 605,
+    "leads": 54,
+    "cost": 169.67,
+    "date": "2025-11-21",
+    "hour": 12
+  },
+  {
+    "ad_id": 710,
+    "campaign_id": 5,
+    "impressions": 4311,
+    "clicks": 426,
+    "leads": 21,
+    "cost": 485.24,
+    "date": "2025-11-21",
+    "hour": 13
+  },
+  {
+    "ad_id": 711,
+    "campaign_id": 5,
+    "impressions": 2298,
+    "clicks": 21,
+    "leads": 5,
+    "cost": 39.93,
+    "date": "2025-11-21",
+    "hour": 14
+  },
+  {
+    "ad_id": 712,
+    "campaign_id": 5,
+    "impressions": 5301,
+    "clicks": 521,
+    "leads": 11,
+    "cost": 202.78,
+    "date": "2025-11-21",
+    "hour": 15
+  },
+  {
+    "ad_id": 713,
+    "campaign_id": 5,
+    "impressions": 6805,
+    "clicks": 393,
+    "leads": 104,
+    "cost": 111.04,
+    "date": "2025-11-21",
+    "hour": 16
+  },
+  {
+    "ad_id": 714,
+    "campaign_id": 5,
+    "impressions": 8957,
+    "clicks": 410,
+    "leads": 38,
+    "cost": 126.35,
+    "date": "2025-11-21",
+    "hour": 17
+  },
+  {
+    "ad_id": 715,
+    "campaign_id": 5,
+    "impressions": 5653,
+    "clicks": 128,
+    "leads": 7,
+    "cost": 359.6,
+    "date": "2025-11-21",
+    "hour": 18
+  },
+  {
+    "ad_id": 716,
+    "campaign_id": 5,
+    "impressions": 8857,
+    "clicks": 387,
+    "leads": 59,
+    "cost": 14.84,
+    "date": "2025-11-21",
+    "hour": 19
+  },
+  {
+    "ad_id": 717,
+    "campaign_id": 5,
+    "impressions": 9634,
+    "clicks": 595,
+    "leads": 74,
+    "cost": 291.42,
+    "date": "2025-11-21",
+    "hour": 20
+  },
+  {
+    "ad_id": 718,
+    "campaign_id": 5,
+    "impressions": 2549,
+    "clicks": 171,
+    "leads": 39,
+    "cost": 196.84,
+    "date": "2025-11-21",
+    "hour": 21
+  },
+  {
+    "ad_id": 719,
+    "campaign_id": 5,
+    "impressions": 3648,
+    "clicks": 71,
+    "leads": 1,
+    "cost": 269.83,
+    "date": "2025-11-21",
+    "hour": 22
+  },
+  {
+    "ad_id": 720,
+    "campaign_id": 5,
+    "impressions": 4644,
+    "clicks": 303,
+    "leads": 85,
+    "cost": 84.01,
+    "date": "2025-11-21",
+    "hour": 23
+  },
+  {
+    "ad_id": 721,
+    "campaign_id": 5,
+    "impressions": 910,
+    "clicks": 54,
+    "leads": 8,
+    "cost": 330.99,
+    "date": "2025-11-22",
+    "hour": 0
+  },
+  {
+    "ad_id": 722,
+    "campaign_id": 5,
+    "impressions": 880,
+    "clicks": 38,
+    "leads": 7,
+    "cost": 405.86,
+    "date": "2025-11-22",
+    "hour": 1
+  },
+  {
+    "ad_id": 723,
+    "campaign_id": 5,
+    "impressions": 1284,
+    "clicks": 61,
+    "leads": 13,
+    "cost": 226.02,
+    "date": "2025-11-22",
+    "hour": 2
+  },
+  {
+    "ad_id": 724,
+    "campaign_id": 5,
+    "impressions": 8050,
+    "clicks": 722,
+    "leads": 126,
+    "cost": 308.04,
+    "date": "2025-11-22",
+    "hour": 3
+  },
+  {
+    "ad_id": 725,
+    "campaign_id": 5,
+    "impressions": 300,
+    "clicks": 8,
+    "leads": 0,
+    "cost": 113.48,
+    "date": "2025-11-22",
+    "hour": 4
+  },
+  {
+    "ad_id": 726,
+    "campaign_id": 5,
+    "impressions": 5476,
+    "clicks": 200,
+    "leads": 8,
+    "cost": 403.02,
+    "date": "2025-11-22",
+    "hour": 5
+  },
+  {
+    "ad_id": 727,
+    "campaign_id": 5,
+    "impressions": 1268,
+    "clicks": 83,
+    "leads": 6,
+    "cost": 486.54,
+    "date": "2025-11-22",
+    "hour": 6
+  },
+  {
+    "ad_id": 728,
+    "campaign_id": 5,
+    "impressions": 2948,
+    "clicks": 163,
+    "leads": 27,
+    "cost": 449.06,
+    "date": "2025-11-22",
+    "hour": 7
+  },
+  {
+    "ad_id": 729,
+    "campaign_id": 5,
+    "impressions": 2692,
+    "clicks": 9,
+    "leads": 1,
+    "cost": 136.7,
+    "date": "2025-11-22",
+    "hour": 8
+  },
+  {
+    "ad_id": 730,
+    "campaign_id": 5,
+    "impressions": 9802,
+    "clicks": 969,
+    "leads": 208,
+    "cost": 247.6,
+    "date": "2025-11-22",
+    "hour": 9
+  },
+  {
+    "ad_id": 731,
+    "campaign_id": 5,
+    "impressions": 212,
+    "clicks": 16,
+    "leads": 0,
+    "cost": 165.17,
+    "date": "2025-11-22",
+    "hour": 10
+  },
+  {
+    "ad_id": 732,
+    "campaign_id": 5,
+    "impressions": 5781,
+    "clicks": 260,
+    "leads": 73,
+    "cost": 165.47,
+    "date": "2025-11-22",
+    "hour": 11
+  },
+  {
+    "ad_id": 733,
+    "campaign_id": 5,
+    "impressions": 5629,
+    "clicks": 81,
+    "leads": 24,
+    "cost": 90.39,
+    "date": "2025-11-22",
+    "hour": 12
+  },
+  {
+    "ad_id": 734,
+    "campaign_id": 5,
+    "impressions": 368,
+    "clicks": 6,
+    "leads": 0,
+    "cost": 125.95,
+    "date": "2025-11-22",
+    "hour": 13
+  },
+  {
+    "ad_id": 735,
+    "campaign_id": 5,
+    "impressions": 1450,
+    "clicks": 5,
+    "leads": 1,
+    "cost": 418.96,
+    "date": "2025-11-22",
+    "hour": 14
+  },
+  {
+    "ad_id": 736,
+    "campaign_id": 5,
+    "impressions": 7777,
+    "clicks": 507,
+    "leads": 109,
+    "cost": 154.08,
+    "date": "2025-11-22",
+    "hour": 15
+  },
+  {
+    "ad_id": 737,
+    "campaign_id": 5,
+    "impressions": 2115,
+    "clicks": 196,
+    "leads": 22,
+    "cost": 125.94,
+    "date": "2025-11-22",
+    "hour": 16
+  },
+  {
+    "ad_id": 738,
+    "campaign_id": 5,
+    "impressions": 2977,
+    "clicks": 69,
+    "leads": 17,
+    "cost": 203.38,
+    "date": "2025-11-22",
+    "hour": 17
+  },
+  {
+    "ad_id": 739,
+    "campaign_id": 5,
+    "impressions": 8074,
+    "clicks": 247,
+    "leads": 28,
+    "cost": 211.87,
+    "date": "2025-11-22",
+    "hour": 18
+  },
+  {
+    "ad_id": 740,
+    "campaign_id": 5,
+    "impressions": 8701,
+    "clicks": 26,
+    "leads": 7,
+    "cost": 302.46,
+    "date": "2025-11-22",
+    "hour": 19
+  },
+  {
+    "ad_id": 741,
+    "campaign_id": 5,
+    "impressions": 5279,
+    "clicks": 476,
+    "leads": 38,
+    "cost": 199.44,
+    "date": "2025-11-22",
+    "hour": 20
+  },
+  {
+    "ad_id": 742,
+    "campaign_id": 5,
+    "impressions": 1594,
+    "clicks": 2,
+    "leads": 0,
+    "cost": 455.48,
+    "date": "2025-11-22",
+    "hour": 21
+  },
+  {
+    "ad_id": 743,
+    "campaign_id": 5,
+    "impressions": 2878,
+    "clicks": 243,
+    "leads": 9,
+    "cost": 165.88,
+    "date": "2025-11-22",
+    "hour": 22
+  },
+  {
+    "ad_id": 744,
+    "campaign_id": 5,
+    "impressions": 9122,
+    "clicks": 792,
+    "leads": 236,
+    "cost": 383.85,
+    "date": "2025-11-22",
+    "hour": 23
+  },
+  {
+    "ad_id": 745,
+    "campaign_id": 5,
+    "impressions": 1812,
+    "clicks": 85,
+    "leads": 16,
+    "cost": 447.17,
+    "date": "2025-11-23",
+    "hour": 0
+  },
+  {
+    "ad_id": 746,
+    "campaign_id": 5,
+    "impressions": 9196,
+    "clicks": 818,
+    "leads": 32,
+    "cost": 407.13,
+    "date": "2025-11-23",
+    "hour": 1
+  },
+  {
+    "ad_id": 747,
+    "campaign_id": 5,
+    "impressions": 8790,
+    "clicks": 3,
+    "leads": 0,
+    "cost": 13.35,
+    "date": "2025-11-23",
+    "hour": 2
+  },
+  {
+    "ad_id": 748,
+    "campaign_id": 5,
+    "impressions": 3978,
+    "clicks": 276,
+    "leads": 55,
+    "cost": 228.36,
+    "date": "2025-11-23",
+    "hour": 3
+  },
+  {
+    "ad_id": 749,
+    "campaign_id": 5,
+    "impressions": 4746,
+    "clicks": 391,
+    "leads": 76,
+    "cost": 422.52,
+    "date": "2025-11-23",
+    "hour": 4
+  },
+  {
+    "ad_id": 750,
+    "campaign_id": 5,
+    "impressions": 5285,
+    "clicks": 488,
+    "leads": 124,
+    "cost": 65.6,
+    "date": "2025-11-23",
+    "hour": 5
+  },
+  {
+    "ad_id": 751,
+    "campaign_id": 5,
+    "impressions": 9540,
+    "clicks": 571,
+    "leads": 115,
+    "cost": 54.15,
+    "date": "2025-11-23",
+    "hour": 6
+  },
+  {
+    "ad_id": 752,
+    "campaign_id": 5,
+    "impressions": 6293,
+    "clicks": 220,
+    "leads": 13,
+    "cost": 254.02,
+    "date": "2025-11-23",
+    "hour": 7
+  },
+  {
+    "ad_id": 753,
+    "campaign_id": 5,
+    "impressions": 8658,
+    "clicks": 746,
+    "leads": 5,
+    "cost": 207.38,
+    "date": "2025-11-23",
+    "hour": 8
+  },
+  {
+    "ad_id": 754,
+    "campaign_id": 5,
+    "impressions": 3626,
+    "clicks": 106,
+    "leads": 10,
+    "cost": 285.84,
+    "date": "2025-11-23",
+    "hour": 9
+  },
+  {
+    "ad_id": 755,
+    "campaign_id": 5,
+    "impressions": 9134,
+    "clicks": 423,
+    "leads": 85,
+    "cost": 485.3,
+    "date": "2025-11-23",
+    "hour": 10
+  },
+  {
+    "ad_id": 756,
+    "campaign_id": 5,
+    "impressions": 7741,
+    "clicks": 733,
+    "leads": 143,
+    "cost": 271.84,
+    "date": "2025-11-23",
+    "hour": 11
+  },
+  {
+    "ad_id": 757,
+    "campaign_id": 5,
+    "impressions": 1133,
+    "clicks": 18,
+    "leads": 1,
+    "cost": 86.34,
+    "date": "2025-11-23",
+    "hour": 12
+  },
+  {
+    "ad_id": 758,
+    "campaign_id": 5,
+    "impressions": 4739,
+    "clicks": 208,
+    "leads": 55,
+    "cost": 374.76,
+    "date": "2025-11-23",
+    "hour": 13
+  },
+  {
+    "ad_id": 759,
+    "campaign_id": 5,
+    "impressions": 2946,
+    "clicks": 113,
+    "leads": 7,
+    "cost": 442.73,
+    "date": "2025-11-23",
+    "hour": 14
+  },
+  {
+    "ad_id": 760,
+    "campaign_id": 5,
+    "impressions": 6563,
+    "clicks": 535,
+    "leads": 59,
+    "cost": 458.65,
+    "date": "2025-11-23",
+    "hour": 15
+  },
+  {
+    "ad_id": 761,
+    "campaign_id": 5,
+    "impressions": 568,
+    "clicks": 0,
+    "leads": 0,
+    "cost": 42.88,
+    "date": "2025-11-23",
+    "hour": 16
+  },
+  {
+    "ad_id": 762,
+    "campaign_id": 5,
+    "impressions": 982,
+    "clicks": 51,
+    "leads": 7,
+    "cost": 255.36,
+    "date": "2025-11-23",
+    "hour": 17
+  },
+  {
+    "ad_id": 763,
+    "campaign_id": 5,
+    "impressions": 1302,
+    "clicks": 110,
+    "leads": 26,
+    "cost": 443.43,
+    "date": "2025-11-23",
+    "hour": 18
+  },
+  {
+    "ad_id": 764,
+    "campaign_id": 5,
+    "impressions": 5461,
+    "clicks": 355,
+    "leads": 52,
+    "cost": 203.65,
+    "date": "2025-11-23",
+    "hour": 19
+  },
+  {
+    "ad_id": 765,
+    "campaign_id": 5,
+    "impressions": 6787,
+    "clicks": 53,
+    "leads": 10,
+    "cost": 30.8,
+    "date": "2025-11-23",
+    "hour": 20
+  },
+  {
+    "ad_id": 766,
+    "campaign_id": 5,
+    "impressions": 6468,
+    "clicks": 195,
+    "leads": 52,
+    "cost": 257.65,
+    "date": "2025-11-23",
+    "hour": 21
+  },
+  {
+    "ad_id": 767,
+    "campaign_id": 5,
+    "impressions": 2288,
+    "clicks": 180,
+    "leads": 35,
+    "cost": 250.68,
+    "date": "2025-11-23",
+    "hour": 22
+  },
+  {
+    "ad_id": 768,
+    "campaign_id": 5,
+    "impressions": 2003,
+    "clicks": 61,
+    "leads": 12,
+    "cost": 254.22,
+    "date": "2025-11-23",
+    "hour": 23
+  },
+  {
+    "ad_id": 769,
+    "campaign_id": 5,
+    "impressions": 487,
+    "clicks": 12,
+    "leads": 1,
+    "cost": 325.7,
+    "date": "2025-11-24",
+    "hour": 0
+  },
+  {
+    "ad_id": 770,
+    "campaign_id": 5,
+    "impressions": 9325,
+    "clicks": 814,
+    "leads": 225,
+    "cost": 334.1,
+    "date": "2025-11-24",
+    "hour": 1
+  },
+  {
+    "ad_id": 771,
+    "campaign_id": 5,
+    "impressions": 4374,
+    "clicks": 343,
+    "leads": 99,
+    "cost": 112.04,
+    "date": "2025-11-24",
+    "hour": 2
+  },
+  {
+    "ad_id": 772,
+    "campaign_id": 5,
+    "impressions": 7153,
+    "clicks": 137,
+    "leads": 28,
+    "cost": 389.3,
+    "date": "2025-11-24",
+    "hour": 3
+  },
+  {
+    "ad_id": 773,
+    "campaign_id": 5,
+    "impressions": 2107,
+    "clicks": 79,
+    "leads": 3,
+    "cost": 421.63,
+    "date": "2025-11-24",
+    "hour": 4
+  },
+  {
+    "ad_id": 774,
+    "campaign_id": 5,
+    "impressions": 8756,
+    "clicks": 407,
+    "leads": 89,
+    "cost": 127.95,
+    "date": "2025-11-24",
+    "hour": 5
+  },
+  {
+    "ad_id": 775,
+    "campaign_id": 5,
+    "impressions": 2705,
+    "clicks": 183,
+    "leads": 4,
+    "cost": 149.57,
+    "date": "2025-11-24",
+    "hour": 6
+  },
+  {
+    "ad_id": 776,
+    "campaign_id": 5,
+    "impressions": 4255,
+    "clicks": 381,
+    "leads": 76,
+    "cost": 52.54,
+    "date": "2025-11-24",
+    "hour": 7
+  },
+  {
+    "ad_id": 777,
+    "campaign_id": 5,
+    "impressions": 5655,
+    "clicks": 242,
+    "leads": 19,
+    "cost": 497.83,
+    "date": "2025-11-24",
+    "hour": 8
+  },
+  {
+    "ad_id": 778,
+    "campaign_id": 5,
+    "impressions": 5423,
+    "clicks": 529,
+    "leads": 140,
+    "cost": 23.93,
+    "date": "2025-11-24",
+    "hour": 9
+  },
+  {
+    "ad_id": 779,
+    "campaign_id": 5,
+    "impressions": 4954,
+    "clicks": 42,
+    "leads": 11,
+    "cost": 293.31,
+    "date": "2025-11-24",
+    "hour": 10
+  },
+  {
+    "ad_id": 780,
+    "campaign_id": 5,
+    "impressions": 4281,
+    "clicks": 92,
+    "leads": 4,
+    "cost": 298.74,
+    "date": "2025-11-24",
+    "hour": 11
+  },
+  {
+    "ad_id": 781,
+    "campaign_id": 5,
+    "impressions": 8146,
+    "clicks": 84,
+    "leads": 2,
+    "cost": 141.95,
+    "date": "2025-11-24",
+    "hour": 12
+  },
+  {
+    "ad_id": 782,
+    "campaign_id": 5,
+    "impressions": 9915,
+    "clicks": 770,
+    "leads": 93,
+    "cost": 331.09,
+    "date": "2025-11-24",
+    "hour": 13
+  },
+  {
+    "ad_id": 783,
+    "campaign_id": 5,
+    "impressions": 7541,
+    "clicks": 620,
+    "leads": 8,
+    "cost": 185.21,
+    "date": "2025-11-24",
+    "hour": 14
+  },
+  {
+    "ad_id": 784,
+    "campaign_id": 5,
+    "impressions": 7148,
+    "clicks": 396,
+    "leads": 31,
+    "cost": 372.0,
+    "date": "2025-11-24",
+    "hour": 15
+  },
+  {
+    "ad_id": 785,
+    "campaign_id": 5,
+    "impressions": 9905,
+    "clicks": 12,
+    "leads": 3,
+    "cost": 186.31,
+    "date": "2025-11-24",
+    "hour": 16
+  },
+  {
+    "ad_id": 786,
+    "campaign_id": 5,
+    "impressions": 8262,
+    "clicks": 474,
+    "leads": 46,
+    "cost": 318.28,
+    "date": "2025-11-24",
+    "hour": 17
+  },
+  {
+    "ad_id": 787,
+    "campaign_id": 5,
+    "impressions": 7666,
+    "clicks": 121,
+    "leads": 35,
+    "cost": 341.76,
+    "date": "2025-11-24",
+    "hour": 18
+  },
+  {
+    "ad_id": 788,
+    "campaign_id": 5,
+    "impressions": 225,
+    "clicks": 3,
+    "leads": 0,
+    "cost": 137.67,
+    "date": "2025-11-24",
+    "hour": 19
+  },
+  {
+    "ad_id": 789,
+    "campaign_id": 5,
+    "impressions": 5314,
+    "clicks": 501,
+    "leads": 56,
+    "cost": 326.6,
+    "date": "2025-11-24",
+    "hour": 20
+  },
+  {
+    "ad_id": 790,
+    "campaign_id": 5,
+    "impressions": 5792,
+    "clicks": 456,
+    "leads": 44,
+    "cost": 65.35,
+    "date": "2025-11-24",
+    "hour": 21
+  },
+  {
+    "ad_id": 791,
+    "campaign_id": 5,
+    "impressions": 2247,
+    "clicks": 130,
+    "leads": 18,
+    "cost": 160.33,
+    "date": "2025-11-24",
+    "hour": 22
+  },
+  {
+    "ad_id": 792,
+    "campaign_id": 5,
+    "impressions": 7814,
+    "clicks": 132,
+    "leads": 10,
+    "cost": 344.79,
+    "date": "2025-11-24",
+    "hour": 23
+  },
+  {
+    "ad_id": 793,
+    "campaign_id": 5,
+    "impressions": 8331,
+    "clicks": 103,
+    "leads": 12,
+    "cost": 374.25,
+    "date": "2025-11-25",
+    "hour": 0
+  },
+  {
+    "ad_id": 794,
+    "campaign_id": 5,
+    "impressions": 1324,
+    "clicks": 48,
+    "leads": 9,
+    "cost": 486.81,
+    "date": "2025-11-25",
+    "hour": 1
+  },
+  {
+    "ad_id": 795,
+    "campaign_id": 5,
+    "impressions": 8787,
+    "clicks": 71,
+    "leads": 0,
+    "cost": 155.22,
+    "date": "2025-11-25",
+    "hour": 2
+  },
+  {
+    "ad_id": 796,
+    "campaign_id": 5,
+    "impressions": 4091,
+    "clicks": 179,
+    "leads": 19,
+    "cost": 286.74,
+    "date": "2025-11-25",
+    "hour": 3
+  },
+  {
+    "ad_id": 797,
+    "campaign_id": 5,
+    "impressions": 1995,
+    "clicks": 1,
+    "leads": 0,
+    "cost": 169.26,
+    "date": "2025-11-25",
+    "hour": 4
+  },
+  {
+    "ad_id": 798,
+    "campaign_id": 5,
+    "impressions": 5732,
+    "clicks": 442,
+    "leads": 74,
+    "cost": 131.91,
+    "date": "2025-11-25",
+    "hour": 5
+  },
+  {
+    "ad_id": 799,
+    "campaign_id": 5,
+    "impressions": 7769,
+    "clicks": 97,
+    "leads": 1,
+    "cost": 446.75,
+    "date": "2025-11-25",
+    "hour": 6
+  },
+  {
+    "ad_id": 800,
+    "campaign_id": 5,
+    "impressions": 6757,
+    "clicks": 466,
+    "leads": 63,
+    "cost": 415.66,
+    "date": "2025-11-25",
+    "hour": 7
+  },
+  {
+    "ad_id": 801,
+    "campaign_id": 5,
+    "impressions": 7992,
+    "clicks": 498,
+    "leads": 106,
+    "cost": 137.1,
+    "date": "2025-11-25",
+    "hour": 8
+  },
+  {
+    "ad_id": 802,
+    "campaign_id": 5,
+    "impressions": 684,
+    "clicks": 67,
+    "leads": 15,
+    "cost": 414.53,
+    "date": "2025-11-25",
+    "hour": 9
+  },
+  {
+    "ad_id": 803,
+    "campaign_id": 5,
+    "impressions": 7216,
+    "clicks": 616,
+    "leads": 119,
+    "cost": 239.51,
+    "date": "2025-11-25",
+    "hour": 10
+  },
+  {
+    "ad_id": 804,
+    "campaign_id": 5,
+    "impressions": 570,
+    "clicks": 49,
+    "leads": 2,
+    "cost": 138.57,
+    "date": "2025-11-25",
+    "hour": 11
+  },
+  {
+    "ad_id": 805,
+    "campaign_id": 5,
+    "impressions": 4629,
+    "clicks": 359,
+    "leads": 81,
+    "cost": 56.71,
+    "date": "2025-11-25",
+    "hour": 12
+  },
+  {
+    "ad_id": 806,
+    "campaign_id": 5,
+    "impressions": 5639,
+    "clicks": 183,
+    "leads": 47,
+    "cost": 52.73,
+    "date": "2025-11-25",
+    "hour": 13
+  },
+  {
+    "ad_id": 807,
+    "campaign_id": 5,
+    "impressions": 4655,
+    "clicks": 6,
+    "leads": 1,
+    "cost": 399.16,
+    "date": "2025-11-25",
+    "hour": 14
+  },
+  {
+    "ad_id": 808,
+    "campaign_id": 5,
+    "impressions": 8815,
+    "clicks": 794,
+    "leads": 59,
+    "cost": 221.31,
+    "date": "2025-11-25",
+    "hour": 15
+  },
+  {
+    "ad_id": 809,
+    "campaign_id": 5,
+    "impressions": 7579,
+    "clicks": 434,
+    "leads": 114,
+    "cost": 393.46,
+    "date": "2025-11-25",
+    "hour": 16
+  },
+  {
+    "ad_id": 810,
+    "campaign_id": 5,
+    "impressions": 4523,
+    "clicks": 423,
+    "leads": 91,
+    "cost": 70.43,
+    "date": "2025-11-25",
+    "hour": 17
+  },
+  {
+    "ad_id": 811,
+    "campaign_id": 5,
+    "impressions": 2215,
+    "clicks": 187,
+    "leads": 34,
+    "cost": 278.93,
+    "date": "2025-11-25",
+    "hour": 18
+  },
+  {
+    "ad_id": 812,
+    "campaign_id": 5,
+    "impressions": 2394,
+    "clicks": 96,
+    "leads": 6,
+    "cost": 76.18,
+    "date": "2025-11-25",
+    "hour": 19
+  },
+  {
+    "ad_id": 813,
+    "campaign_id": 5,
+    "impressions": 5313,
+    "clicks": 481,
+    "leads": 119,
+    "cost": 325.97,
+    "date": "2025-11-25",
+    "hour": 20
+  },
+  {
+    "ad_id": 814,
+    "campaign_id": 5,
+    "impressions": 2381,
+    "clicks": 200,
+    "leads": 22,
+    "cost": 216.34,
+    "date": "2025-11-25",
+    "hour": 21
+  },
+  {
+    "ad_id": 815,
+    "campaign_id": 5,
+    "impressions": 2760,
+    "clicks": 36,
+    "leads": 10,
+    "cost": 339.9,
+    "date": "2025-11-25",
+    "hour": 22
+  },
+  {
+    "ad_id": 816,
+    "campaign_id": 5,
+    "impressions": 7392,
+    "clicks": 18,
+    "leads": 0,
+    "cost": 382.5,
+    "date": "2025-11-25",
+    "hour": 23
+  },
+  {
+    "ad_id": 817,
+    "campaign_id": 5,
+    "impressions": 2155,
+    "clicks": 100,
+    "leads": 18,
+    "cost": 206.8,
+    "date": "2025-11-26",
+    "hour": 0
+  },
+  {
+    "ad_id": 818,
+    "campaign_id": 5,
+    "impressions": 6351,
+    "clicks": 273,
+    "leads": 52,
+    "cost": 83.4,
+    "date": "2025-11-26",
+    "hour": 1
+  },
+  {
+    "ad_id": 819,
+    "campaign_id": 5,
+    "impressions": 4600,
+    "clicks": 348,
+    "leads": 46,
+    "cost": 492.75,
+    "date": "2025-11-26",
+    "hour": 2
+  },
+  {
+    "ad_id": 820,
+    "campaign_id": 5,
+    "impressions": 5456,
+    "clicks": 461,
+    "leads": 53,
+    "cost": 267.27,
+    "date": "2025-11-26",
+    "hour": 3
+  },
+  {
+    "ad_id": 821,
+    "campaign_id": 5,
+    "impressions": 4503,
+    "clicks": 222,
+    "leads": 30,
+    "cost": 377.49,
+    "date": "2025-11-26",
+    "hour": 4
+  },
+  {
+    "ad_id": 822,
+    "campaign_id": 5,
+    "impressions": 607,
+    "clicks": 54,
+    "leads": 2,
+    "cost": 419.08,
+    "date": "2025-11-26",
+    "hour": 5
+  },
+  {
+    "ad_id": 823,
+    "campaign_id": 5,
+    "impressions": 7319,
+    "clicks": 444,
+    "leads": 75,
+    "cost": 98.18,
+    "date": "2025-11-26",
+    "hour": 6
+  },
+  {
+    "ad_id": 824,
+    "campaign_id": 5,
+    "impressions": 5618,
+    "clicks": 446,
+    "leads": 63,
+    "cost": 206.7,
+    "date": "2025-11-26",
+    "hour": 7
+  },
+  {
+    "ad_id": 825,
+    "campaign_id": 5,
+    "impressions": 6312,
+    "clicks": 321,
+    "leads": 52,
+    "cost": 198.86,
+    "date": "2025-11-26",
+    "hour": 8
+  },
+  {
+    "ad_id": 826,
+    "campaign_id": 5,
+    "impressions": 1070,
+    "clicks": 79,
+    "leads": 2,
+    "cost": 362.29,
+    "date": "2025-11-26",
+    "hour": 9
+  },
+  {
+    "ad_id": 827,
+    "campaign_id": 5,
+    "impressions": 8959,
+    "clicks": 869,
+    "leads": 109,
+    "cost": 425.61,
+    "date": "2025-11-26",
+    "hour": 10
+  },
+  {
+    "ad_id": 828,
+    "campaign_id": 5,
+    "impressions": 1364,
+    "clicks": 95,
+    "leads": 24,
+    "cost": 464.71,
+    "date": "2025-11-26",
+    "hour": 11
+  },
+  {
+    "ad_id": 829,
+    "campaign_id": 5,
+    "impressions": 7482,
+    "clicks": 68,
+    "leads": 13,
+    "cost": 138.62,
+    "date": "2025-11-26",
+    "hour": 12
+  },
+  {
+    "ad_id": 830,
+    "campaign_id": 5,
+    "impressions": 3580,
+    "clicks": 55,
+    "leads": 4,
+    "cost": 471.56,
+    "date": "2025-11-26",
+    "hour": 13
+  },
+  {
+    "ad_id": 831,
+    "campaign_id": 5,
+    "impressions": 639,
+    "clicks": 22,
+    "leads": 2,
+    "cost": 26.97,
+    "date": "2025-11-26",
+    "hour": 14
+  },
+  {
+    "ad_id": 832,
+    "campaign_id": 5,
+    "impressions": 3200,
+    "clicks": 148,
+    "leads": 2,
+    "cost": 300.13,
+    "date": "2025-11-26",
+    "hour": 15
+  },
+  {
+    "ad_id": 833,
+    "campaign_id": 5,
+    "impressions": 231,
+    "clicks": 7,
+    "leads": 0,
+    "cost": 192.01,
+    "date": "2025-11-26",
+    "hour": 16
+  },
+  {
+    "ad_id": 834,
+    "campaign_id": 5,
+    "impressions": 4525,
+    "clicks": 223,
+    "leads": 4,
+    "cost": 15.82,
+    "date": "2025-11-26",
+    "hour": 17
+  },
+  {
+    "ad_id": 835,
+    "campaign_id": 5,
+    "impressions": 6629,
+    "clicks": 652,
+    "leads": 114,
+    "cost": 241.82,
+    "date": "2025-11-26",
+    "hour": 18
+  },
+  {
+    "ad_id": 836,
+    "campaign_id": 5,
+    "impressions": 1589,
+    "clicks": 68,
+    "leads": 16,
+    "cost": 296.53,
+    "date": "2025-11-26",
+    "hour": 19
+  },
+  {
+    "ad_id": 837,
+    "campaign_id": 5,
+    "impressions": 4408,
+    "clicks": 211,
+    "leads": 53,
+    "cost": 475.61,
+    "date": "2025-11-26",
+    "hour": 20
+  },
+  {
+    "ad_id": 838,
+    "campaign_id": 5,
+    "impressions": 3118,
+    "clicks": 96,
+    "leads": 18,
+    "cost": 418.56,
+    "date": "2025-11-26",
+    "hour": 21
+  },
+  {
+    "ad_id": 839,
+    "campaign_id": 5,
+    "impressions": 2190,
+    "clicks": 115,
+    "leads": 1,
+    "cost": 371.5,
+    "date": "2025-11-26",
+    "hour": 22
+  },
+  {
+    "ad_id": 840,
+    "campaign_id": 5,
+    "impressions": 5790,
+    "clicks": 156,
+    "leads": 12,
+    "cost": 260.7,
+    "date": "2025-11-26",
+    "hour": 23
+  }
+]
