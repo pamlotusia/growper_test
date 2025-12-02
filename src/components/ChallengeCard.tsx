@@ -2,6 +2,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { DailyCampaignMetrics } from "./DailyCampaignMetrics";
 import { CampaignMetrics } from "@/types/metrics";
 import { CostDistribution } from "./CostDistribution";
+import { LeadsRanking } from "./LeadsRanking";
 
 
 interface DailyCampaignMetricsProps {
@@ -20,6 +21,7 @@ export function ChallengeCard({ data }: DailyCampaignMetricsProps) {
 
       <DailyCampaignMetrics data={data} />
       <CostDistribution data={data} />
+      <LeadsRanking data={data} />
     </Card>
   );
 }

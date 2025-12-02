@@ -38,9 +38,9 @@ export interface CampaignSummary {
 
 export interface CampaignMetrics {
   date: string;
+  campaign: number;
   impressions: number;
   clicks: number;
   leads: number;
   cost: number;
-  campaign: number;
 }

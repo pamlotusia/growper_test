@@ -4,7 +4,12 @@ import { useEffect, useState } from "react";
 import { HourlyChart } from "./HourlyChart";
 import { DailyMetricsTable } from "./DailyMetricsTable";
 import { ChallengeCard } from "./ChallengeCard";
-import { MetricRecord, HourlyMetric, DailyMetric, CampaignMetrics } from "@/types/metrics";
+import {
+  MetricRecord,
+  HourlyMetric,
+  DailyMetric,
+  CampaignMetrics,
+} from "@/types/metrics";
 
 export function calculateCTR(clicks: number, impressions: number): number {
   return (clicks / impressions) * 100;
@@ -57,10 +62,14 @@ function aggregateDailyMetrics(data: MetricRecord[]): DailyMetric[] {
     daily.cost += record.cost;
   });
 
-  return Array.from(dailyMap.values()).sort((a, b) => a.date.localeCompare(b.date));
+  return Array.from(dailyMap.values()).sort((a, b) =>
+    a.date.localeCompare(b.date)
+  );
 }
 
-function aggregateDailyCampaignMetrics(data: MetricRecord[]): CampaignMetrics[]{
+function aggregateDailyCampaignMetrics(
+  data: MetricRecord[]
+): CampaignMetrics[] {
   const campaignMap = new Map<string, CampaignMetrics>();
 
   data.forEach((record) => {
@@ -82,7 +91,9 @@ function aggregateDailyCampaignMetrics(data: MetricRecord[]): CampaignMetrics[]{
     campaignMetrics.cost += record.cost;
   });
 
-  return Array.from(campaignMap.values()).sort((a, b) => a.date.localeCompare(b.date));
+  return Array.from(campaignMap.values()).sort((a, b) =>
+    a.date.localeCompare(b.date)
+  );
 }
 
 export function DashboardContainer() {
@@ -109,7 +120,6 @@ export function DashboardContainer() {
   const hourlyData = aggregateHourlyMetrics(data);
   const dailyData = aggregateDailyMetrics(data);
   const dailyCampaignData = aggregateDailyCampaignMetrics(data);
-  console.log({ dailyCampaignData });
 
   return (
     <div className="space-y-6">
@@ -119,4 +129,3 @@ export function DashboardContainer() {
     </div>
   );
 }
- 

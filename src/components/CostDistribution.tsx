@@ -39,6 +39,7 @@ export function CostDistribution({
     () => data.filter((d) => d.date === selectedDay),
     [data, selectedDay]
   );
+  console.log('distribuição de custo:', { filteredByDay });
 
   const costByCampaign = useMemo(() => {
     const map: Record<number, number> = {};
