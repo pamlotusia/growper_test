@@ -81,6 +81,32 @@ function CardFooter({ className, ...props }: React.ComponentProps<"div">) {
   )
 }
 
+function CardHeaderMenu ({ className, ...props }: React.ComponentProps<"div">) {
+  return (
+    <div
+      data-slot="card-header-menu"
+      className={cn(
+        "col-start-2 row-span-2 row-start-1 self-start justify-self-end",
+        className
+      )}
+      {...props}
+    />
+  )
+}
+
+function CardHeaderButton({ className, ...props }: React.ComponentProps<"button">) {
+  return (
+    <button
+      data-slot="card-header-button"
+      className={cn(
+        "inline-flex h-8 w-8 items-center justify-center rounded-md bg-transparent text-muted-foreground hover:bg-accent hover:text-accent-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50",
+        className
+      )}
+      {...props}
+    />
+  )
+}
+
 export {
   Card,
   CardHeader,
@@ -89,4 +115,6 @@ export {
   CardAction,
   CardDescription,
   CardContent,
+  CardHeaderMenu,
+  CardHeaderButton
 }

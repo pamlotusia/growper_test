@@ -35,3 +35,12 @@ export interface CampaignSummary {
   avgCPM: number;
   avgCPL: number;
 }
+
+export interface CampaignMetrics {
+  date: string;
+  impressions: number;
+  clicks: number;
+  leads: number;
+  cost: number;
+  campaign: number;
+}

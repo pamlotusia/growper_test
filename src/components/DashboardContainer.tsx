@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { HourlyChart } from "./HourlyChart";
 import { DailyMetricsTable } from "./DailyMetricsTable";
 import { ChallengeCard } from "./ChallengeCard";
-import { MetricRecord, HourlyMetric, DailyMetric } from "@/types/metrics";
+import { MetricRecord, HourlyMetric, DailyMetric, CampaignMetrics } from "@/types/metrics";
 
 export function calculateCTR(clicks: number, impressions: number): number {
   return (clicks / impressions) * 100;
@@ -60,6 +60,31 @@ function aggregateDailyMetrics(data: MetricRecord[]): DailyMetric[] {
   return Array.from(dailyMap.values()).sort((a, b) => a.date.localeCompare(b.date));
 }
 
+function aggregateDailyCampaignMetrics(data: MetricRecord[]): CampaignMetrics[]{
+  const campaignMap = new Map<string, CampaignMetrics>();
+
+  data.forEach((record) => {
+    const key = `${record.date}-${record.campaign_id}`;
+    if (!campaignMap.has(key)) {
+      campaignMap.set(key, {
+        date: record.date,
+        campaign: record.campaign_id,
+        impressions: 0,
+        clicks: 0,
+        leads: 0,
+        cost: 0,
+      });
+    }
+    const campaignMetrics = campaignMap.get(key)!;
+    campaignMetrics.impressions += record.impressions;
+    campaignMetrics.clicks += record.clicks;
+    campaignMetrics.leads += record.leads;
+    campaignMetrics.cost += record.cost;
+  });
+
+  return Array.from(campaignMap.values()).sort((a, b) => a.date.localeCompare(b.date));
+}
+
 export function DashboardContainer() {
   const [data, setData] = useState<MetricRecord[]>([]);
   const [loading, setLoading] = useState(true);
@@ -83,12 +108,14 @@ export function DashboardContainer() {
 
   const hourlyData = aggregateHourlyMetrics(data);
   const dailyData = aggregateDailyMetrics(data);
+  const dailyCampaignData = aggregateDailyCampaignMetrics(data);
 
   return (
     <div className="space-y-6">
       <HourlyChart data={hourlyData} />
       <DailyMetricsTable data={dailyData} />
-      <ChallengeCard />
+      <ChallengeCard data={dailyCampaignData} />
     </div>
   );
 }
+ 
