@@ -86,7 +86,7 @@ function CardHeaderMenu ({ className, ...props }: React.ComponentProps<"div">) {
     <div
       data-slot="card-header-menu"
       className={cn(
-        "col-start-2 row-span-2 row-start-1 self-start justify-self-end",
+        "col-start-2 row-span-2 row-start-1 self-start justify-self-end flex flex-row flex-nowrap items-center gap-2",
         className
       )}
       {...props}
@@ -99,7 +99,7 @@ function CardHeaderButton({ className, ...props }: React.ComponentProps<"button"
     <button
       data-slot="card-header-button"
       className={cn(
-        "inline-flex h-8 w-8 items-center justify-center rounded-md bg-transparent text-muted-foreground hover:bg-accent hover:text-accent-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50",
+        "px-3 h-8 w-auto whitespace-nowrap flex items-center justify-center gap-1 rounded-md border",
         className
       )}
       {...props}

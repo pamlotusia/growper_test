@@ -50,7 +50,7 @@ export function DailyCampaignMetrics({ data }: DailyCampaignMetricsProps) {
                   : "bg-muted text-muted-foreground"
               )}
             >
-              {c}
+              {`Camp ${c}`}
             </CardHeaderButton>
           ))}
         </CardHeaderMenu>
