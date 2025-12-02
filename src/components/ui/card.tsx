@@ -107,6 +107,20 @@ function CardHeaderButton({ className, ...props }: React.ComponentProps<"button"
   )
 }
 
+function CardKPIHeader({ className, ...props }: React.ComponentProps<"div">) {
+  return (
+    <div
+      data-slot="card-kpi-header"
+      className={cn(
+         "flex items-center justify-between gap-2 px-6",
+        className
+      )}
+      {...props}
+    />
+  );
+}
+
+
 export {
   Card,
   CardHeader,
@@ -116,5 +130,6 @@ export {
   CardDescription,
   CardContent,
   CardHeaderMenu,
-  CardHeaderButton
+  CardHeaderButton,
+  CardKPIHeader
 }

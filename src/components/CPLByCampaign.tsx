@@ -1,10 +1,12 @@
+"use client";
+
 import {
   Card,
   CardHeader,
   CardTitle,
   CardContent,
-  CardHeaderMenu,
   CardHeaderButton,
+  CardKPIHeader,
 } from "./ui/card";
 import {
   BarChart,
@@ -17,13 +19,36 @@ import {
 } from "recharts";
 import { CampaignMetrics } from "@/types/metrics";
 import { useMemo, useState } from "react";
-import { calculateCPL } from "@/lib/utils";
+import { calculateCPL, calculateCTR, calculateCPM } from "@/lib/utils";
 
 interface CPLByCampaignProps {
   data: CampaignMetrics[];
 }
 
-export function CPLByCampaign({ data }: CPLByCampaignProps) {
+export function KPIByCampaign({ data }: CPLByCampaignProps) {
+  const METRICS = {
+    cpl: {
+      label: "CPL",
+      key: "cpl",
+      calc: (d: CampaignMetrics) => calculateCPL(d.cost, d.leads),
+      formatter: (v: number) => `$ ${v.toFixed(2)}`,
+    },
+    ctr: {
+      label: "CTR (%)",
+      key: "ctr",
+      calc: (d: CampaignMetrics) => calculateCTR(d.clicks, d.impressions),
+      formatter: (v: number) => `${v.toFixed(2)}%`,
+    },
+    cpm: {
+      label: "CPM",
+      key: "cpm",
+      calc: (d: CampaignMetrics) => calculateCPM(d.cost, d.impressions),
+      formatter: (v: number) => `$ ${v.toFixed(2)}`,
+    },
+  };
+
+  const [metric, setMetric] = useState<keyof typeof METRICS>("cpl");
+
   const COLORS = [
     "var(--chart-1)",
     "var(--chart-2)",
@@ -33,9 +58,9 @@ export function CPLByCampaign({ data }: CPLByCampaignProps) {
   ];
 
   const days = useMemo(() => {
-    const set = new Set<string>();
-    data.forEach((d) => set.add(d.date));
-    return Array.from(set).sort();
+    const s = new Set<string>();
+    data.forEach((d) => s.add(d.date));
+    return Array.from(s).sort();
   }, [data]);
 
   const [selectedDay, setSelectedDay] = useState(days[0]);
@@ -46,45 +71,59 @@ export function CPLByCampaign({ data }: CPLByCampaignProps) {
   );
 
   const chartData = useMemo(() => {
-    return filteredByDay.map((entry) => ({
-      campaign: `Campaign ${entry.campaign}`,
-      cpl: calculateCPL(entry.cost, entry.leads).toFixed(2),
+    return filteredByDay.map((d) => ({
+      campaign: `Campaign ${d.campaign}`,
+      cpl: calculateCPL(d.cost, d.leads),
+      ctr: calculateCTR(d.clicks, d.impressions),
+      cpm: calculateCPM(d.cost, d.impressions),
     }));
   }, [filteredByDay]);
 
-const formatDate = (date: string) => {
-  const [year, month, day] = date.split("-");
-  return `${day}/${month}/${year}`;
-};
+  function formatDate(dateStr: string) {
+    const [year, month, day] = dateStr.split("-");
+    return `${day}/${month}/${year}`;
+  }
 
   return (
     <Card>
       <CardHeader>
-        <CardTitle>CPL by Campaign</CardTitle>
-
-        <CardHeaderMenu>
-          <div className="flex gap-2">
-            {days.map((day) => (
-              <CardHeaderButton
-                key={day}
-                onClick={() => setSelectedDay(day)}
-                data-state={selectedDay === day ? "active" : "inactive"}
-                className={
-                  selectedDay === day
-                    ? "bg-primary text-primary-foreground"
-                    : ""
-                }
-              >
-                {formatDate(day)}
-              </CardHeaderButton>
-            ))}
-          </div>
-        </CardHeaderMenu>
+        <CardTitle>
+          Key Performance Indicators - {METRICS[metric].label} by Campaign
+        </CardTitle>
       </CardHeader>
+      <CardKPIHeader>
+        <div className="flex gap-2">
+          {Object.entries(METRICS).map(([key, m]) => (
+            <CardHeaderButton
+              key={key}
+              onClick={() => setMetric(key as keyof typeof METRICS)}
+              className={
+                metric === key ? "bg-primary text-primary-foreground" : ""
+              }
+            >
+              {m.label}
+            </CardHeaderButton>
+          ))}
+        </div>
+
+        <div className="flex gap-2">
+          {days.map((day) => (
+            <CardHeaderButton
+              key={day}
+              onClick={() => setSelectedDay(day)}
+              className={
+                selectedDay === day ? "bg-primary text-primary-foreground" : ""
+              }
+            >
+              {formatDate(day)}
+            </CardHeaderButton>
+          ))}
+        </div>
+      </CardKPIHeader>
 
       <CardContent>
-        <div className="w-full h-72">
-          <ResponsiveContainer width="100%" height="100%">
+        <div className="h-[320px] w-full">
+          <ResponsiveContainer>
             <BarChart
               data={chartData}
               layout="vertical"
@@ -94,7 +133,7 @@ const formatDate = (date: string) => {
             >
               <XAxis
                 type="number"
-                tickFormatter={(v) => `$ ${Number(v).toFixed(2)}`}
+                tickFormatter={(v) => METRICS[metric].formatter(Number(v))}
               />
               <YAxis
                 type="category"
@@ -102,18 +141,15 @@ const formatDate = (date: string) => {
                 width={140}
                 tick={{ fontSize: 12 }}
               />
+
               <Tooltip
-                formatter={(value: number) => `$ ${Number(value).toFixed(2)}`}
+                formatter={(v: number) => METRICS[metric].formatter(Number(v))}
                 labelFormatter={(label) => label}
               />
 
-              <Bar dataKey="cpl" radius={[6, 6, 6, 6]}>
-                {chartData.map((entry, index) => (
-                  <Cell
-                    key={entry.campaign}
-                    fill={COLORS[index % COLORS.length]}
-                    stroke="none"
-                  />
+              <Bar dataKey={METRICS[metric].key} radius={[6, 6, 6, 6]}>
+                {chartData.map((_, i) => (
+                  <Cell key={i} fill={COLORS[i % COLORS.length]} />
                 ))}
               </Bar>
             </BarChart>

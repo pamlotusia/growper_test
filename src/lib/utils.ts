@@ -10,7 +10,7 @@ export function calculateCTR(clicks: number, impressions: number): number {
 }
 
 export function calculateCPM(cost: number, impressions: number): number {
-  return (cost / impressions) * 100;
+  return (cost / impressions) * 1000;
 }
 
 export function calculateCPL(cost: number, leads: number): number {
