@@ -19,7 +19,7 @@ export function ChallengeCard({ data }: DailyCampaignMetricsProps) {
       </CardContent>
 
       <DailyCampaignMetrics data={data} />
-      <CostDistribution />
+      <CostDistribution data={data} />
     </Card>
   );
 }

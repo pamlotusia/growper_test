@@ -1,20 +1,25 @@
-import { Card, CardContent, CardHeader, CardTitle } from "./ui/card";
+import { CampaignMetrics } from "@/types/metrics";
+import {
+  Card,
+  CardContent,
+  CardHeader,
+  CardHeaderButton,
+  CardHeaderMenu,
+  CardTitle,
+} from "./ui/card";
 import { Cell, Pie, PieChart } from "recharts";
+import { useMemo, useState } from "react";
+
+interface CostDistributionProps {
+  data: CampaignMetrics[];
+  isAnimationActive?: boolean;
+}
 
 export function CostDistribution({
+  data,
   isAnimationActive = true,
-}: {
-  isAnimationActive?: boolean;
-}) {
-  const data = [
-    { name: "Direct", value: 400 },
-    { name: "Referral", value: 300 },
-    { name: "Social", value: 300 },
-    { name: "Organic", value: 200 },
-    { name: "Paid", value: 278 },
-  ];
-
-    const COLORS = [
+}: CostDistributionProps) {
+  const COLORS = [
     "var(--chart-1)",
     "var(--chart-2)",
     "var(--chart-3)",
@@ -22,16 +27,66 @@ export function CostDistribution({
     "var(--chart-5)",
   ];
 
+  const days = useMemo(() => {
+    const set = new Set<string>();
+    data.forEach((d) => set.add(d.date));
+    return Array.from(set).sort();
+  }, [data]);
+
+  const [selectedDay, setSelectedDay] = useState(days[0]);
+
+  const filteredByDay = useMemo(
+    () => data.filter((d) => d.date === selectedDay),
+    [data, selectedDay]
+  );
+
+  const costByCampaign = useMemo(() => {
+    const map: Record<number, number> = {};
+
+    filteredByDay.forEach((entry) => {
+      map[entry.campaign] = (map[entry.campaign] || 0) + entry.cost;
+    });
+
+    return map;
+  }, [filteredByDay]);
+
+  const pieData = useMemo(() => {
+    return Object.entries(costByCampaign).map(([campaign, cost]) => ({
+      name: `Campanha ${campaign}`,
+      value: cost,
+    }));
+  }, [costByCampaign]);
+
+  function formatDate(dateStr: string) {
+    const [year, month, day] = dateStr.split("-");
+    return `${day}/${month}/${year}`;
+  }
+
   return (
     <Card>
       <CardHeader>
         <CardTitle>Cost Distribution</CardTitle>
+        <CardHeaderMenu>
+          {days.map((day) => (
+            <CardHeaderButton
+              key={day}
+              onClick={() => setSelectedDay(day)}
+              className={
+                selectedDay === day
+                  ? "bg-primary text-primary-foreground"
+                  : "bg-muted text-muted-foreground"
+              }
+            >
+              {formatDate(day)}
+            </CardHeaderButton>
+          ))}
+        </CardHeaderMenu>
       </CardHeader>
       <CardContent>
         <PieChart
           style={{
             width: "100%",
-            maxWidth: "500px",
+            maxWidth: "700px",
             maxHeight: "80vh",
             aspectRatio: 2,
           }}
@@ -41,29 +96,32 @@ export function CostDistribution({
             dataKey="value"
             startAngle={180}
             endAngle={0}
-            data={data}
+            data={pieData}
             cx="50%"
             cy="100%"
             outerRadius="120%"
-            label={({ name, value,  x, y }) => {
+            label={({ name, value, x, y }) => {
               return (
                 <text
                   x={x}
                   y={y - 10}
-                  fill="#040404"
                   textAnchor="middle"
                   dominantBaseline="central"
                   style={{ fontSize: 12, fontWeight: 500 }}
                 >
-                  {`${name}: ${value}`}
+                  {`${name}: R$ ${value.toFixed(2)}`}
                 </text>
               );
             }}
             labelLine={true}
             isAnimationActive={isAnimationActive}
           >
-            {data.map((entry, i) => (
-              <Cell key={i} fill={COLORS[i]} />
+            {pieData.map((_, index) => (
+              <Cell
+                key={index}
+                fill={COLORS[index % COLORS.length]}
+                stroke="none"
+              />
             ))}
           </Pie>
         </PieChart>

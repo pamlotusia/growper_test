@@ -109,6 +109,7 @@ export function DashboardContainer() {
   const hourlyData = aggregateHourlyMetrics(data);
   const dailyData = aggregateDailyMetrics(data);
   const dailyCampaignData = aggregateDailyCampaignMetrics(data);
+  console.log({ dailyCampaignData });
 
   return (
     <div className="space-y-6">
