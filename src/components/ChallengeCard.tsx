@@ -3,6 +3,7 @@ import { DailyCampaignMetrics } from "./DailyCampaignMetrics";
 import { CampaignMetrics } from "@/types/metrics";
 import { CostDistribution } from "./CostDistribution";
 import { LeadsRanking } from "./LeadsRanking";
+import { CPLByCampaign } from "./CPLByCampaign";
 
 
 interface DailyCampaignMetricsProps {
@@ -22,6 +23,7 @@ export function ChallengeCard({ data }: DailyCampaignMetricsProps) {
       <DailyCampaignMetrics data={data} />
       <CostDistribution data={data} />
       <LeadsRanking data={data} />
+      <CPLByCampaign data={data} />
     </Card>
   );
 }
