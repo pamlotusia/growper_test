@@ -40,8 +40,6 @@ export function LeadsRanking({
     [data, selectedDay]
   );
 
-  console.log( 'distribuição de leads: ', { filteredByDay });
-
   const leadsByCampaign = useMemo(() => {
     const map: Record<number, number> = {};
 
@@ -54,10 +52,11 @@ export function LeadsRanking({
 
   const pieData = useMemo(() => {
     return Object.entries(leadsByCampaign).map(([campaign, leads]) => ({
-      name: `Campanha ${campaign}`,
+      name: `Campaign ${campaign}`,
       value: leads,
     }));
   }, [leadsByCampaign]);
+  
   function formatDate(dateStr: string) {
     const [year, month, day] = dateStr.split("-");
     return `${day}/${month}/${year}`;

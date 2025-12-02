@@ -11,19 +11,6 @@ import {
   CampaignMetrics,
 } from "@/types/metrics";
 
-export function calculateCTR(clicks: number, impressions: number): number {
-  return (clicks / impressions) * 100;
-}
-
-export function calculateCPM(cost: number, impressions: number): number {
-  return (cost / impressions) * 100;
-}
-
-export function calculateCPL(cost: number, leads: number): number {
-  if (leads === 0) return 0;
-  return cost / leads;
-}
-
 function aggregateHourlyMetrics(data: MetricRecord[]): HourlyMetric[] {
   const hourlyMap = new Map<number, HourlyMetric>();
 

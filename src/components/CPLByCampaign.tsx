@@ -1,5 +1,3 @@
-"use client";
-
 import {
   Card,
   CardHeader,
@@ -19,7 +17,7 @@ import {
 } from "recharts";
 import { CampaignMetrics } from "@/types/metrics";
 import { useMemo, useState } from "react";
-import { calculateCPL } from "@/components/DashboardContainer";
+import { calculateCPL } from "@/lib/utils";
 
 interface CPLByCampaignProps {
   data: CampaignMetrics[];
@@ -96,7 +94,7 @@ const formatDate = (date: string) => {
             >
               <XAxis
                 type="number"
-                tickFormatter={(v) => `R$ ${Number(v).toFixed(2)}`}
+                tickFormatter={(v) => `$ ${Number(v).toFixed(2)}`}
               />
               <YAxis
                 type="category"
@@ -105,7 +103,7 @@ const formatDate = (date: string) => {
                 tick={{ fontSize: 12 }}
               />
               <Tooltip
-                formatter={(value: number) => `R$ ${Number(value).toFixed(2)}`}
+                formatter={(value: number) => `$ ${Number(value).toFixed(2)}`}
                 labelFormatter={(label) => label}
               />
 

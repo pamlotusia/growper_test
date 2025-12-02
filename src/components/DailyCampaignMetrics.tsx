@@ -34,6 +34,11 @@ export function DailyCampaignMetrics({ data }: DailyCampaignMetricsProps) {
     return data.filter((d) => d.campaign === selectedCampaign);
   }, [data, selectedCampaign]);
 
+  function formatDate(dateStr: string) {
+    const [year, month, day] = dateStr.split("-");
+    return `${day}/${month}/${year}`;
+  }
+
   return (
     <Card>
       <CardHeader>
@@ -44,11 +49,11 @@ export function DailyCampaignMetrics({ data }: DailyCampaignMetricsProps) {
             <CardHeaderButton
               key={c}
               onClick={() => setSelectedCampaign(c)}
-              className={(
+              className={
                 selectedCampaign === c
                   ? "bg-primary text-primary-foreground"
                   : "bg-muted text-muted-foreground"
-              )}
+              }
             >
               {`Camp ${c}`}
             </CardHeaderButton>
@@ -70,7 +75,7 @@ export function DailyCampaignMetrics({ data }: DailyCampaignMetricsProps) {
           <TableBody>
             {filteredData.map((row) => (
               <TableRow key={row.date}>
-                <TableCell className="font-medium">{row.date}</TableCell>
+                <TableCell className="font-medium">{formatDate(row.date)}</TableCell>
                 <TableCell className="text-right">
                   {row.impressions.toLocaleString()}
                 </TableCell>

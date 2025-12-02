@@ -53,7 +53,7 @@ export function CostDistribution({
 
   const pieData = useMemo(() => {
     return Object.entries(costByCampaign).map(([campaign, cost]) => ({
-      name: `Campanha ${campaign}`,
+      name: `Campaign ${campaign}`,
       value: cost,
     }));
   }, [costByCampaign]);
