@@ -39,6 +39,7 @@ export function DailyCampaignMetrics({ data }: DailyCampaignMetricsProps) {
     return `${day}/${month}/${year}`;
   }
 
+console.log(filteredData)
   return (
     <Card>
       <CardHeader>
@@ -80,10 +81,10 @@ export function DailyCampaignMetrics({ data }: DailyCampaignMetricsProps) {
                   {row.impressions.toLocaleString()}
                 </TableCell>
                 <TableCell className="text-right">
-                  {row.leads.toLocaleString()}
+                  {row.clicks.toLocaleString()}
                 </TableCell>
                 <TableCell className="text-right">
-                  {row.clicks.toLocaleString()}
+                  {row.leads.toLocaleString()}
                 </TableCell>
                 <TableCell className="text-right">
                   ${row.cost.toFixed(2)}
